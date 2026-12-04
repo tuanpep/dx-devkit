@@ -23,11 +23,13 @@ React Router: second arg `{ replace: true }` on `setSearchParams` ([docs](https:
 
 ## Debounce
 
-Text search: debounce URL updates (binding `debounceMs`, often 200–400). Fetch layer can use the same debounced value so you do not refetch on every keypress.
+Text search: debounce URL updates (binding `debounceMs`, often 200-400). Fetch layer can use the same debounced value so you do not refetch on every keypress.
+
+Cancel pending writes on external navigation (including Back/Forward) and unmount. Rehydrate the local input from the committed URL after navigation. The pending input is a draft, not a second fetch source.
 
 ## Functional updates
 
-When updating multiple keys, use the functional form of the router setter so concurrent updates in one tick compose correctly (React Router callback form — note it does not queue like `setState`).
+Update related keys (for example, filter plus page reset) in one router setter call. React Router callback updates do not queue like `setState`; separate calls in one tick can lose changes. Clone the current params, change only owned keys, and preserve other features' keys.
 
 ## React Query
 
@@ -38,7 +40,7 @@ const filters = useOrderListSearch(); // from URL
 const query = useOrderListQuery(filters);
 ```
 
-Invalidate or refetch when **validated** filters change, not on every raw `searchParams` string twitch if parse output is unchanged (compare serialized filter object or use deep equality on small shapes).
+Derive the query key and request from the same validated filters. A changed key selects/fetches the corresponding data according to the query cache policy; do not add a parallel invalidate/refetch effect just because the URL changed.
 
 ## Clear / reset
 

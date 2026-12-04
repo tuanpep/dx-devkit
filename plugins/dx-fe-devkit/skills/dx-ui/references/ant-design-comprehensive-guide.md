@@ -156,7 +156,7 @@ Detail fits one screen without scroll?
     ├─ YES → full route (P2)
     └─ NO → Drawer
         Need switch across many items?
-        └─ YES → master–detail (double column / workbench)
+        └─ YES → master-detail (P1 + P2 double column; not P4 workbench)
 ```
 
 Default: **title click → detail**.

@@ -7,7 +7,8 @@ Repository file: section in `.cursor/skills/project-binding.md` or root `AGENTS.
 | Field | Content |
 | ----- | ------- |
 | **Workflow model** | `trunk` \| `github-flow` \| `gitflow` |
-| **Default branch** | `main` / `master` / `develop` (merge target for features) |
+| **Default branch** | Hosting default branch (e.g. `main` or `master`) |
+| **Feature integration branch** | Feature PR target; typically default branch, or `develop` for classic GitFlow |
 | **Feature branch prefix** | e.g. `feature/`, `feat/` |
 | **Commit message format** | `conventional` \| `freeform` \| link to template |
 | **PR merge method** | squash / merge commit / rebase |

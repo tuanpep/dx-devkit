@@ -32,4 +32,4 @@ Pure bearer token in `Authorization` with **no** auth cookies: CSRF class differ
 
 ## Server pairing
 
-FE checklist is insufficient without backend validation of token + session binding ([OWASP CSRF](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Request_Forgery_Prevention_Cheat_Sheet.html)).
+FE checklist is insufficient without backend validation of token + session binding ([OWASP CSRF](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html)). A custom-header defense also requires the server to reject requests missing the header and restrict credentialed CORS to trusted origins; sending a header alone is not protection. Never derive mutation methods or destinations directly from untrusted URL input.

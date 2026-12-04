@@ -12,12 +12,14 @@ Re-run after changes; compare to pre-change scorecard.
 | Workbench (P4) | 5–9 modules; module errors isolated; not a disguised full list home |
 | Empty | Global empty vs filtered empty distinguishable |
 | Error | Recoverable error shows reason+fix + retry if applicable |
-| Overlay | Escape dismisses non-blocking overlays; focus returns |
+| Overlay | When cancellation is available, Escape dismisses; focus returns to trigger or a logical next target if appropriate |
 | Zoom 200% | No loss of primary function |
 
 ## Scorecard re-run
 
 Full `dx-ui` [design-review-scorecard](../../dx-ui/references/design-review-scorecard.md) for changed screens; attach in PR. Include dimensions **14** (P2) and **15** (P4) when those patterns changed.
+
+Record the route, state, environment and checks actually performed. Mark unavailable checks **unverified**, not passed; report the ship gate as unverified until required evidence exists. These spot checks do not establish WCAG conformance; use a thorough evaluation for a conformance claim. See W3C [first review limitations](https://www.w3.org/WAI/test-evaluate/preliminary/) and [evaluation report template](https://www.w3.org/WAI/test-evaluate/report-template/).
 
 ## Regression scope
 
@@ -29,9 +31,7 @@ Full `dx-ui` [design-review-scorecard](../../dx-ui/references/design-review-scor
 
 ## Product verify commands
 
-Run gates listed in **project binding** (lint, build, module scripts)—not defined here.
-
-**sample-admin catalog Mantine:** [project-binding-compliance-mantine](../../dx-ui/references/examples/project-binding-compliance-mantine.md) § Verification.
+Run gates from the consumer project binding (lint, build, module scripts). Resolve binding per [implement-handoff](implement-handoff.md) § Resolve binding first—not defined in this skill.
 
 ## Evidence for handoff
 

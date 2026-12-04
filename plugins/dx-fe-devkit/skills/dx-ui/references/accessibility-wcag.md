@@ -34,7 +34,7 @@ Baseline aligned with Ant [contrast](https://ant.design/docs/spec/contrast) and 
 
 ## Overlays
 
-- Focus moves into dialog on open; returns to trigger on close.
+- Focus moves into dialog on open; on close returns to the trigger, or to a logical next target if the trigger no longer exists or the workflow calls for it.
 - Do not trap without Escape path when cancel is valid.
 
 ## Testing (minimum)
@@ -43,8 +43,10 @@ Baseline aligned with Ant [contrast](https://ant.design/docs/spec/contrast) and 
 2. Zoom 200%—content reflows, no loss of function.
 3. One screen reader spot-check on list + dialog if new overlay pattern.
 
+These checks are a starting point, not proof of WCAG conformance; record what was actually tested and arrange a full evaluation when a conformance claim is needed.
+
 Record manual verification steps in the product’s own ship checklist (project binding).
 
 ## References
 
-[visual-foundations](visual-foundations.md) (contrast, type), Ant [contrast](https://ant.design/docs/spec/contrast).
+[visual-foundations](visual-foundations.md) (contrast, type), Ant [contrast](https://ant.design/docs/spec/contrast), W3C [non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html) and [modal dialog pattern](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/).

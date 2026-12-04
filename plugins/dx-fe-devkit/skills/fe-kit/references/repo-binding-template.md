@@ -29,6 +29,7 @@ Schema detail: [fe-architecture project-binding-schema](../../fe-architecture/re
 | ----- | ----- |
 | Workflow model | `trunk` \| `github-flow` \| `gitflow` |
 | Default branch | e.g. `main` |
+| Feature integration branch | Feature PR target; may differ from the hosting default |
 | Feature branch prefix | `feat/`, `feature/` |
 | Commit format | `conventional` or freeform |
 | PR merge method | squash / merge / rebase |
@@ -56,6 +57,17 @@ Detail: [fe-naming schema](../../fe-naming/references/project-binding-schema.md)
 ## UI stack (`dx-ui`)
 
 Table/form/dialog components, tokens, verify — [dx-ui project-binding-template](../../dx-ui/references/project-binding-template.md).
+
+Optional: attach UX scorecard on UI PRs (`@dx-ui-review`).
+
+### Mantine (`fe-mantine`)
+
+| Field | Notes |
+| ----- | ----- |
+| `@mantine/*` major | From `package.json`; keep packages aligned |
+| Theme / provider path | e.g. module Mantine provider |
+| Forms stack | RHF + controlled fields vs Mantine form — product decision |
+| Upstream skills allowed | yes/no (`mantinedev/skills`) |
 
 ## Testing (`fe-testing`)
 
@@ -147,7 +159,41 @@ Detail: [fe-url-state schema](../../fe-url-state/references/project-binding-sche
 | Lighthouse CI command / config path | Representative URLs (login, heaviest list, dashboard) |
 | Lighthouse URLs | Auth strategy for lab (storage state, test user) |
 | Image loader / CDN | Responsive widths, modern formats |
-| RUM dashboard or web-vitals integration | p75 LCP/INP/CLS; segment mobile/desktop |
+| Lab / local CWV tooling | Lighthouse, DevTools; **emit/report** → Observability section |
 | `route-ready` marks | Optional `performance.measure` names for SPA nav |
 | Virtualize row threshold | When tables must window rows |
 | Third-party script owners | Chat, maps, analytics deferral |
+
+## Errors (`fe-errors`)
+
+| Field | Notes |
+| ----- | ----- |
+| Route error boundary component | Path + fallback UI (P7) |
+| Remote / MF error boundary | Per-remote isolate failures |
+| Chunk-load recovery | One reload on failed dynamic import; CDN keep-old policy owner |
+| Correlation / request id header | Name returned to UI / logs |
+| Transport error mapper | Shared module: HTTP → toast vs page vs retry |
+| Global vs route boundary placement | App shell vs feature routes |
+
+## Observability (`fe-observability`)
+
+| Field | Notes |
+| ----- | ----- |
+| Error reporting SDK | e.g. Sentry, Datadog RUM — init path |
+| Release / version id | How FE stamps release (CI env) |
+| Source maps | Upload target; do not serve publicly |
+| Tag schema | Required: `route`, `module` / MFE, `release` |
+| PII scrub rules | Forms, tokens, emails — never send raw |
+| RUM / web-vitals emit | p75 LCP/INP/CLS; segment device; **optimize** → Performance |
+| Product / ops event allowlist | Key tasks only; owner per event |
+
+## Feature flags (`fe-flags`)
+
+| Field | Notes |
+| ----- | ----- |
+| Flag SDK / provider | Client eval library + init path |
+| Bootstrap source | BFF bootstrap, edge, or config API |
+| Kill-switch convention | How to force-off without redeploy |
+| Flag naming | Prefix / module ownership |
+| Expiry / owner required | Policy for new flags |
+| Test override | How tests force flag on/off |

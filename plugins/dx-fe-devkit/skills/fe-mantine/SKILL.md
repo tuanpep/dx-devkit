@@ -1,25 +1,34 @@
 ---
 name: fe-mantine
 description: >-
-  Look up Mantine APIs using official LLM docs and the Mantine MCP server. Use
+  Look up Mantine APIs from official LLM docs and the Mantine MCP server. Use
   for @mantine/* props, Styles API, dates, and testing. Pin versions from the
-  active repo package.json; follow repo dx-ui project-binding for forms, tables,
-  and theme overrides over generic Mantine examples.
+  active repo package.json. Repo dx-ui project-binding wins over generic
+  Mantine examples for forms, tables, and theme overrides.
 ---
 
 # Mantine docs (portable)
 
-## Version
+## Workflow
 
-Read **`@mantine/*` versions from the active repo** `package.json` (keep packages aligned).
+1. [resolve-binding](../fe-kit/references/resolve-binding.md) + [Mantine binding fields](../fe-kit/references/repo-binding-template.md#mantine-fe-mantine). Missing product choice: ask. Do not copy the example binding.
+2. Read declared `@mantine/*` versions and lockfile/installed versions for the affected workspace. Unknown or inconsistent: say so. Do not upgrade as part of a lookup.
+3. Find the API via MCP or the indexed page. Upstream docs may be a newer major: check version-matched docs or installed types before a prop. If unavailable, say what stayed unverified.
+4. Use the repo provider, wrappers, form stack, theme. Run binding checks from the [verify matrix](../fe-kit/references/verify-matrix.md). Missing command: report it. Do not invent one.
 
-Official MCP/index may describe newer majors — verify against the repo’s installed major before copying snippets.
+## Read by task
 
-**Product overrides:** repo `dx-ui/references/project-binding.md` or module `AGENTS.md` (see kit example `dx-ui/references/examples/project-binding-compliance-mantine.md`).
+| Task | Start here |
+| ---- | ---------- |
+| Component or hook signature | MCP table below, or indexed docs |
+| No MCP | Relevant page from `llms.txt`. Do not load the full dump for one API |
+| Form, table, theme | Product binding before the primitive |
+
+**Product overrides:** resolved binding + module `AGENTS.md`. [Example](../dx-ui/references/examples/project-binding-compliance-mantine.md) is illustrative. Its paths and choices are not defaults.
 
 ## MCP (`@mantine/mcp-server`)
 
-Add to repo or user `.cursor/mcp.json`:
+Add to repo or user `.cursor/mcp.json` only when explicitly approved and allowed for the client. Merge. Do not overwrite. This runs a downloaded package — follow repo tool-install policy:
 
 ```json
 {
@@ -42,6 +51,7 @@ Add to repo or user `.cursor/mcp.json`:
 
 ## Static LLM docs
 
+- [Official LLM and MCP guide](https://mantine.dev/guides/llms/)
 - https://mantine.dev/llms.txt
 - https://mantine.dev/llms-full.txt
 
@@ -49,11 +59,13 @@ Add to repo or user `.cursor/mcp.json`:
 
 ## Optional upstream skills
 
+Only if binding allows and user explicitly requested or approved:
+
 ```bash
 npx skills add https://github.com/mantinedev/skills --skill mantine-form
 ```
 
-Do not override repo binding (e.g. React Hook Form + controlled fields) without an explicit product decision.
+Do not override repo binding (e.g. React Hook Form + controlled fields) without an explicit product decision. Upstream skills: [external-catalog](../fe-kit/references/external-catalog.md).
 
 ## Prompt pattern
 
@@ -61,3 +73,7 @@ Do not override repo binding (e.g. React Hook Form + controlled fields) without 
 Mantine <version from package.json>. Follow repo dx-ui project-binding.
 <task>. Use Mantine MCP as needed.
 ```
+
+## Cross-skill and out of scope
+
+Admin UX criteria `@dx-ui`. Form ownership `@fe-forms`. Do not invent theme tokens outside project binding. Do not grow this skill into a second design system.

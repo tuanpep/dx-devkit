@@ -11,7 +11,7 @@ Full UX rules: [@dx-ui permissions-ux](../../dx-ui/references/permissions-ux.md)
 | Route guards mirror menu visibility | Direct URL still hits API |
 | Hide vs disable per module policy | Document in product spec |
 | Do not fire mutation when UI shows disabled Submit | [permissions-ux](../../dx-ui/references/permissions-ux.md) anti-pattern |
-| 403 from API shows actionable copy | Server message authoritative |
+| 403 from API shows actionable copy | Map server code to approved copy; never display untrusted raw error text |
 
 ## Data from API
 

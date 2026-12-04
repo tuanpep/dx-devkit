@@ -11,7 +11,7 @@ Maps generic **fe-architecture** names to a sample Nx React admin app. Copy into
 | Legacy (strangler) | `apps/admin/src/views/**`                                                                                                                                                             |
 | Data-access lib    | `libs/data-access/admin`                                                                                                                                                              |
 | UI lib             | `libs/ui-admin`                                                                                                                                                                       |
-| Design system      | Module-scoped Mantine 8.x — binding [project-binding-compliance-mantine](../../dx-ui/references/examples/project-binding-compliance-mantine.md); host shell may retain `@acme-ui/*` defaults |
+| Design system      | Module-scoped Mantine 8.x — binding [project-binding-compliance-mantine](../../../dx-ui/references/examples/project-binding-compliance-mantine.md); host shell may retain `@acme-ui/*` defaults |
 
 ## Module Federation
 
@@ -24,7 +24,7 @@ Maps generic **fe-architecture** names to a sample Nx React admin app. Copy into
 | Module                | Note                                                                                                          |
 | --------------------- | ------------------------------------------------------------------------------------------------------------- |
 | `performance-hub`     | Thin shell — target for new products                                                                          |
-| `catalog-management`  | Rich module `ui/`/`data/` — Mantine visuals + [project-binding-compliance-mantine](../../dx-ui/references/examples/project-binding-compliance-mantine.md); structure via module AGENTS.md |
+| `catalog-management`  | Rich module `ui/`/`data/` — Mantine visuals + [project-binding-compliance-mantine](../../../dx-ui/references/examples/project-binding-compliance-mantine.md); structure via module AGENTS.md |
 
 ## Strangler
 
@@ -58,7 +58,7 @@ Generic auditor rules apply everywhere. **Additional** checks for this sample:
 
 ## Module UI package example (catalog)
 
-Use [module-ui-component-packages.md](../module-ui-component-packages.md) for behavioral components such as async entity pickers, not to wrap or re-export Mantine primitives — see [project-binding-compliance-mantine](../../dx-ui/references/examples/project-binding-compliance-mantine.md) § Anti-patterns. Feature public API boundaries remain in force.
+Use [module-ui-component-packages.md](../module-ui-component-packages.md) for behavioral components such as async entity pickers, not to wrap or re-export Mantine primitives — see [project-binding-compliance-mantine](../../../dx-ui/references/examples/project-binding-compliance-mantine.md) § Anti-patterns. Feature public API boundaries remain in force.
 
 ## Verification commands (sample-admin)
 

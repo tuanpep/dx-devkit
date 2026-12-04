@@ -1,11 +1,11 @@
 # SPA RUM & route transitions
 
-Reference: [web.dev SPA and CWV FAQ](https://web.dev/articles/vitals-spa-faq) — metrics tied to top-level navigation.
+Reference: [web.dev SPA and CWV FAQ](https://web.dev/articles/vitals-spa-faq). Traditional reporting is tied to top-level navigation; Chrome 151 supports soft-navigation measurement, and experimental CrUX soft-navigation metrics began in October 2026. Coverage depends on browser, SDK and dataset; most reporting tools still use traditional metrics.
 
 ## Implication for admin SPAs
 
 - Users live inside one loaded app for hours — **INP** and **custom timings** matter more than repeated LCP on every menu click.
-- CrUX may reflect login/landing URL, not every module route — supplement with product RUM.
+- Traditional CrUX may reflect login/landing URL, not every module route — supplement with product RUM and distinguish experimental soft-navigation data.
 
 ## Custom timings (recommended)
 
@@ -23,7 +23,7 @@ performance.measure('route:user-list', 'nav:user-list:start', 'nav:user-list:rea
 | `nav:*:start` | User navigation intent (link, programmatic) |
 | `nav:*:ready` | Primary content visible + interactive (skeleton → real or empty state) |
 
-Export to RUM vendor via binding wrapper. Gate releases on p75 `route:*` for top N routes.
+Use the bound timing names and dashboard or lab assertion to compare route readiness. SDK export, scrub rules and sampling belong to `@fe-observability`; a release gate exists only if the binding defines one.
 
 ## Lighthouse CI
 

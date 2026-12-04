@@ -1,36 +1,36 @@
 ---
 name: fe-naming
 description: >-
-  Enterprise React/TS naming: identifiers, files, folders, hooks, tests, API
-  fields, query keys, i18n keys. Resolves fe-naming project-binding before
+  React/TS naming: identifiers, files, folders, hooks, tests, API fields,
+  query keys, i18n key path shape. Resolve fe-naming project-binding before
   Google/Airbnb/Clean Code defaults. Use when naming or renaming symbols,
-  creating paths in vertical slices, reviewing unclear names, or linter has no
-  rule.
+  creating vertical-slice paths, reviewing unclear names, or the linter has
+  no rule.
 ---
 
 # FE naming
 
-Portable skill (`plugins/dx-fe-devkit/skills`). **Repo SSOT:** [project-binding](references/project-binding.md) → consumer `.cursor/skills/fe-naming/references/project-binding.md` ([schema](references/project-binding-schema.md)). **Layout context:** `@fe-architecture`. Hub: `@fe-kit`.
+Repo SSOT: [project-binding](references/project-binding.md) via `@fe-kit` [resolve-binding](../fe-kit/references/resolve-binding.md) (monolith or split; [schema](references/project-binding-schema.md)). Layout: `@fe-architecture`. Hub: `@fe-kit`.
 
 ## Priority order
 
-1. **Active repo** — `project-binding`, module `AGENTS.md`, ESLint, 3–5 neighbors in same folder.
-2. **This kit** — reference docs below when binding silent.
+1. **Active repo** — `project-binding`, module `AGENTS.md`, ESLint, 3–5 neighbors in the same folder.
+2. **This kit** — reference docs below when binding is silent.
 3. **External guides** — [reference.md](reference.md) (Google TS, Airbnb React, Clean Code).
 
-**Repo wins** over generic rules.
+Repo wins over generic rules.
 
 ## Principles (Clean Code, condensed)
 
 | Principle | Rule |
 | --------- | ---- |
-| Intent | Names explain *why*, not *how* — no `data2`, `temp` |
+| Intent | Name says *why*, not *how*. No `data2`, `temp` |
 | Distinction | `source` / `destination`, not `msg1` / `msg2` |
 | Searchable | Named constants for magic values |
-| No type encoding | `name`, not `strName` — types carry types |
+| No type encoding | `name`, not `strName`. Types carry types |
 | One concept | Pick `fetch` *or* `get` module-wide |
 | Scope vs length | Single letter only in ≤10-line locals |
-| Layer nouns | Match `api` / `data` / `domain` / `ui` — not random `Manager` |
+| Layer nouns | `api` / `data` / `domain` / `ui`. Not a random `Manager` |
 
 ## Read by task
 
@@ -63,10 +63,11 @@ checklist (review-workflow) → lint if bound
 | Colocated tests | `@fe-testing` [colocation-and-naming](../fe-testing/references/colocation-and-naming.md) |
 | Form field / schema names | `@fe-forms` [architecture-and-ownership](../fe-forms/references/architecture-and-ownership.md) |
 | Copy (not key structure) | `@dx-ui` [microcopy-voice](../dx-ui/references/microcopy-voice.md) |
+| i18n key **path shape** only | This skill [i18n-keys](references/i18n-keys.md). Workflow/ICU/verify → `@fe-i18n` |
 
 ## Out of scope
 
-Product marketing names, git branch policy ([`@fe-git-workflow`](../fe-git-workflow/SKILL.md)), database column renames in applied migrations ([reference.md](reference.md)).
+Product marketing names. Git branch policy: [`@fe-git-workflow`](../fe-git-workflow/SKILL.md). Applied migration column renames: [reference.md](reference.md). i18n runtime, ICU, locale verify CI: `@fe-i18n`.
 
 ## External SSOT
 

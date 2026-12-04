@@ -27,10 +27,10 @@ Match user **creating-pull-requests** rule when using `gh pr create`.
 
 | Check | Gate |
 | ----- | ---- |
-| Target branch | Binding default or `develop` (GitFlow) |
-| Up to date with base | Rebase/merge if CI requires |
+| Target branch | Bound integration branch for the change type; do not infer from hosting default |
+| Up to date with base | If CI requires integration, ask for authorization before rebase/merge; inspect shared work and conflicts |
 | verify-matrix | [fe-kit](../../fe-kit/references/verify-matrix.md) |
-| No WIP commits | Squash fixups or rebase |
+| No WIP commits | Follow binding; do not rewrite history without explicit authorization |
 
 ## Review
 

@@ -6,7 +6,7 @@ Splitting strategy: [code-splitting](../../fe-architecture/references/code-split
 
 | Type | Example limit (set in binding) | Enforced by |
 | ---- | ------------------------------ | ----------- |
-| Initial JS (gzip/brotli) | e.g. 150–250 KB critical path | CI size action / webpack `performance` hints |
+| Initial JS (gzip/brotli) | e.g. 150–250 KB critical path | Bound CI size check that measures the selected compression |
 | Per-route async chunk | Heaviest list page | Build report diff on PR |
 | Third-party script count | Chat + maps documented | Lighthouse `resource-summary` |
 | Lab LCP / CLS | p75-aligned caps | Lighthouse CI assertions |

@@ -51,6 +51,8 @@ server.use(
 
 Restore via `resetHandlers()` — do not leak into next test.
 
+`resetHandlers()` after each test does not isolate overlapping concurrent tests. Avoid concurrent tests that mutate shared handlers, or use MSW's Node [`server.boundary()`](https://mswjs.io/api/setup-server/boundary) to scope overrides to each concurrent test when the installed MSW version and runner support it. Keep the bound repo's normal lifecycle for tests outside those boundaries.
+
 ## Scenarios to cover
 
 | Scenario | Assert in UI |

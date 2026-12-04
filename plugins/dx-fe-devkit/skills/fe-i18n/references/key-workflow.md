@@ -20,7 +20,7 @@ Binding defines library (`react-i18next`, `react-intl`, etc.) and file layout.
 | Module-level `empty.noResults` | Copy-paste empty state per list |
 | Feature-specific only when meaning differs | “Delete” vs “Remove” without product reason |
 
-Pick **one** verb for primary save per module ([fe-forms](../fe-forms/SKILL.md) copy).
+Pick **one** verb for primary save per module ([dx-ui microcopy](../../dx-ui/references/microcopy-voice.md)).
 
 ## Namespaces
 

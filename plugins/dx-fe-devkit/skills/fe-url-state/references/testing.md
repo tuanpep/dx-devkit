@@ -18,6 +18,8 @@ No router required.
 | Load with `?page=2` | Table requests page 2 (MSW) |
 | Change filter | Location/search updates (memory router or binding test wrapper) |
 | Clear filters | URL returns to default |
+| Change filter on page 3 | Filter and page reset appear together; unrelated URL keys survive |
+| Back while text update is pending | Stale write does not replace the restored view |
 | replace behavior | Optional: mock history length for debounced search |
 
 Use binding `render` helper with router `initialEntries: ['/orders?page=1']`.

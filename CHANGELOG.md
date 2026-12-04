@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.0 — 2026-12-04
+
+- New **fe-errors**, **fe-observability**, and **fe-flags** skills (16 skills).
+- **dx-ui-review**: gap-report exemplar, implement handoff, and a tighter audit flow.
+- Skill instructions tightened: repeated workflow prose removed; rules, thresholds, and read-by-task maps kept.
+- README: install project skills with the skills CLI (OpenCode, Cursor, Claude Code), or install the full Cursor marketplace plugin.
+- **fe-kit** catalog, binding template, and marketplace/plugin manifests updated.
+
 ## 0.5.0 — 2026-11-19
 
 - New **fe-url-state** skill: URL search params for list filters, parse/validate, router binding, React Query sync (13 skills).

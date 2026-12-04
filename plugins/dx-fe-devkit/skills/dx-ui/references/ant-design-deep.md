@@ -55,7 +55,7 @@ Formula: **y = 8 + 8×n** (n ≥ 0). Extend with extra 8px multiples or guides (
 
 Horizontal: grid at page level; **different** horizontal gaps inside components by relationship.
 
-Full tables and Mantine mapping: [spacing-hierarchy](spacing-hierarchy.md).
+[Spacing hierarchy](spacing-hierarchy.md) explains the kit's tiers. The consumer binding maps them to implementation tokens.
 
 ## Alignment
 
@@ -121,7 +121,7 @@ Expose total, position, remainder; customizable page size on large sets; mini/si
 | List page | Queues, admin tables | P1 [page-templates](page-templates.md) |
 | Detail page | Single record | P2 |
 | Form page | Create/edit | P3 |
-| Workbench | Multi-pane operations | P4 [layout-design](layout-design.md) |
+| Workbench | Role-oriented home / task hub; not sustained master-detail triage | P4 [layout-design](layout-design.md) |
 | Result page | Post-action outcome | P6 |
 | Exception page | 403/404/500 | P7 |
 | Document / visualization | Reports | [dashboards-and-viz](dashboards-and-viz.md) |
@@ -139,12 +139,12 @@ Expose total, position, remainder; customizable page size on large sets; mini/si
 
 Full index: [ant-global-rules-index](ant-global-rules-index.md).
 
-## Apply with Mantine / non-Ant UI
+## Apply with a non-Ant UI stack
 
 | Take | Skip |
 | ---- | ---- |
-| Values, proximity, layout grid, nav IA, template names | Pixel-copying Ant Pro chrome |
-| Spacing tiers and 8px rhythm | Assuming Ant React component defaults without theme binding |
+| Values, proximity, responsive grid principles, nav IA, template names | Pixel-copying Ant Pro chrome or enforcing its exact grid |
+| Relative spacing tiers | Assuming Ant React component defaults without theme binding |
 | List/detail/workbench vocabulary | Control-level quirks that fight your bound theme |
 
 For sample-admin catalog Mantine: [project-binding-compliance-mantine](examples/project-binding-compliance-mantine.md).

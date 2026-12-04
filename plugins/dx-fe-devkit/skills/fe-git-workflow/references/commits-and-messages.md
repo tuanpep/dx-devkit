@@ -23,9 +23,9 @@ Binding: `conventional` vs `freeform`.
 | `perf` | Performance |
 | `ci` | CI config |
 
-| Footer | Use |
+| Marker | Use |
 | ------ | --- |
-| `BREAKING CHANGE:` or `feat!:` | Major semver |
+| `BREAKING CHANGE: <description>` footer or `!` before the colon (e.g. `feat!:`) | Breaking change; conventionally a major semver bump |
 | `Refs: ABC-123` | Tracker link when required |
 
 **Why:** [Conventional Commits](https://www.conventionalcommits.org/) → semver + changelog automation.

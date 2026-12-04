@@ -36,6 +36,8 @@ main → hotfix/1.3.1-security → merge main (tag) AND develop
 
 Automate backmerge to `develop` in CI when possible — manual backmerge errors are common failure mode.
 
+If a release branch is active, the hotfix must also reach that branch under the binding's integration policy; otherwise the next release can reintroduce the defect. Confirm targets and ordering with the release owner before integrating.
+
 ## When to leave GitFlow
 
 - Team ships continuously to one production URL.

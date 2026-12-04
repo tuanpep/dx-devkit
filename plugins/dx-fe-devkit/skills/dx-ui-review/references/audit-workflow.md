@@ -30,7 +30,7 @@
 | C | Overlay audit — overlays-decision-tree |
 | D | States — loading, empty, error, filtered empty — feedback-states |
 | E | Toolbar — search, filters, summary — search-and-filters |
-| F | Table/form — data-tables-density, forms-validation-ux; compliance impl → [project-binding-compliance-mantine](../../dx-ui/references/examples/project-binding-compliance-mantine.md) |
+| F | Table/form — data-tables-density, forms-validation-ux; map via consumer binding ([implement-handoff](implement-handoff.md) § Resolve binding first) |
 | G | Permissions — permissions-ux |
 | H | Messaging — notifications-and-messaging |
 | I | Copy — microcopy-voice sample (errors, buttons) |
@@ -54,6 +54,10 @@ Merge per-screen gaps into [gap-report-template](gap-report-template.md).
 ### 5. Prioritize
 
 Apply [refactor-tiers](refactor-tiers.md).
+
+### 6. Handoff (when coding follows)
+
+Fill Family rows from [implement-handoff](implement-handoff.md); then [verification](verification.md).
 
 ## Timeboxing
 

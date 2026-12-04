@@ -32,7 +32,7 @@ Set budgets **slightly above current median** (+10–20%) to block regressions w
 
 ## SPA caveat
 
-CrUX and standard CWV APIs align to **full navigation**. Client-side route changes do not start a new CWV session. Use:
+Traditional CWV reporting is tied to full navigation. Chrome 151 introduced soft-navigation APIs; as of October 2026 CrUX publishes experimental soft-navigation metrics while most reporting tools still use traditional metrics. Other browser engines do not yet support those APIs. Check browser, SDK and dataset support before interpreting route-level CWV; do not mix experimental soft-navigation and full-navigation samples. For product-specific readiness use:
 
 - `performance.mark('route:<name>:start')` at navigation intent
 - `performance.measure('route-ready', …)` when primary content ready (data + skeleton resolved)

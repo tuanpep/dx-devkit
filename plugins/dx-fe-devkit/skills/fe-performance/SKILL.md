@@ -1,24 +1,23 @@
 ---
 name: fe-performance
 description: >-
-  Enterprise React performance: Core Web Vitals (LCP, INP, CLS), bundle and
-  Lighthouse budgets, SPA route-transition timing, table/chart lazy boundaries.
-  Code splitting lives in fe-architecture. Resolves binding fe-performance
-  (budget command, Lighthouse CI, image loader). Use when pages feel slow,
-  CWV regress, bundle size grows, large tables or dashboards ship, or verify
-  matrix points here.
+  React performance: Core Web Vitals (LCP, INP, CLS), bundle and Lighthouse
+  budgets, SPA route-transition timing, table/chart lazy boundaries. Code
+  splitting stays in fe-architecture. Binding fe-performance (budget command,
+  Lighthouse CI, image loader). Use when pages feel slow, CWV regresses, bundle
+  grows, large tables or dashboards ship, or verify matrix points here.
 ---
 
 # FE performance
 
-Portable skill (`plugins/dx-fe-devkit/skills`). **Paths and CI commands:** [repo-binding](../fe-kit/references/repo-binding-template.md#performance-fe-performance) via `@fe-kit` [resolve-binding](../fe-kit/references/resolve-binding.md). **Chunk boundaries:** [fe-architecture code-splitting](../fe-architecture/references/code-splitting.md).
+Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#performance-fe-performance) via `@fe-kit` [resolve-binding](../fe-kit/references/resolve-binding.md). Chunk boundaries: [fe-architecture code-splitting](../fe-architecture/references/code-splitting.md). This skill **optimizes** CWV/budgets. Emit/report: `@fe-observability`.
 
 ## Principles
 
-1. **Measure first** — binding Lighthouse/budget/RUM before micro-optimizations ([measurement-workflow](references/measurement-workflow.md)).
-2. **Target the bottleneck** — profile LCP subparts, INP interaction, or CLS shifts; do not blanket `memo` ([cwv-and-bundle](references/cwv-and-bundle.md)).
-3. **Enterprise reality** — authenticated SPAs: CrUX is top-level navigation only; budget route transitions separately ([spa-rum-and-transitions](references/spa-rum-and-transitions.md)).
-4. **Slice-friendly** — heavy deps behind route or in-page `lazy`; queries in `data/` per [fe-architecture](../fe-architecture/references/server-state.md).
+1. **Measure first** — binding Lighthouse/budget (and observability RUM) before micro-opts ([measurement-workflow](references/measurement-workflow.md)).
+2. **One bottleneck** — LCP subparts, INP interaction, or CLS shifts. No blanket `memo` ([cwv-and-bundle](references/cwv-and-bundle.md)).
+3. **SPA reality** — check whether the RUM/tool version supports soft navigations. Standard CrUX ≠ experimental. Budget product route readiness apart from full loads ([spa-rum-and-transitions](references/spa-rum-and-transitions.md)).
+4. **Slice-friendly** — heavy deps behind route or in-page `lazy`. Queries in `data/` ([server-state](../fe-architecture/references/server-state.md)).
 
 ## CWV thresholds (field, p75)
 
@@ -36,35 +35,31 @@ Source: [web.dev vitals](https://web.dev/articles/vitals). Segment **mobile and 
 | ----------------- | ---- |
 | Slow first paint / login shell | [optimize-lcp](references/optimize-lcp.md) |
 | Laggy click / typing / filter | [optimize-inp](references/optimize-inp.md) |
-| Content jumping / layout shift | [optimize-cls](references/optimize-cls.md) |
+| Layout jump | [optimize-cls](references/optimize-cls.md) |
 | Bundle grew / CI budget failed | [bundle-budgets](references/bundle-budgets.md) + [code-splitting](../fe-architecture/references/code-splitting.md) |
-| Client nav feels slow (no full reload) | [spa-rum-and-transitions](references/spa-rum-and-transitions.md) |
-| Large table / chart / editor screen | [enterprise-screens](references/enterprise-screens.md) |
+| Client nav slow (no full reload) | [spa-rum-and-transitions](references/spa-rum-and-transitions.md) |
+| Large table / chart / editor | [enterprise-screens](references/enterprise-screens.md) |
 | What to run in CI / locally | [measurement-workflow](references/measurement-workflow.md) |
-| Quick metric cheat sheet | [cwv-and-bundle](references/cwv-and-bundle.md) |
+| Metric cheat sheet | [cwv-and-bundle](references/cwv-and-bundle.md) |
 
 ## Workflow
 
-```
-Binding gates (budget / Lighthouse) → lab trace or RUM slice →
-identify metric + screen → apply one reference doc → re-measure →
-optional react-doctor --scope changed
-```
-
 | Step | Action |
 | ---- | ------ |
-| 0 | Resolve binding: budget command, Lighthouse config, image loader, RUM owner |
-| 1 | Reproduce on **throttled** mobile lab (DevTools) or binding CI URL |
+| 0 | Binding: budget command, Lighthouse config, image loader, RUM owner |
+| 1 | Reproduce on throttled mobile lab (DevTools) or binding CI URL |
 | 2 | Classify: LCP / INP / CLS / transfer size / custom route timing |
-| 3 | Fix smallest change that moves the bottleneck (see task table) |
-| 4 | `fe-kit` [verify-matrix](../fe-kit/references/verify-matrix.md): budget / Lighthouse if configured |
-| 5 | Large UI change: `npx react-doctor@latest --verbose --scope changed` (bundle + perf rules) |
+| 3 | Smallest change that moves that bottleneck (task table) |
+| 4 | [verify-matrix](../fe-kit/references/verify-matrix.md): budget / Lighthouse if configured |
+| 5 | If bound, run the repo React diagnostics command on the changed UI (`react-doctor --scope changed` when that is the binding command) |
 
 ## Cross-skill
 
 | Topic | Skill |
 | ----- | ----- |
 | `React.lazy` on `*Page`, MF | `@fe-architecture` |
+| Chunk-load recovery after deploy | `@fe-errors` |
+| RUM emit, release tags, error reporting | `@fe-observability` |
 | Virtualized table UX | `@dx-ui` [data-tables-density](../dx-ui/references/data-tables-density.md) |
 | Query placement, stale rows | `@fe-architecture` [server-state](../fe-architecture/references/server-state.md) |
 | Mantine tree-shaken imports | `@fe-mantine` |
@@ -72,4 +67,4 @@ optional react-doctor --scope changed
 
 ## Out of scope
 
-CDN/edge cache policy, backend TTFB tuning (coordinate with platform team), marketing/SEO landing pages, non-React stacks. Document handoffs in binding when TTFB dominates LCP.
+CDN/edge cache policy, backend TTFB (platform), marketing/SEO landings, non-React stacks, SDK wiring / PII scrub / source-map upload (`@fe-observability`). When TTFB dominates LCP, record the handoff in binding.

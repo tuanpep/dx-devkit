@@ -1,39 +1,43 @@
 ---
 name: fe-kit
 description: >-
-  Hub for DX FE DevKit: routes to fe-architecture, dx-ui, fe-testing, fe-forms,
-  fe-i18n, fe-security, fe-performance, fe-naming, fe-mantine, fe-git-workflow,
-  fe-url-state.
-  Resolves
-  repo-binding before any React enterprise work.
+  Hub for DX FE DevKit. Route an enterprise React SPA task, resolve consumer
+  repo bindings, bootstrap the kit, or pick verify gates. Routes to
+  fe-architecture, dx-ui, dx-ui-review, fe-testing, fe-forms, fe-i18n,
+  fe-security, fe-performance, fe-errors, fe-observability, fe-flags,
+  fe-naming, fe-mantine, fe-git-workflow, fe-url-state.
 ---
 
 # FE kit
 
-Catalog: [kit-catalog](references/kit-catalog.md).
+Catalog, coverage, out of scope: [kit-catalog](references/kit-catalog.md). External picks: [external-catalog](references/external-catalog.md).
 
 ## Before you code
 
 1. `AGENTS.md` (root + module).
 2. [resolve-binding](references/resolve-binding.md).
-3. Route from table below.
+3. Route from table. Default entry: that skill `SKILL.md` task table.
 
 ## Routing
 
-| Task | Skill | Entry |
-| ---- | ----- | ----- |
-| Structure, queries, Nx, MF, API errors | `@fe-architecture` | `SKILL.md` → task table |
-| Admin screen UX | `@dx-ui` | `references/ant-spec-index.md` |
+| Task | Skill | Entry if not task table |
+| ---- | ----- | ----------------------- |
+| Structure, queries, Nx, MF | `@fe-architecture` | |
+| Admin screen UX (implement) | `@dx-ui` | Design workflow (`context-to-choices`) |
+| Ant spec slug lookup | `@dx-ui` | `references/ant-spec-index.md` |
 | UX audit | `@dx-ui-review` | `references/audit-workflow.md` |
-| Names & files | `@fe-naming` | `SKILL.md` → task table |
-| Forms (implementation) | `@fe-forms` | `SKILL.md` → task table |
-| Tests | `@fe-testing` | `SKILL.md` → task table |
-| i18n keys / verify | `@fe-i18n` | `SKILL.md` → task table |
-| SPA security | `@fe-security` | `SKILL.md` → task table |
-| CWV / bundle | `@fe-performance` | `SKILL.md` → task table |
-| Mantine | `@fe-mantine` | `package.json` + MCP |
-| Git branches, commits, PRs | `@fe-git-workflow` | `SKILL.md` → task table |
-| URL search params, list filters | `@fe-url-state` | `SKILL.md` → task table |
+| Names and files | `@fe-naming` | |
+| Forms (implementation) | `@fe-forms` | |
+| Tests | `@fe-testing` | |
+| i18n keys / verify | `@fe-i18n` | |
+| SPA security | `@fe-security` | |
+| CWV / bundle optimize | `@fe-performance` | |
+| Boundaries, chunk recovery, API→UX | `@fe-errors` | |
+| Error reporting, RUM emit, release tags | `@fe-observability` | |
+| Feature flags | `@fe-flags` | |
+| Mantine API lookup | `@fe-mantine` | version + docs workflow |
+| Git branches, commits, PRs | `@fe-git-workflow` | |
+| URL search params, list filters | `@fe-url-state` | |
 | Verify gates | [verify-matrix](references/verify-matrix.md) | Binding commands |
 
 ## Bootstrap

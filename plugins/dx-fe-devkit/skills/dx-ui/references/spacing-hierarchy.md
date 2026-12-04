@@ -7,9 +7,9 @@
 | Layer | Source | Role |
 | ----- | ------ | ---- |
 | **Hierarchy semantics** | Spec proximity — 8 / 16 / 24 px tiers, **y = 8 + 8×n** | What gap *means* (same unit vs section) |
-| **Implementation scale** | [Ant Design design.md](https://ant.design/design.md) — `4 / 8 / 16 / 24 / 32` on a **4px grid** | Theme `padding*` / Mantine `spacing.*` in code |
+| **Implementation scale** | Consumer project binding | Which existing tokens express each tier in code |
 
-Use semantic tiers when designing; snap implementation to the product token scale (compliance: Ant `generate()` → Mantine keys in [project-binding-compliance-mantine](examples/project-binding-compliance-mantine.md)).
+Use semantic tiers when designing. The pixel values and grid below describe the Ant reference, not required values in the consumer theme. Map tiers to existing product tokens while preserving their relative hierarchy.
 
 ## Base unit and formula
 
@@ -49,7 +49,7 @@ Items that **belong together** use smaller gaps; unrelated blocks use larger gap
 
 | Relationship | Vertical tier | Example regions |
 | -------------- | ------------- | ---------------- |
-| Atomic in-component | T0 (8) | `Input.Wrapper` label gap, button group |
+| Atomic in-component | T0 (8) | Label to control, button group |
 | Sibling fields in one section | T0–T1 | Filter row, two columns in one group |
 | Between groups in same section | T1 (16) | Form blocks under one heading |
 | Header → first content block | T1 | Page title block to toolbar |
@@ -62,7 +62,7 @@ Items that **belong together** use smaller gaps; unrelated blocks use larger gap
 
 | Context | Rule |
 | ------- | ---- |
-| Page / columns | **24-column grid**, fixed **gutter** at breakpoints; dynamic content column |
+| Page / columns | Use the bound grid and gutters with a fluid content region; Ant's reference uses **24 columns** |
 | Adaptation (Ant) | **Left–right:** fixed side nav, fluid work area; **Top–bottom:** min side margins, fluid center |
 | Inside component | Horizontal gaps **also** follow relationship — not one global `gap` everywhere |
 | Form label column | Left-aligned text + optional colon alignment for scan speed — [alignment in ant-design-deep](ant-design-deep.md#alignment) |
@@ -113,50 +113,18 @@ Reference numbers for design boards (adapt in binding, keep 8px family):
 
 ## Implementation contract
 
-1. **No raw px in feature UI** unless scoped one-off in binding-approved skeleton/legacy.
-2. Use product **spacing tokens** (Mantine `theme.spacing`, Tailwind spacing scale, etc.).
-3. Map **semantic roles** (T0/T1/T2) to token keys in the **project binding** — not here.
+1. Use existing spacing tokens or layout primitives for the chosen tiers; do not hard-code the Ant reference values.
+2. If the mapping is missing, consult the [binding resolver](../../fe-kit/references/resolve-binding.md) and existing product components. Report unresolved choices rather than inventing a token or changing the theme.
+3. See the [sample Mantine mapping](examples/project-binding-compliance-mantine.md#spacing-ant--mantine) only when looking for an example of a filled binding.
 
-### Ant Design algorithm tokens → semantic roles
-
-Ant `margin*` / `padding*` from `theme.useToken()` (default algorithm):
-
-| Ant token | px (default) | Maps to tier |
-| --------- | ------------ | ------------ |
-| `paddingXS` / `marginXS` | 8 | T0 |
-| `paddingSM` / `marginSM` | 12 | Between T0 and T1 — tight chrome, compact groups |
-| `padding` / `margin` | 16 | T1 |
-| `paddingLG` / `marginLG` | 24 | T2 |
-
-Compliance Mantine theme mirrors these in `complianceAntdScalars` — see [project-binding-compliance-mantine](project-binding-compliance-mantine.md#spacing-ant--mantine).
-
-### Mantine `gap` / `p` / `m` shorthand (compliance)
-
-| Semantic role | Mantine key | px (compliance theme) |
-| ------------- | ----------- | --------------------- |
-| T0 small | `xs` | 8 |
-| Compact band | `sm` | 12 |
-| T1 middle | `md` | 16 |
-| T2 large | `lg` | 24 |
-| Section tail / shell stack | `xl` | 32 |
-
-**Decision quick pick:**
-
-| UI job | Prefer |
-| ------ | ------ |
-| `Stack` in toolbar, filter row, header actions | `gap="xs"` |
-| Page header action row | `gap="md"` |
-| `ComplianceLayout` page stack | `gap="lg"` |
-| Between detail sections | `lg` margin on section + `xs` inside card |
-| Empty state illustration block | `gap="sm"` |
 
 ## Anti-patterns
 
 | Avoid | Prefer |
 | ----- | ------ |
 | Same `gap` on shell, section, and field | Tiered T0/T1/T2 |
-| `gap-3` (12px) beside `gap-4` (16px) without role | Pick token key by relationship |
-| Margin-top chains instead of parent `Stack` gap | Parent owns vertical rhythm |
+| Different gap values without different roles | Pick tokens by relationship |
+| Margin-top chains instead of a parent-owned gap | Parent owns vertical rhythm |
 | Divider between every two fields | T1 whitespace |
 
 ## Related

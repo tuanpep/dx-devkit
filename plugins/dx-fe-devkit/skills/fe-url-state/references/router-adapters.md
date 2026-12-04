@@ -6,7 +6,7 @@ Do not guess the stack — read `fe-url-state` in project binding. Patterns belo
 
 - **Read/write:** `useSearchParams` from `react-router`
 - **Stable dependency:** `searchParams` reference is stable for `useEffect`; do **not** mutate the object in place without `setSearchParams`
-- **Types:** bridge through Zod parse on `Object.fromEntries(searchParams)` or framework helpers
+- **Types:** decode owned keys explicitly; use `searchParams.getAll(key)` for repeated array keys. `Object.fromEntries` silently drops earlier values for duplicate keys.
 - **Arrays:** `setSearchParams({ brand: ['nike', 'reebok'] })` supported
 
 Loader-based apps: consider parsing search in the route `loader` and passing typed data via `useLoaderData` to keep pages thin.

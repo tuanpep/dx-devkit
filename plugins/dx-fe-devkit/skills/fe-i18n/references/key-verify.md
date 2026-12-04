@@ -17,7 +17,7 @@ Commands come from binding only — never invent scripts.
 | Policy | When |
 | ------ | ---- |
 | **All locales ship together** | Enterprise apps with fixed locale set |
-| **WIP locale allowed** | Document locale code; verify excludes until ready |
+| **WIP locale allowed** | The binding must name the locale, permitted lag, and fallback; exclude only that documented scope until ready. Configured fallback alone does not exempt shipped keys from parity. |
 | **Fallback chain** | `en` → module default; missing key shows key or English |
 
 Do not copy English into `vi-VN` (or other) as **permanent** placeholder without translation ticket.

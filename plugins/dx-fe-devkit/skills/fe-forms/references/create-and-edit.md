@@ -17,21 +17,11 @@
 | **Id change** | When route param changes, `reset` new entity — never show stale previous record |
 | Concurrent edit | If binding supports version/etag, pass through mutation payload |
 
-### Preferred: `reset` on success fetch
+### Mount by confirmed record ID
 
-```typescript
-const { data, isSuccess } = useOrderQuery(id);
+Render `<OrderForm key={id} defaultValues={mapOrderToFormValues(data)} />` only after confirming `data` belongs to `id`. While the initial request is pending, show loading; if it fails, show the bound failure state rather than an indefinite skeleton.
 
-useEffect(() => {
-  if (isSuccess && data) {
-    reset(mapOrderToFormValues(data));
-  }
-}, [isSuccess, data, id, reset]);
-```
-
-### Alternative: remount
-
-`{isSuccess && <OrderForm key={id} defaultValues={...} />}` — valid when form is isolated child.
+Same-record background refetches must not replace a dirty draft. Never hydrate from previous-record placeholder data. If policy allows refreshing untouched fields, use [`reset(freshValues, { keepDirtyValues: true })`](https://react-hook-form.com/docs/useform/reset) with a `dirtyFields` subscription for the same record only.
 
 ## Dirty state
 

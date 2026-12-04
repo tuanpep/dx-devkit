@@ -8,8 +8,8 @@ Align legacy UI without big-bang rewrites.
 | ----- | ---- | ------------- |
 | **0** | Inventory + score sample flows | Read-only |
 | **1** | P0 across module | Trust, a11y, errors |
-| **2** | P1 per **job cluster** | All P1 lists, then all P1 details |
-| **3** | Shared primitives (project binding) | One async wrapper, one toolbar pattern; compliance → [project-binding-compliance-mantine](../../dx-ui/references/examples/project-binding-compliance-mantine.md) |
+| **2** | P1-priority gaps per **job cluster** | P1 queue/list screens, then P2 object detail screens |
+| **3** | Shared primitives (project binding) | One async wrapper, one toolbar pattern — [implement-handoff](implement-handoff.md) § Resolve binding first |
 | **4** | P2 polish | Optional |
 
 ## Strangler order (recommended)
@@ -23,14 +23,16 @@ Do not start with shared library extraction unless two screens already share the
 
 ## One pattern family per iteration
 
-| Iteration | Family | dx-ui refs |
-| --------- | ------ | ------------------ |
-| A | List chrome | page-templates P1, layout-design, search-and-filters |
-| B | Async states | feedback-states, notifications-and-messaging |
-| C | Tables | data-tables-density, selection-and-bulk-actions |
+Family names match [implement-handoff](implement-handoff.md).
+
+| Iteration | Families in scope (separate handoff rows) | `@dx-ui` refs |
+| --------- | ------ | ------------- |
+| A | List chrome + Queue / filter persistence | page-templates P1, layout-design, search-and-filters |
+| B | Messaging / copy | feedback-states, notifications-and-messaging |
+| C | Table density + Selection & bulk | data-tables-density, selection-and-bulk-actions |
 | D | Forms | forms-validation-ux, multi-step-flows |
-| E | Detail templates | page-templates P2 (P2a–P2d); approval flows → P2b before tabs/cards |
-| F | Hub home | page-templates P4 only when screen is app home / workbench |
+| E | Detail sub-template | page-templates P2 (P2a–P2d); approval → P2b before tabs/cards |
+| F | Workbench (P4) | page-templates P4 only when screen is app home / workbench |
 
 Complete verification for family A before starting B on the same screens if possible.
 
@@ -38,15 +40,15 @@ Complete verification for family A before starting B on the same screens if poss
 
 | Phase | Work | Screens | Exit criteria |
 | ----- | ---- | ------- | ------------- |
-| 1 | P0 gaps | S01–S05 | Scorecard no 0 on trust/a11y/feedback |
+| 1 | P0 gaps | S01–S05 | Trust, accessibility and feedback each score 2; all applicable dimensions above 0 before ship |
 | 2a | List alignment | S01,S04 | Dim 2 on template, navigation, search |
 | 2b | Detail sub-template | P2 screens | Dim 14 ≥ 1 (target 2) per [design-review-scorecard](../../dx-ui/references/design-review-scorecard.md) |
 | 2c | Workbench | P4 home | Dim 15 ≥ 1 (target 2) |
 
 ## Handoff to implementation
 
-UX plan ends with:
+UX plan ends with [implement-handoff](implement-handoff.md):
 
-- Gap IDs → tier → file/area **hint** (not mandatory file paths unless project binding provides them)
-- “Implement using project binding skill + structure conventions”
+- Gap IDs → tier → **family row** → `@fe-*` skill → binding area
+- Edit binding primitives; do not invent layout chrome
 - Verification steps from [verification](verification.md)

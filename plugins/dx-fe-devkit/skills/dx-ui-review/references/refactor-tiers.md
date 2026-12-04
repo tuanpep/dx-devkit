@@ -48,4 +48,4 @@ Scorecard **1** on spacing only; **2** on critical dims → P2 backlog.
 
 ## Conflicts
 
-If product spec contradicts `dx-ui`, **spec wins**—record as documented exception in gap report, not silent code drift.
+If product spec contradicts a design preference, record the approved exception in the gap report. Do not use a product exception to waive accessibility, security, or other mandatory requirements; escalate the conflict to the responsible owners before release.

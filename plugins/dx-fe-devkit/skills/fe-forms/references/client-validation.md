@@ -31,13 +31,13 @@ Rules live in **schema**, not duplicated in `register(..., { required: true })`.
 
 ## Numbers, dates, empty strings
 
-- HTML number inputs: `valueAsNumber` or `z.coerce.number()`.
-- Optional number: distinguish `""` vs `undefined` per API contract.
+- Normalize blank input before conversion: `valueAsNumber` can yield `NaN`; `z.coerce.number()` turns `""` into `0`.
+- Map blank optional numbers to the bound omitted/null representation and reject blank required numbers. Test blank and zero separately.
 - Dates: bind module formatter; store API format in schema transform.
 
 ## Dependent fields
 
-Use Zod `refine` with `path` on both fields for “confirm password” patterns.
+Use Zod `refine` with the path of the field that should show the error, such as `['confirmPassword']`. Use the bound schema API to emit multiple issues; a path is not a list of fields.
 
 ## Async client checks
 

@@ -36,7 +36,8 @@ function onMessage(event: MessageEvent) {
 }
 ```
 
-- Exact origin match — no substring `indexOf`.
+- Exact origin match - no substring `indexOf`.
+- When expecting a particular iframe or popup, also compare `event.source` to its window; origin alone does not identify the sender.
 - Schema-validate `event.data` (discriminated union / zod per binding).
 - Remove listener on unmount.
 

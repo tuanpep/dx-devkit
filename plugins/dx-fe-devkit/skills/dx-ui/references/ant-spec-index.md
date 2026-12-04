@@ -1,6 +1,6 @@
 # Ant Design `docs/spec/*` — skill coverage index
 
-Canonical URL root: https://ant.design/docs/spec/
+Start at the [Ant Design spec overview](https://ant.design/docs/spec/overview). Spec slugs below are relative to `ant.design/docs/spec/`.
 
 **Machine index:** https://ant.design/llms.txt · **Runtime tokens (v6):** https://ant.design/design.md
 

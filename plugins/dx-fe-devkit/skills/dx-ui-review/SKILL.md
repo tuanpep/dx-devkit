@@ -1,86 +1,101 @@
 ---
 name: dx-ui-review
 description: >-
-  Reviews existing enterprise application UI against dx-ui design
-  language and produces evidence-based gap reports and minimal refactoring plans.
-  Use when auditing screens, PR UX review, aligning legacy list/detail/form
-  flows, fixing layout/feedback/permissions/messaging drift, or planning
-  incremental UX refactors. Requires dx-ui for criteria (scorecard dims 14–15
-  for P2 detail and P4 workbench); implementation mapping stays in project
-  binding skills. Does not prescribe component libraries.
+  Review existing enterprise app UI against dx-ui. Produce evidence-based gap
+  reports and minimal refactor plans. Use for screen audits, PR UX review,
+  legacy list/detail/form alignment, layout/feedback/permissions/messaging
+  drift, or incremental UX refactors. Criteria come from dx-ui (scorecard
+  dims 14–15 for P2 detail and P4 workbench). Implementation mapping stays in
+  project binding. Does not prescribe component libraries.
 ---
 
-# DX product UI — review & refactor
+# DX product UI — review and refactor
 
-**Criteria source:** `@dx-ui` (all judgments cite a specific reference there).
+**Criteria:** `@dx-ui`. Every judgment cites a specific reference there.
 
-**This skill:** how to **audit** what exists and **plan** changes—not full design language prose.
+**This skill:** audit what exists and plan changes. Not the design-language prose.
 
 ## When to use
 
 | Trigger | Mode |
 | ------- | ---- |
 | PR touches operational UI | Review only |
-| Legacy screen inconsistent with siblings | Refactor plan |
+| Legacy screen drifts from siblings | Refactor plan |
 | Pre-release module pass | Inventory + phased plan |
-| Bug filed as “confusing UX” | Targeted audit on one flow |
+| Bug filed as confusing UX | Targeted audit on one flow |
 
-## Skill stack
+## Cross-skill and out of scope
 
 ```text
-dx-ui                 ← what “good” means (patterns + refs)
+dx-ui                 ← what good means (patterns + refs)
 dx-ui-review          ← this skill (process + outputs)
-<project-binding>     ← optional: routes, primitives, verify commands
+<project-binding>     ← routes, primitives, verify commands
 ```
 
-**Example Mantine binding:** [project-binding-compliance-mantine](../dx-ui/references/examples/project-binding-compliance-mantine.md) — criteria still from `dx-ui` only; implementation from repo binding.
+**Binding:** resolve consumer first — [implement-handoff](references/implement-handoff.md) § Resolve binding first.
+
+Do not invent design criteria, pick a component library, or change business behavior in the review. Route implementation through the handoff only when implementation is requested.
+
+## Read by task
+
+| Task | Reference |
+| ---- | --------- |
+| Audit steps | [audit-workflow](references/audit-workflow.md) |
+| Screen inventory | [screen-inventory](references/screen-inventory.md) |
+| Gap / PR templates | [gap-report-template](references/gap-report-template.md) |
+| Filled exemplar | [sample-gap-report](references/examples/sample-gap-report.md) |
+| Refactor tiers | [refactor-tiers](references/refactor-tiers.md) |
+| Phased plan | [incremental-refactor](references/incremental-refactor.md) |
+| Code handoff | [implement-handoff](references/implement-handoff.md) |
+| After change | [verification](references/verification.md) |
 
 ## Workflow
 
-1. **Scope** — screens, routes, or files in scope; out of scope explicit. See [audit-workflow](references/audit-workflow.md).
-2. **Inventory** — one row per screen: pattern ID, **P2 sub-template when P2**, primary user job. [screen-inventory](references/screen-inventory.md).
-3. **Classify** — P1–P7 per screen via `dx-ui` [context-to-choices](../dx-ui/references/context-to-choices.md); for **P2**, name **P2a–P2d** sub-template; load matching `@dx-ui` refs (layout, templates, overlays).
-4. **Score** — `dx-ui` → [design-review-scorecard](../dx-ui/references/design-review-scorecard.md) per screen or flow (rows **14–15** when pattern is P2 / P4).
-5. **Gap report** — [gap-report-template](references/gap-report-template.md); every gap links `dx-ui/references/<file>.md`.
-6. **Prioritize** — [refactor-tiers](references/refactor-tiers.md): P0 blockers → P1 alignment → P2 polish.
-7. **Plan diff** — minimal changes; no drive-by refactors. [incremental-refactor](references/incremental-refactor.md).
-8. **Verify** — [verification](references/verification.md); re-score changed screens.
+1. **Scope** — screens, routes, or files in. Out of scope explicit. [audit-workflow](references/audit-workflow.md)
+2. **Inventory** — one row per screen: pattern ID, **P2 sub-template when P2**, primary job. [screen-inventory](references/screen-inventory.md)
+3. **Classify** — P1–P7 via `@dx-ui` [context-to-choices](../dx-ui/references/context-to-choices.md). **P2:** name **P2a–P2d**. Load matching refs
+4. **Score** — [design-review-scorecard](../dx-ui/references/design-review-scorecard.md). Rows **14–15** when P2 / P4
+5. **Gap report** — [gap-report-template](references/gap-report-template.md). Every gap links `dx-ui/references/<file>.md`
+6. **Prioritize** — [refactor-tiers](references/refactor-tiers.md): P0 → P1 → P2 polish
+7. **Plan diff** — minimal change. One pattern family per PR. [incremental-refactor](references/incremental-refactor.md)
+8. **Handoff** — family → `@fe-*` + binding primitives. [implement-handoff](references/implement-handoff.md)
+9. **Verify** — [verification](references/verification.md). Re-score changed screens
 
-Track follow-up work in the product issue tracker (e.g. `bd` where the repo uses it).
+Track follow-up in the product issue tracker.
 
 ## Review-only output (PR)
 
-Use the **short** sections in [gap-report-template](references/gap-report-template.md) “PR review”.
+Short sections in [gap-report-template](references/gap-report-template.md) “PR review”.
 
 ## Refactor output (initiative)
 
-Use **full** gap report + phased table in [incremental-refactor](references/incremental-refactor.md).
+Full gap report + phased table + implement-handoff rows. Exemplar: [sample-gap-report](references/examples/sample-gap-report.md).
 
 ## Agent rules
 
-- **Read** relevant `dx-ui` reference **before** scoring—not from memory.
-- Compare to **another screen with the same job** in the product when one exists (sibling), not an invented layout.
-- Propose **smallest** change that fixes the gap; separate P2 unless user asks for polish pass.
-- Do not rename or swap **component library** APIs in the UX plan—that belongs in implementation with project binding.
-- Do not change **business behavior** without domain/product spec.
+- Read the relevant `@dx-ui` reference before scoring. Do not score from memory.
+- Compare to a sibling screen with the same job when one exists.
+- Smallest change that fixes the gap. Defer polish (tier P2) unless asked.
+- Do not rename or swap component-library APIs in the UX plan. That is implement-handoff + binding.
+- Do not change business behavior without a domain/product spec.
 
-## Anti-patterns (this skill)
+## Anti-patterns
 
 | Avoid | Do instead |
 | ----- | ---------- |
-| Generic “improve UX” bullets | Scored dimensions + cited ref |
-| Rewrite entire page for one P1 gap | Tiered plan |
-| Mixing code architecture into UX report | Pointer to project structure skill at implement time |
-| Scoring without keyboard/empty/error check | [verification](references/verification.md) minimum |
+| Generic “improve UX” bullets | Scored dimensions + cited `@dx-ui` ref |
+| Rewrite the page for one P1 gap | Tiered plan ([refactor-tiers](references/refactor-tiers.md)) |
+| Architecture inside the UX report | [implement-handoff](references/implement-handoff.md) at code time |
+| Score with no keyboard/empty/error check | [verification](references/verification.md) minimum |
 
 ## Examples
 
-**List loses filters on back from detail** — P1 navigation loop; score dim 2 low; fix: persist query state; ref `dx-ui` search-and-filters + layout-design; tier P1.
+**List loses filters on back from detail** — dim 2 low. Family: Queue / filter persistence. Refs `search-and-filters` + `layout-design`. Tier P1.
 
-**Error toast only “Failed”** — microcopy + notifications; tier P0 if blocks recovery.
+**Error toast only “Failed”** — Family: Messaging / copy. Tier P0 if recovery is blocked.
 
-**Primary record opens in modal** — overlays-decision-tree violation; tier P0 or P1 depending on product spec.
+**Primary record opens in a modal** — Family: Overlay choice. Tier P0 or P1 per product spec.
 
-**Approval detail in tabs only** — P2 classified but sub-template wrong; score dim 14 at 0; fix: P2b document layout + workflow actions in header/footer; ref `page-templates` § P2b; tier P1.
+**Approval detail in tabs only** — dim 14 at 0. Family: Detail sub-template → P2b. Ref `page-templates` § P2b. Tier P1.
 
-**Login lands on full data table** — mislabeled P4; score dim 1/15 low; fix: hub modules (5–9) + route to P1 list; ref `page-templates` § P4; tier P1.
+**Login lands on a full data table** — dim 1/15 low. Family: Workbench (P4). Ref `page-templates` § P4. Tier P1.

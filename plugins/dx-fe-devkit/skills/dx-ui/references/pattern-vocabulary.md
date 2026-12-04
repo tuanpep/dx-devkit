@@ -14,6 +14,8 @@ Canonical names aligned with Ant [overview](https://ant.design/docs/spec/overvie
 | P6 | **Result** | Post-submit clarity | Outcome, next step CTA |
 | P7 | **Exception** | Failure recovery | Reason, fix, escape hatch |
 
+**P4 is not triage:** sustained list+detail → P1+P2 or [layout-design](layout-design.md), not a workbench hub.
+
 ## State dimensions (orthogonal to page type)
 
 | Dimension | Values |

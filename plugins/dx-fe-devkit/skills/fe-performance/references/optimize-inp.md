@@ -1,6 +1,6 @@
 # Optimize INP (interactions)
 
-INP reflects **worst** interaction latency across the visit (p75 field). Admin apps: filters, row actions, tabs, drawers, combobox search.
+INP reflects a visit's longest qualifying interaction latency, sometimes excluding outliers; evaluate the p75 across visits. Admin apps: filters, row actions, tabs, drawers, combobox search.
 
 ## Handler discipline
 
@@ -9,7 +9,7 @@ INP reflects **worst** interaction latency across the visit (p75 field). Admin a
 | Keep click/submit handlers short; async I/O after first paint | Sync 50ms+ work in `onClick` (parse, sort 10k rows, analytics batch) |
 | `startTransition` for expensive tree updates (React 18+) | `setState` whole table dataset on each keypress without debounce |
 | Debounce search inputs (module convention) | Hit API on every character when binding says debounced |
-| Move telemetry to `queueMicrotask` / `requestIdleCallback` | Third-party tag firing synchronously on click |
+| Defer noncritical telemetry to a later task or idle time, with a bounded fallback where delivery matters | Heavy `queueMicrotask` work: microtasks run before the browser can paint |
 
 ## Rendering
 
@@ -20,7 +20,7 @@ INP reflects **worst** interaction latency across the visit (p75 field). Admin a
 ## React Query
 
 - Optimistic updates only when mutation is fast; avoid refetching entire list synchronously on success.
-- `placeholderData` / skeleton for filter changes — don't block paint on `isFetching` for entire page ([server-state](../../fe-architecture/references/server-state.md)).
+- Use a skeleton or binding-approved placeholder policy for filter changes; do not show stale rows as matching new filters. Avoid blocking the whole page on `isFetching` ([server-state](../../fe-architecture/references/server-state.md)).
 
 ## Profiling loop
 

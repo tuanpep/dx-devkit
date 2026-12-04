@@ -23,7 +23,7 @@ errors.network
 ## Rules
 
 - **Stable** keys — do not encode English sentence as key (`clickHereToSave`).
-- Lowercase dot segments; no spaces.
+- Use dot-separated segments without spaces. Follow bound segment casing; examples use lower camel case for multiword segments.
 - Pluralization via i18n library plural rules — not `item` vs `items` duplicate keys unless needed.
 - Reuse `common.*` for shared actions — do not copy `Save` per feature.
 

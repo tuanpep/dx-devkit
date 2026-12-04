@@ -27,7 +27,7 @@ Binding prefix wins. Typical enterprise + ticket tracker:
 | GitFlow feature | `develop` |
 | Hotfix | `main` (GitFlow) |
 
-Confirm with `git fetch` before create.
+These are examples, not overrides: resolve actual base from binding. Check local and remote-tracking state; fetch if authorized and needed. If the base cannot be established, ask rather than guessing.
 
 ## Long-lived branches
 

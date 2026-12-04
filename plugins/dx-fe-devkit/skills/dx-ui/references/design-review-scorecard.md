@@ -1,6 +1,6 @@
 # Design review scorecard (hard mode)
 
-Score each dimension **0–2** before approving UI work. **Minimum ship: 2 on trust, accessibility, feedback; none at 0.**
+Score each applicable dimension **0–2** before approving UI work. **Minimum ship: 2 on trust, accessibility, feedback; none at 0.** Use **—** for genuinely inapplicable dimensions and **unverified** when evidence is missing; an unverified applicable dimension is not a passing score. Record the missing check and do not claim the ship gate passed.
 
 For **P2** screens, also score row **14** (required). For **P4** screens, also score row **15** (required). Use **—** in the output table when a conditional row does not apply.
 

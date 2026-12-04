@@ -6,7 +6,7 @@ Maps **dx-ui** patterns to a sample **catalog-management** module after a Mantin
 | --------- | ------- |
 | Module `AGENTS.md` (in consumer repo) | Routes, domain UX, ship scope |
 | Glob-scoped Cursor rule (optional) | Agent constraints under `catalog-management/**` |
-| [@fe-architecture project-binding](../../fe-architecture/references/project-binding.md) | Module/feature layout, not visual primitives |
+| [@fe-architecture project-binding](../../../fe-architecture/references/project-binding.md) | Module/feature layout, not visual primitives |
 
 ## Skill stack (catalog UI work)
 
@@ -49,7 +49,9 @@ Unlayered component imports prevent unlayered shell resets from automatically ou
 
 ## Spacing (Ant → Mantine)
 
-Design language: [spacing-hierarchy](../../dx-ui/references/spacing-hierarchy.md) (T0/T1/T2). Tokens: `ui/theme/complianceAntdTokens.ts` (regenerate via `scripts/generate-antd-tokens.mjs`).
+Design language: [spacing-hierarchy](../spacing-hierarchy.md) (T0/T1/T2). Tokens: `ui/theme/complianceAntdTokens.ts` (regenerate via `scripts/generate-antd-tokens.mjs`).
+
+These values are sample theme overrides, not Mantine defaults. Mantine's [spacing variables](https://mantine.dev/styles/css-variables/#spacing-variables) come from the active theme.
 
 | dx-ui tier | Ant scalar | Mantine `theme.spacing` | Typical compliance usage |
 | ---------- | ---------- | ------------------------- | ------------------------ |
@@ -81,13 +83,13 @@ Queue context (search, filters, page) must survive open/return. Case **detail** 
 
 ## Page recipes (CRUD)
 
-Canonical region stacks for catalog CRUD. Criteria: `@dx-ui` [page-templates](page-templates.md) + [layout-design](layout-design.md). Overlay policy stays in AGENTS.md (group dialogs; record detail route; document-prep fullscreen).
+Canonical region stacks for catalog CRUD. Criteria: `@dx-ui` [page-templates](../page-templates.md) + [layout-design](../layout-design.md). Overlay policy stays in AGENTS.md (group dialogs; record detail route; document-prep fullscreen).
 
 | ID | Pattern | Region stack |
 | -- | ------- | ------------ |
 | **R1** | List / queue (P1) | `ComplianceLayout` → `CompliancePageHeader` (title + module actions; create leftmost among positives) → optional context strip (status/scope) → `ListToolbar` → `ComplianceResultRegion` + `ComplianceQueryResults` → table (bounded scroll) |
 | **R2** | Object detail (P2) | `ComplianceLayout` → `ComplianceDetailPageFrame` wide → `ComplianceBackAction` → detail header (id + status + trailing actions) → `ComplianceDetailSection` stack (T2 between) |
-| **R3** | Detail + rail (P2x) | `ComplianceRecordDetailPageShell` only when exchange/comments rail is in product scope (non-draft case, explanations) |
+| **R3** | Detail + optional rail (P2 subtype chosen by job) | `ComplianceRecordDetailPageShell` only when exchange/comments rail is in product scope (non-draft case, explanations) |
 | **R4** | Form create/edit (P3) | `ComplianceLayout` → `ComplianceFormPageFrame` (`backAction` + `title` T0; body T1) → sections (T2) → `ComplianceFormActions`; dirty-back confirm on long creates/edits |
 | **R5** | Nested queue on detail | Inside `ComplianceDetailSection`: stacked `ListToolbar` → `ComplianceQueryResults` + table; section create CTA in section `actions` |
 | **X1** | Create workbench | Order create: sticky header (back + title + Save draft/Submit), scroll body, full width (same as R4); dirty-back confirm |
@@ -103,7 +105,7 @@ Canonical region stacks for catalog CRUD. Criteria: `@dx-ui` [page-templates](pa
 | ---------- | --------------- | ----------------- |
 | P1 list + toolbar | `ui/layout/ListToolbar.tsx`, `CompliancePageHeader` | `Group`, `Stack`, `TextInput` |
 | P2 detail frame | `ComplianceDetailPageFrame` in `ComplianceRecordExchangeLayout.tsx` | full-width SSOT (`wide`/`narrow` both `max-w-full`) |
-| P2x detail + rail | `ComplianceRecordDetailPageShell` | split + exchange rail |
+| P2 detail + optional rail | `ComplianceRecordDetailPageShell` | Product-specific shell variant, not a separate UX subtype |
 | P3 form frame | `ComplianceFormPageFrame` in `ComplianceRecordExchangeLayout.tsx` | `compliancePageFrameStyle` |
 | Data table | `ui/display/table/ComplianceDataTable.tsx` → `DataTable.tsx` | `Table`, `Pagination`, `Select`, `Loader` |
 | Table header chrome | Theme `Table` `th` + `COMPLIANCE_TABLE_HEADER_*` in `complianceTable.ts` | `fw` 600, `sm`, muted `#f9fafb`, sentence case; `ComplianceServerSortHeader` / sort buttons must match |
@@ -158,7 +160,7 @@ May remain until explicitly replaced; **retention ≠ migration complete**:
 | New or touched screen | Score with `@dx-ui`; implement with this binding + Mantine direct imports |
 | PR UX review | `@dx-ui-review` — cite `dx-ui/references/*`; implementation hints from this file |
 | Visual-only swap | Keep RHF, TanStack state, permissions, i18n keys, mutation payloads |
-| Shared primitive | Follow `@fe-architecture` [module-ui-component-packages](../../fe-architecture/references/module-ui-component-packages.md) — **no** Mantine re-export barrels |
+| Shared primitive | Follow `@fe-architecture` [module-ui-component-packages](../../../fe-architecture/references/module-ui-component-packages.md) — **no** Mantine re-export barrels |
 
 ## Anti-patterns (compliance + Mantine)
 
@@ -178,4 +180,4 @@ May remain until explicitly replaced; **retention ≠ migration complete**:
 | Focused test | `yarn nx run admin:test --runInBand --runTestsByPath <spec>` |
 | Manual | `yarn start` → **4200** — keyboard path, loading/empty/error on affected route |
 
-After UX refactor, rerun [dx-ui-review verification](../../dx-ui-review/references/verification.md) minimum checks.
+After UX refactor, rerun [dx-ui-review verification](../../../dx-ui-review/references/verification.md) minimum checks.

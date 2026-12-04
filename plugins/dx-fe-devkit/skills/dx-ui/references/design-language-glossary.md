@@ -9,7 +9,7 @@ Neutral terms used across this skill. Use in specs and reviews; map to your desi
 | **Toolbar** | Search, filters, bulk actions above a data set |
 | **Queue / list** | Paginated or scrollable collection users triage (P1) |
 | **Object detail** | Single record primary view (P2) |
-| **Workbench** | Multi-pane layout: selection + detail + context (P4) |
+| **Workbench** | Role-oriented home or task hub with shortcuts and modules (P4); sustained selection + detail is P1 + P2 master-detail |
 | **Overlay** | Dialog, drawer, popover, menu—floats above page |
 | **Panel** | Non-blocking side region beside main content |
 | **Design token** | Semantic variable for color, spacing, type, elevation |

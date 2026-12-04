@@ -66,7 +66,7 @@ Detail pages: back + title in header; sections as cards or grouped blocks with l
 | **Fluid main column** | Default admin—use horizontal padding tokens at viewport edges |
 | **12-column grid** | Multi-column forms, dashboard cards, split panels |
 | **Max content width** | Long prose or settings readability—center or left-align per product |
-| **Fixed + fluid pair** | Master–detail workbench: narrow master list, fluid detail |
+| **Fixed + fluid pair** | Master–detail triage: narrow master list, fluid detail |
 
 **Fit for purpose:** pick grid mode from user goal—triaging queues needs wide table; reading policy text needs narrow measure—not one global max-width.
 
@@ -78,9 +78,11 @@ Breakpoints:
 | Medium | Collapse nav to icon; reduce nonessential columns |
 | Narrow | Stack master/detail; keep filters in drawer; table still **bounded scroll** inside region |
 
-## Master–detail and workbench (P4)
+## Workbench (P4) and master–detail (P1 + P2)
 
 **Workbench home (Ant):** 5–9 modules on first screen; role-based tiles; **known destination** shortcuts vs **discovery** (todo, guide). See [ant-design-comprehensive-guide](ant-design-comprehensive-guide.md) §10.
+
+**Master–detail triage:** a P1 list and P2 detail work together; it is not a P4 home.
 
 ```text
 +--------+---------------------------+-----------+
@@ -139,7 +141,7 @@ Headers sit **closer** to their content than to the previous section’s content
 | P1 List | Toolbar + table region height fills viewport remainder |
 | P2 Detail | Section stack; optional 2-column only for short label/value pairs |
 | P3 Form | Single column default; section headings; sticky actions |
-| P4 Workbench | Column split; define collapse rules |
+| P4 Workbench | Role-oriented hub modules and shortcuts; define responsive arrangement |
 | P5 Settings | Nav column + content column; search in nav when deep |
 | P6/P7 Result/Exception | Narrow centered column acceptable |
 

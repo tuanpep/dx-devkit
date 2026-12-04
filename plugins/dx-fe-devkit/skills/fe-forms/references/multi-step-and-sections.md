@@ -2,16 +2,6 @@
 
 **UX SSOT:** [multi-step-flows](../../dx-ui/references/multi-step-flows.md) + [forms-validation-ux](../../dx-ui/references/forms-validation-ux.md).
 
-## When to use
-
-| Fields | Pattern |
-| ------ | --------- |
-| &lt;10 | Single page sections |
-| 7–15 | Grouped sections |
-| &gt;15 / phased | Stepper or routed wizard |
-
-Not modal wizard for 20+ fields — route P3 page.
-
 ## Single form, multiple steps (RHF)
 
 | Technique | Note |
