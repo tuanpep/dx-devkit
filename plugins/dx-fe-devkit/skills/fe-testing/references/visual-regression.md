@@ -1,5 +1,7 @@
 # Visual regression
 
+When visual checks are not bound, record the gap using [visual evidence tiers](../../dx-ui-review/references/verification.md#visual-evidence). Use seeded signed-in fixtures; never commit auth state or baseline images containing real user data. Include forced colors when relevant to the change.
+
 Pixel comparison against reviewed baselines. Opt-in: use it when the binding defines a visual command and baseline store. Token system and story contract: `@dx-tokens` [storybook-contract](../../dx-tokens/references/storybook-contract.md).
 
 ## When to use

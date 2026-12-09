@@ -11,7 +11,7 @@
 | `dx-tokens` | Design-token layers, single source and generate command, theming/brand/dark pipeline, token governance and raw-value lint, Storybook state contract |
 | `fe-naming` | Identifiers, paths, hooks, tests, query keys, i18n key *path shape* |
 | `fe-forms` | RHF/Zod, create/edit, server errors, wizards (UX from `dx-ui`) |
-| `fe-testing` | Trophy levels, RTL, MSW, Query, forms, a11y, Playwright scope |
+| `fe-testing` | Trophy levels, RTL, MSW, Query, forms, a11y, Playwright scope, visual regression (binding) |
 | `fe-i18n` | Keys workflow, ICU/RTL, formatters, CI verify (copy from `dx-ui`) |
 | `fe-security` | XSS, auth/BFF, CSRF, redirects, uploads, CSP, embeds |
 | `fe-performance` | CWV (LCP/INP/CLS), budgets, SPA route timings, enterprise tables |
@@ -25,7 +25,9 @@
 | `fe-upgrades` | Dependency and major upgrades: official guide first, one major per PR, codemods, future flags, lockfile/bot/overrides policy, MF version skew, rollback |
 | `fe-data-sync` | Optimistic updates and rollback, 409/412 conflicts, polling vs SSE/WebSocket, event-driven invalidation, retry/offline |
 
-**Intentional splits:** `dx-ui` (implement criteria) vs `dx-ui-review` (audit process). `fe-performance` (optimize CWV) vs `fe-observability` (emit/report). `fe-naming` (key path shape) vs `fe-i18n` (workflow/ICU/verify). `dx-ui` (what good looks like) vs `dx-tokens` (token system that implements it). `fe-security` (tokens, CSRF, redirects) vs `fe-session` (session lifecycle UX). `fe-architecture` (query keys, layers) vs `fe-data-sync` (sync behavior on top) vs `fe-api-contract` (backend contract consumption).
+| `fe-components` | Mantine wrapper APIs, theme consumption, styling and color scheme |
+
+**Intentional splits:** `dx-ui` (implement criteria) vs `dx-ui-review` (audit process). `fe-performance` (optimize CWV) vs `fe-observability` (emit/report). `fe-naming` (key path shape) vs `fe-i18n` (workflow/ICU/verify). `dx-ui` (visual criteria), `dx-tokens` (token source and governance), `fe-components` (Mantine implementation), and `fe-mantine` (API lookup). `fe-security` (tokens, CSRF, redirects) vs `fe-session` (session lifecycle UX). `fe-architecture` (query keys, layers) vs `fe-data-sync` (sync behavior on top) vs `fe-api-contract` (backend contract consumption).
 
 **Out of scope (first-party):** marketing sites, non-React stacks, full DevOps/CDN, Next.js App Router / Tailwind / shadcn / React Native as kit skills.
 
@@ -58,5 +60,6 @@ Repo facts: one [repo-binding-template.md](repo-binding-template.md) (or split f
 | Client resilience | `fe-errors` | — |
 | Telemetry emit | `fe-observability` | Vendor SDK in binding |
 | Feature flags | `fe-flags` | Flag service IAM → platform |
-| React composition | — | PatternsDev + Vercel `composition-patterns` |
+| React composition, component APIs | `fe-components` (Mantine) | PatternsDev + Vercel `composition-patterns` (add-on) |
+| Theme, tokens, styling, dark mode | `fe-components` (Mantine v7+) | Other stacks out of scope |
 | Mantine APIs | `fe-mantine` | `mantinedev/skills` (user-level) |

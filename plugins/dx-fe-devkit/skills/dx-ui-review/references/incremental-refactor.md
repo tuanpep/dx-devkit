@@ -34,6 +34,7 @@ Family names match [implement-handoff](implement-handoff.md).
 | E | Detail sub-template | page-templates P2 (P2a–P2d); approval → P2b before tabs/cards |
 | F | Workbench (P4) | page-templates P4 only when screen is app home / workbench |
 | G | Color / contrast | color-and-contrast, accessibility-wcag |
+| H | Power interaction | keyboard-and-power-use, accessibility-wcag |
 
 Complete verification for family A before starting B on the same screens if possible.
 

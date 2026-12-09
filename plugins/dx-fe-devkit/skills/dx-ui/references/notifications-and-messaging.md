@@ -24,6 +24,8 @@ How to surface outcomes without stealing focus from operational work.
 | **Modal** | Yes | Until dismissed | Confirm destroy, blocking error needing decision |
 | **Empty / error region** | In content area | Until state changes | List fetch failed—[feedback-states](feedback-states.md) |
 
+Exception: **undo toasts** stay ≈8–10s and pause while hovered or focused ([keyboard-and-power-use](keyboard-and-power-use.md) § Undo vs confirm).
+
 ## Decision tree
 
 ```text

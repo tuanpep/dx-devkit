@@ -4,7 +4,7 @@ Ant sources: [colors](https://ant.design/docs/spec/colors), [contrast](https://a
 
 ## Scope and floor
 
-Applies to every screen. Floor is WCAG 2.1 AA; target 2.2 AA ([accessibility-wcag](accessibility-wcag.md)). Ratios come from WCAG, not from Ant's contrast page (that page covers visual hierarchy, not ratios).
+Applies to every screen. Floor is WCAG 2.2 AA ([accessibility-wcag](accessibility-wcag.md)). Ratios come from WCAG, not from Ant's contrast page (that page covers visual hierarchy, not ratios).
 
 | Criterion | Rule |
 | --------- | ---- |

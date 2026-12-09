@@ -36,6 +36,7 @@ Export scope (selected / page / all matching) follows the same rule: [export-imp
 - Always confirm with count and consequence.
 - Show **partial failure** summary if API returns per-item errors—do not silent fail.
 - No optimistic remove of all rows before server ack for regulated data.
+- Undo toast vs confirm by reversibility: [keyboard-and-power-use](keyboard-and-power-use.md) § Undo vs confirm.
 
 ## Relation to row actions
 

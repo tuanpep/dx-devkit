@@ -56,6 +56,8 @@ Performance at scale (virtualization, row keys, a11y of recycled rows): `@fe-per
 | Sort | Header; sync to query key |
 | Filter | Toolbar—not per-column hidden unless power-user table |
 
+Inline cell edit, row reorder, keyboard row navigation: [keyboard-and-power-use](keyboard-and-power-use.md).
+
 ## Pagination vs infinite scroll
 
 | Mode | Use when |
