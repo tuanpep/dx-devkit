@@ -1,8 +1,8 @@
 {
   "name": "dx-fe-devkit",
   "displayName": "DX FE DevKit",
-  "version": "0.6.0",
-  "description": "Enterprise React agent kit (16 skills): fe-kit hub, fe-architecture, dx-ui, dx-ui-review, fe-testing, fe-forms, fe-i18n, fe-security, fe-performance, fe-errors, fe-observability, fe-flags, fe-naming, fe-mantine, fe-git-workflow, fe-url-state. One repo-binding template.",
+  "version": "0.8.0",
+  "description": "Enterprise React agent kit (21 skills) for admin UX and redesign, design tokens, architecture, testing, API contracts, data sync, sessions, and upgrades. Start with fe-kit.",
   "author": {
     "name": "dx-fe-devkit"
   },

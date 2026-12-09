@@ -27,6 +27,7 @@ Same-record background refetches must not replace a dirty draft. Never hydrate f
 
 - Track `formState.isDirty` for cancel confirm ([forms-validation-ux](../../dx-ui/references/forms-validation-ux.md)).
 - After successful save: `reset(getValues())` or navigate away per product.
+- Token expiry mid-edit: keep the form mounted and re-auth in place — `@fe-session` [session-expiry-and-reauth](../../fe-session/references/session-expiry-and-reauth.md).
 
 ## Cancel
 

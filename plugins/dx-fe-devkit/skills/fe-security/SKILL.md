@@ -10,7 +10,7 @@ description: >-
 
 # FE security
 
-Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#security-fe-security) via `@fe-kit` [resolve-binding](../fe-kit/references/resolve-binding.md).
+Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#security-fe-security) via `@fe-kit` [resolve-binding](../fe-kit/references/resolve-binding.md). Schema: [project-binding-schema](references/project-binding-schema.md).
 
 **FE role:** block obvious client footguns. Server still enforces. UI hide ≠ authorization ([authorization-ui](references/authorization-ui.md), [@dx-ui permissions-ux](../dx-ui/references/permissions-ux.md)).
 
@@ -37,6 +37,7 @@ Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#security-f
 | Hide button, route guard, role UI | [authorization-ui](references/authorization-ui.md) |
 | iframe, MF remote, `postMessage`, chat widget | [third-party-and-embeds](references/third-party-and-embeds.md) |
 | PR / release gate | [spa-checklist](references/spa-checklist.md) |
+| Binding fields | [project-binding-schema](references/project-binding-schema.md) |
 
 ## Workflow
 
@@ -56,6 +57,7 @@ Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#security-f
 | Public env, layer smells | `@fe-architecture` [architectural-smells](../fe-architecture/references/architectural-smells.md) |
 | MF remotes, shell | `@fe-architecture` [nx-and-mf](../fe-architecture/references/nx-and-mf.md) |
 | File fields | `@fe-forms` |
+| Session expiry / idle / multi-tab / tenant switch UX | `@fe-session` |
 | Flag gates (not authz) | `@fe-flags` |
 | Error reporting / PII scrub | `@fe-observability` |
 | Boundaries / correlation ids | `@fe-errors` |

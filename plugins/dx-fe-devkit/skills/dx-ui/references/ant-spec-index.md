@@ -25,11 +25,11 @@ This file maps **every Ant spec doc** to **local dx-ui references**. **Detailed 
 
 | Ant doc | URL | Local ref | Notes |
 | ------- | --- | --------- | ----- |
-| Colors | [colors](https://ant.design/docs/spec/colors) | [visual-foundations](visual-foundations.md) | System vs product palette; restrained enterprise use |
+| Colors | [colors](https://ant.design/docs/spec/colors) | [visual-foundations](visual-foundations.md), [color-and-contrast](color-and-contrast.md) | System vs product palette; restrained enterprise use |
 | Layout | [layout](https://ant.design/docs/spec/layout) | [layout-design](layout-design.md), [spacing-hierarchy](spacing-hierarchy.md) | 8px grid unit, 24-col, adaptation |
 | Font | [font](https://ant.design/docs/spec/font) | [visual-foundations](visual-foundations.md) | 14px base density |
 | Icons | [icon](https://ant.design/docs/spec/icon) | [visual-foundations](visual-foundations.md) | Icon + label for meaning |
-| Dark mode | [dark](https://ant.design/docs/spec/dark) | [visual-foundations](visual-foundations.md) | Algorithm + surface ladder |
+| Dark mode | [dark](https://ant.design/docs/spec/dark) | [visual-foundations](visual-foundations.md), [color-and-contrast](color-and-contrast.md) | Algorithm + surface ladder |
 | Shadow | [shadow](https://ant.design/docs/spec/shadow) | [visual-foundations](visual-foundations.md), `design.md` elevation | Flat-first; popup tiers |
 | Motion | [motion](https://ant.design/docs/spec/motion) | [motion-feedback](motion-feedback.md) | Durations / easings as tokens |
 | Illustration | [illustration](https://ant.design/docs/spec/illustration) | [feedback-states](feedback-states.md) § Illustrations | Empty/exception art; invitation pairing |
@@ -46,7 +46,7 @@ This file maps **every Ant spec doc** to **local dx-ui references**. **Detailed 
 | ------- | --- | --------- |
 | Proximity | [proximity](https://ant.design/docs/spec/proximity) | [spacing-hierarchy](spacing-hierarchy.md) |
 | Alignment | [alignment](https://ant.design/docs/spec/alignment) | [spacing-hierarchy](spacing-hierarchy.md), [ant-design-deep](ant-design-deep.md) |
-| Contrast | [contrast](https://ant.design/docs/spec/contrast) | [visual-foundations](visual-foundations.md), [accessibility-wcag](accessibility-wcag.md) |
+| Contrast | [contrast](https://ant.design/docs/spec/contrast) | [visual-foundations](visual-foundations.md), [accessibility-wcag](accessibility-wcag.md), [color-and-contrast](color-and-contrast.md) |
 | Repetition | [repetition](https://ant.design/docs/spec/repetition) | [design-language-glossary](design-language-glossary.md), SKILL principle Familiarity |
 
 ---

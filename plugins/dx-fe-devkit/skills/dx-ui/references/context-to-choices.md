@@ -94,7 +94,7 @@ Full tree: [overlays-decision-tree](overlays-decision-tree.md).
 | “Master–detail triage” | P1 browse/work queue + detail pane — [layout-design](layout-design.md); not P4 hub |
 | “Dashboard / home after login” | P4; 5–9 modules; shortcuts + focus; [page-templates](page-templates.md) § P4 |
 | “Module settings” | P5; comfortable; search if >~15 entries |
-| “Import file / batch” | P1 header action → drawer/dialog preview → progress; P6 if heavy |
+| “Import file / batch” | P1 header action → drawer/dialog preview → progress; P6 if heavy — flow: [export-import-print](export-import-print.md#import) |
 | “Comments on record” | P2 + side panel/rail — [collaboration-surfaces](collaboration-surfaces.md) |
 
 ## 9. Ambiguous context

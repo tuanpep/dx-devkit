@@ -1,6 +1,6 @@
 # DX FE DevKit
 
-Enterprise React agent kit: architecture, admin UX, tests, i18n, security, performance, forms, errors, flags, and Mantine. Sixteen skills. Hub is `@fe-kit`.
+Enterprise React agent kit with 21 skills for architecture, admin UX and redesign, design tokens, testing, and frontend engineering. Start with `@fe-kit`.
 
 [Kit catalog](plugins/dx-fe-devkit/skills/fe-kit/references/kit-catalog.md)
 
@@ -9,10 +9,10 @@ Paste the prompt below into the **consumer repo** agent (Cursor, Claude Code, or
 ## Install prompt
 
 ```text
-Install DX FE DevKit v0.6.0 into this repository. Run the commands yourself. Stop and report if a check fails.
+Install DX FE DevKit v0.8.0 into this repository. Run the commands yourself. Stop and report if a check fails.
 
 Goal
-- Project-local copies of all 16 kit skills, pinned by skills-lock.json.
+- Project-local copies of all 21 kit skills, pinned by skills-lock.json.
 - Agents: OpenCode, Cursor, Claude Code.
 - This repo keeps product code. The kit stays a dependency.
 
@@ -24,10 +24,9 @@ Checks
 Install
 From the repo root, non-interactive:
 
-npx --yes skills@1.9.1 add tuanpep/dx-fe-devkit@v0.6.0 --skill "*" --agent opencode cursor claude-code --copy --yes
+npx --yes skills@1.9.1 add tuanpep/dx-fe-devkit@v0.8.0 --skill "*" --agent opencode cursor claude-code --copy --yes
 
-Source pin is tag v0.6.0 (commit e8ee6ddc3a9b0af5ffa1dd9d832b2e9a89ca947e).
-If that GitHub name 404s, repeat with tuanpep/dx-devkit@v0.6.0.
+Source pin is tag v0.8.0. If it cannot be resolved, stop and report the error.
 If the CLI lists zero skills, repeat the same command with --full-depth added.
 Leave any skills this repo already had. This command adds or updates the kit names.
 
@@ -56,7 +55,7 @@ Repo hints, only when the file already exists or the repo has no AGENTS.md
 
 Done when
 npx --yes skills@1.9.1 list shows all of:
-fe-kit, fe-architecture, dx-ui, dx-ui-review, fe-naming, fe-forms, fe-testing, fe-i18n, fe-security, fe-performance, fe-errors, fe-observability, fe-flags, fe-mantine, fe-git-workflow, fe-url-state
+fe-kit, fe-architecture, dx-ui, dx-ui-review, fe-naming, fe-forms, fe-testing, fe-i18n, fe-security, fe-performance, fe-errors, fe-observability, fe-flags, fe-mantine, fe-url-state, fe-components, dx-tokens, fe-api-contract, fe-data-sync, fe-session, fe-upgrades
 
 Reply with the lock ref, the directories written, and any name missing from that list.
 Use the kit by naming @fe-kit (OpenCode) or /fe-kit (Cursor, Claude Code).
@@ -68,7 +67,7 @@ Teammates restore the same pin from a committed `skills-lock.json`:
 npx --yes skills@1.9.1 install --frozen-lockfile --agent opencode cursor claude-code
 ```
 
-To move the pin, paste the prompt again with the new tag in place of `v0.6.0`.
+To move the pin, paste the prompt again with the new tag in place of `v0.8.0`.
 
 ## Cursor marketplace plugin
 

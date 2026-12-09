@@ -10,7 +10,7 @@ description: >-
 
 # FE performance
 
-Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#performance-fe-performance) via `@fe-kit` [resolve-binding](../fe-kit/references/resolve-binding.md). Chunk boundaries: [fe-architecture code-splitting](../fe-architecture/references/code-splitting.md). This skill **optimizes** CWV/budgets. Emit/report: `@fe-observability`.
+Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#performance-fe-performance) via `@fe-kit` [resolve-binding](../fe-kit/references/resolve-binding.md). Chunk boundaries: [fe-architecture code-splitting](../fe-architecture/references/code-splitting.md). This skill **optimizes** CWV/budgets. Emit/report: `@fe-observability`. Schema: [project-binding-schema](references/project-binding-schema.md).
 
 ## Principles
 
@@ -38,9 +38,11 @@ Source: [web.dev vitals](https://web.dev/articles/vitals). Segment **mobile and 
 | Layout jump | [optimize-cls](references/optimize-cls.md) |
 | Bundle grew / CI budget failed | [bundle-budgets](references/bundle-budgets.md) + [code-splitting](../fe-architecture/references/code-splitting.md) |
 | Client nav slow (no full reload) | [spa-rum-and-transitions](references/spa-rum-and-transitions.md) |
-| Large table / chart / editor | [enterprise-screens](references/enterprise-screens.md) |
+| Large table (10k rows, virtualization, selection) / long form | [large-tables-and-forms](references/large-tables-and-forms.md) ([example](references/examples/large-table-10k-rows.md)) |
+| Chart / dashboard / editor / MF | [enterprise-screens](references/enterprise-screens.md) |
 | What to run in CI / locally | [measurement-workflow](references/measurement-workflow.md) |
 | Metric cheat sheet | [cwv-and-bundle](references/cwv-and-bundle.md) |
+| Binding fields | [project-binding-schema](references/project-binding-schema.md) |
 
 ## Workflow
 
@@ -61,6 +63,8 @@ Source: [web.dev vitals](https://web.dev/articles/vitals). Segment **mobile and 
 | Chunk-load recovery after deploy | `@fe-errors` |
 | RUM emit, release tags, error reporting | `@fe-observability` |
 | Virtualized table UX | `@dx-ui` [data-tables-density](../dx-ui/references/data-tables-density.md) |
+| RHF subscription scope, field arrays | `@fe-forms` [field-wrappers](../fe-forms/references/field-wrappers.md) |
+| Debounced URL writes | `@fe-url-state` [SKILL](../fe-url-state/SKILL.md) |
 | Query placement, stale rows | `@fe-architecture` [server-state](../fe-architecture/references/server-state.md) |
 | Mantine tree-shaken imports | `@fe-mantine` |
 | Deep LCP trace (MCP) | User skill `debug-optimize-lcp` + Chrome DevTools MCP ([external-catalog](../fe-kit/references/external-catalog.md)) |

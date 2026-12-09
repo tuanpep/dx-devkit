@@ -43,7 +43,7 @@ Map API codes:
 | Code class | UX |
 | ---------- | --- |
 | 4xx validation | Field or form summary |
-| 409 conflict | Explain conflict; no optimistic rollback UI |
+| 409 conflict | Explain the conflict; handling in `@fe-data-sync` [conflicts-and-concurrency](../../fe-data-sync/references/conflicts-and-concurrency.md) |
 | 403 | Explain lack of permission; no fake disabled button that still submits |
 | 5xx / network | Retry; support reference if available |
 
@@ -73,4 +73,4 @@ Reuse a **small product illustration set** from binding; do not invent one-off a
 
 - Infinite spinner with no timeout message
 - Empty table with no distinction filter vs no data
-- Optimistic row removal before server ack for regulated entities
+- Optimistic row removal before server ack for regulated entities. See `@fe-data-sync` [optimistic-updates](../../fe-data-sync/references/optimistic-updates.md)

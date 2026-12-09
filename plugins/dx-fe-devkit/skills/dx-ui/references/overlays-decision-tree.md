@@ -32,6 +32,7 @@ Is the user working on a PRIMARY entity for >30s or multiple fields?
 - One modal at a time unless DS documents stacking.
 - Do not open modal from modal without escape path.
 - Return focus on close (WCAG / ARIA focus management).
+- Exception: the session re-auth and idle-warning dialog (`alertdialog`) may stack over an open modal, since expiry can occur at any time. It is the only permitted stacked modal. Do not unmount the modal beneath, so its draft survives. `@fe-session` [idle-timeout](../../fe-session/references/idle-timeout.md), [session-expiry-and-reauth](../../fe-session/references/session-expiry-and-reauth.md).
 
 ## Enterprise examples
 

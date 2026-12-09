@@ -1,6 +1,8 @@
 # Accessibility testing
 
-Design rules: `@dx-ui`. Automated checks supplement — do not replace — manual keyboard review.
+Design rules: `@dx-ui`. Automated checks supplement - do not replace - manual keyboard review.
+
+Widget ARIA/keyboard contracts and the manual screen-reader script: `@dx-ui` [wcag-22-and-aria-patterns](../../dx-ui/references/wcag-22-and-aria-patterns.md), [screen-reader-script](../../dx-ui/references/screen-reader-script.md). Contrast needs a real browser, not jsdom ([color-and-contrast](../../dx-ui/references/color-and-contrast.md)).
 
 ## jest-axe (when binding `jest-axe: yes`)
 

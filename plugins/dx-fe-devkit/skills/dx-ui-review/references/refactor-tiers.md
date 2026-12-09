@@ -10,6 +10,7 @@ Prioritize **user risk** and **consistency**, not visual novelty.
 | Recovery | No error path; data loss on failed save |
 | A11y | Keyboard trap; no labels |
 | Safety | Destructive without confirm |
+| Color / contrast | Essential text or control fails contrast; essential status carried by color with no text or icon (WCAG 1.4.1) — [color-and-contrast](../../dx-ui/references/color-and-contrast.md), [accessibility-wcag](../../dx-ui/references/accessibility-wcag.md) |
 
 Scorecard dimension at **0** on trust, a11y, or feedback usually → P0.
 
@@ -24,6 +25,7 @@ Scorecard dimension at **0** on trust, a11y, or feedback usually → P0.
 | Messaging | Wrong channel (toast for validation) |
 | Copy | No reason+fix |
 | Layout | Page-level horizontal scroll for table |
+| Color misuse | Decorative color; two primaries; off-role hue — [color-and-contrast](../../dx-ui/references/color-and-contrast.md) |
 
 Scorecard **1** on template fit, **detail sub-template (14)**, **workbench (15)**, navigation loop, search/filters, permissions, messaging.
 
@@ -35,6 +37,7 @@ Scorecard **1** on template fit, **detail sub-template (14)**, **workbench (15)*
 | Motion | Decorative animation |
 | Micro copy tone | Minor wording |
 | Visual foundations | Icon without tooltip on rare action |
+| Color drift | Raw hex in feature code with no visible impact |
 
 Scorecard **1** on spacing only; **2** on critical dims → P2 backlog.
 

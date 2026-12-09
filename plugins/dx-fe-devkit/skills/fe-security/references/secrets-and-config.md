@@ -21,6 +21,8 @@ Anything in the client bundle or `NX_PUBLIC_*` / `VITE_*` is **public**.
 - Scan PRs that add new `process.env.NX_PUBLIC` / `import.meta.env` references.
 - Source maps: binding policy for public vs private hosting (maps can leak paths) — upload/scrub → `@fe-observability`.
 
+- Spec-fetch tokens belong in CI secrets: `@fe-api-contract` [contract-sources](../../fe-api-contract/references/contract-sources.md).
+
 ## Logs & errors
 
 - Do not log PII, tokens, or full authorization headers in browser console in production builds.

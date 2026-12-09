@@ -7,7 +7,8 @@
 | `fe-kit` | Routing, bindings, bootstrap, verify |
 | `fe-architecture` | Modules, slices, layers, public API, RQ, strangler, audits |
 | `dx-ui` | Admin UX patterns / implement (Ant spec SSOT) |
-| `dx-ui-review` | Audit existing UI: gap reports & refactor plans |
+| `dx-ui-review` | Audit existing UI: gap reports, refactor plans, flow-based redesign |
+| `dx-tokens` | Design-token layers, single source and generate command, theming/brand/dark pipeline, token governance and raw-value lint, Storybook state contract |
 | `fe-naming` | Identifiers, paths, hooks, tests, query keys, i18n key *path shape* |
 | `fe-forms` | RHF/Zod, create/edit, server errors, wizards (UX from `dx-ui`) |
 | `fe-testing` | Trophy levels, RTL, MSW, Query, forms, a11y, Playwright scope |
@@ -18,10 +19,13 @@
 | `fe-observability` | Error reporting, RUM emit, release tags, PII scrub |
 | `fe-flags` | Feature-flag evaluation, lifecycle, kill switch, flagged tests |
 | `fe-mantine` | Mantine MCP & version discipline (thin stack adapter) |
-| `fe-git-workflow` | Branching model, commits, PRs, releases (binding) |
 | `fe-url-state` | Search params, shareable list/filter state, router binding |
+| `fe-api-contract` | OpenAPI spec pinning and drift, type/client codegen, boundary validation, list conventions, problem details, spec-derived mocks |
+| `fe-session` | Session lifecycle UX: 401 re-auth without data loss, idle warning (WCAG 2.2.1), cross-tab login/logout, tenant/org switching, logout cleanup |
+| `fe-upgrades` | Dependency and major upgrades: official guide first, one major per PR, codemods, future flags, lockfile/bot/overrides policy, MF version skew, rollback |
+| `fe-data-sync` | Optimistic updates and rollback, 409/412 conflicts, polling vs SSE/WebSocket, event-driven invalidation, retry/offline |
 
-**Intentional splits:** `dx-ui` (implement criteria) vs `dx-ui-review` (audit process). `fe-performance` (optimize CWV) vs `fe-observability` (emit/report). `fe-naming` (key path shape) vs `fe-i18n` (workflow/ICU/verify).
+**Intentional splits:** `dx-ui` (implement criteria) vs `dx-ui-review` (audit process). `fe-performance` (optimize CWV) vs `fe-observability` (emit/report). `fe-naming` (key path shape) vs `fe-i18n` (workflow/ICU/verify). `dx-ui` (what good looks like) vs `dx-tokens` (token system that implements it). `fe-security` (tokens, CSRF, redirects) vs `fe-session` (session lifecycle UX). `fe-architecture` (query keys, layers) vs `fe-data-sync` (sync behavior on top) vs `fe-api-contract` (backend contract consumption).
 
 **Out of scope (first-party):** marketing sites, non-React stacks, full DevOps/CDN, Next.js App Router / Tailwind / shadcn / React Native as kit skills.
 
@@ -34,10 +38,22 @@ Repo facts: one [repo-binding-template.md](repo-binding-template.md) (or split f
 | Concern | First-party | External / binding |
 | ------- | ----------- | ------------------ |
 | Admin list/detail/form UX | `dx-ui`, `dx-ui-review` | — |
+| Redesign of existing flows | `dx-ui-review` (Redesign mode) → `fe-testing`, `fe-architecture`, `fe-flags`, `fe-url-state` | — |
+| Color use / contrast | `dx-ui` (`color-and-contrast`) | Theme overrides in binding |
+| Accessibility (WCAG 2.2, ARIA widgets) | `dx-ui` (`accessibility-wcag`, `wcag-22-and-aria-patterns`), `fe-testing` | Conformance audit → specialist |
+| Design tokens / theming | `dx-tokens` | Token pipeline tool in binding |
+| Export / import / print | `dx-ui` (UX), `fe-architecture` (`file-transfer`) | Job API, PDF service in binding |
+| API contract / codegen | `fe-api-contract` | Generator tool in binding |
+| Optimistic, conflicts, live updates | `fe-data-sync` | Realtime transport in binding |
+| Session lifecycle / tenant switch | `fe-session` | IdP config → platform |
+| Dates / time zones | `fe-i18n` (`datetime-and-timezones`) | Date library in binding |
+| Large tables / long forms | `fe-performance` (`large-tables-and-forms`) | Virtualizer library in binding |
+| Dependency upgrades / ADRs | `fe-upgrades`, `fe-architecture` (`decision-records`) | Update bot in binding |
 | Slice layout, RQ, Nx/MF | `fe-architecture` | FSD/Bulletproof cites in architecture refs |
 | Forms / URL filters | `fe-forms`, `fe-url-state` | — |
 | Tests | `fe-testing` | — |
-| i18n / security / git / naming | matching `fe-*` | — |
+| i18n / security / naming | matching `fe-*` | — |
+| Git workflow | — | Repository Git policy / `AGENTS.md` |
 | CWV optimize | `fe-performance` | Vercel `react-best-practices` (user-level) |
 | Client resilience | `fe-errors` | — |
 | Telemetry emit | `fe-observability` | Vendor SDK in binding |

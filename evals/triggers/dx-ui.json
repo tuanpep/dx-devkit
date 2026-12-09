@@ -1,0 +1,18 @@
+[
+  {"query": "design the screen for managing purchase orders: filterable list, row actions, bulk actions and a detail view. which page template and layout regions should I use?", "should_trigger": true},
+  {"query": "should the 'edit supplier' flow be a modal, a drawer or a full page? it has about 14 fields, 3 of them conditional", "should_trigger": true},
+  {"query": "what spacing tier and density should a dense admin data table with 12 columns use? we're following the ant design spec", "should_trigger": true},
+  {"query": "we need empty, loading, error and partial-failure states for the audit-log page. what should each look like and what microcopy is appropriate?", "should_trigger": true},
+  {"query": "how many accent colors can one admin screen use before it looks noisy? I'm building a status dashboard with 6 severity levels and need contrast guidance", "should_trigger": true},
+  {"query": "build src/features/users/ui/UserDetailPage.tsx from this brief: header with avatar+status, tabs for profile/permissions/activity, primary action top right", "should_trigger": true},
+  {"query": "what's the right pattern for destructive confirm dialogs and success toasts when deleting a project? also keyboard/focus requirements", "should_trigger": true},
+  {"query": "left nav has 40 items across 6 domains. how should I group and nest the admin navigation, and where should breadcrumbs go?", "should_trigger": true},
+  {"query": "audit our existing invoices screen against the design language and write a gap report with a refactor plan", "should_trigger": false},
+  {"query": "rename the --color-bg-subtle token and regenerate the theme file with the generate command, add dark mode values", "should_trigger": false},
+  {"query": "implement server-side field errors on the supplier form: map 422 problem+json to RHF setError", "should_trigger": false},
+  {"query": "what props does Mantine's DateInput accept for min/max and how do I style the popover with the Styles API?", "should_trigger": false},
+  {"query": "PR #482 changes the permissions dropdown layout. review the UX of the diff and tell me if it drifted", "should_trigger": false},
+  {"query": "move our locale strings into namespaces and add ICU plural for '{count} items selected'", "should_trigger": false},
+  {"query": "design a landing page hero and pricing section for our public marketing site", "should_trigger": false},
+  {"query": "design the iOS settings screen for our React Native companion app using native navigation patterns", "should_trigger": false}
+]

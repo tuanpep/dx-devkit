@@ -1,0 +1,18 @@
+[
+  {"query":"We have six Mantine Button wrappers in the billing module. Consolidate their public props and defaults without leaking the style API into feature screens.","should_trigger":true},
+  {"query":"Move our repeated Mantine Select slot styles into one shared override and document which parts screens may customize.","should_trigger":true},
+  {"query":"The orders app needs a Mantine status chip that works in dark and forced-colors modes. Plan the component and its states.","should_trigger":true},
+  {"query":"Replace inline styling in the Mantine sidebar primitives with CSS modules and the existing theme variables.","should_trigger":true},
+  {"query":"Our editable Mantine wrapper flips between controlled and uncontrolled after data loads. Review its public props and usage examples.","should_trigger":true},
+  {"query":"Map the approved semantic colors to our Mantine provider and component variants without exposing raw palette steps to callers.","should_trigger":true},
+  {"query":"Add a common Mantine form action bar with disabled, pending and primary button states while keeping its interface usable across modules.","should_trigger":true},
+  {"query":"Audit our Mantine theme overrides before we ship dark mode; identify overrides that quietly bypass the component theme.","should_trigger":true},
+  {"query":"Which documented Modal props control focus in our exact installed Mantine version? Don't change the component.","should_trigger":false},
+  {"query":"Choose a canonical token file format and define drift checks for all three brands, including our non-Mantine products.","should_trigger":false},
+  {"query":"Audit the current approvals workflow and propose a redesigned route and screen sequence without implementing it.","should_trigger":false},
+  {"query":"Measure contrast on the existing error badge and button states and write findings only.","should_trigger":false},
+  {"query":"Plan the upgrade from our pinned Mantine major to the next one, including compatibility tests and rollback.","should_trigger":false},
+  {"query":"Pick where to move a cross-module component package and draw the import boundaries; the API and styling stay unchanged.","should_trigger":false},
+  {"query":"Choose the right patterns for our Ant Design permissions editor, then map its Ant components through the product binding.","should_trigger":false},
+  {"query":"Add Playwright screenshot baselines for the existing Mantine components using our bound CI browser, with no UI changes.","should_trigger":false}
+]

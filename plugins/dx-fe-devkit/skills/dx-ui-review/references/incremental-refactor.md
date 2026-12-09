@@ -33,6 +33,7 @@ Family names match [implement-handoff](implement-handoff.md).
 | D | Forms | forms-validation-ux, multi-step-flows |
 | E | Detail sub-template | page-templates P2 (P2a–P2d); approval → P2b before tabs/cards |
 | F | Workbench (P4) | page-templates P4 only when screen is app home / workbench |
+| G | Color / contrast | color-and-contrast, accessibility-wcag |
 
 Complete verification for family A before starting B on the same screens if possible.
 
@@ -44,6 +45,10 @@ Complete verification for family A before starting B on the same screens if poss
 | 2a | List alignment | S01,S04 | Dim 2 on template, navigation, search |
 | 2b | Detail sub-template | P2 screens | Dim 14 ≥ 1 (target 2) per [design-review-scorecard](../../dx-ui/references/design-review-scorecard.md) |
 | 2c | Workbench | P4 home | Dim 15 ≥ 1 (target 2) |
+
+## Redesign
+
+Whole-flow redesign uses [redesign-migration](redesign-migration.md), not this phasing.
 
 ## Handoff to implementation
 

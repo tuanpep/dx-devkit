@@ -55,7 +55,7 @@ Flat-first: borders and tone before shadow.
 | Semantic (success/warning/error/info) | Status, alerts |
 | Preset palette (blue, green, …) | Tags, charts — **not** primary chrome |
 
-Text on tints: prefer rgba black steps (`0.88` / `0.65` / `0.45` / `0.25`) on tinted surfaces.
+Text on tints: use a step that measures at least 4.5:1 for normal-size visible text, including optional and secondary text. The `0.45` step gives only 3.36:1 on white; use it only for eligible large text with a measured 3:1 or higher. `0.25` is disabled only. White on default primary `#1677FF` is 4.10:1, so text-bearing fills need a darker step. See [color-and-contrast](color-and-contrast.md).
 
 ### 2.5 Shape
 

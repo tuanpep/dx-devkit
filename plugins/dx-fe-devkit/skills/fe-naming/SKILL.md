@@ -16,7 +16,7 @@ Repo SSOT: [project-binding](references/project-binding.md) via `@fe-kit` [resol
 
 1. **Active repo** — `project-binding`, module `AGENTS.md`, ESLint, 3–5 neighbors in the same folder.
 2. **This kit** — reference docs below when binding is silent.
-3. **External guides** — [reference.md](reference.md) (Google TS, Airbnb React, Clean Code).
+3. **External guides** - [external-guides](references/external-guides.md) (Google TS, Airbnb React, Clean Code).
 
 Repo wins over generic rules.
 
@@ -45,8 +45,8 @@ Repo wins over generic rules.
 | Translation key paths | [i18n-keys](references/i18n-keys.md) |
 | Rename PR, review output | [review-workflow](references/review-workflow.md) |
 | Smells, banned roots | [anti-patterns](references/anti-patterns.md) |
-| Java/Python/Go, debates | [reference.md](reference.md) |
-| Before/after | [examples.md](examples.md) |
+| External guides, casing debates | [external-guides](references/external-guides.md) |
+| Before/after | [examples](references/examples.md) |
 
 ## Quick workflow
 
@@ -67,7 +67,7 @@ checklist (review-workflow) → lint if bound
 
 ## Out of scope
 
-Product marketing names. Git branch policy: [`@fe-git-workflow`](../fe-git-workflow/SKILL.md). Applied migration column renames: [reference.md](reference.md). i18n runtime, ICU, locale verify CI: `@fe-i18n`.
+Product marketing names. Non-TypeScript languages and database migrations (follow that repo's guides). Git branch policy: repository Git policy / `AGENTS.md`. i18n runtime, ICU, locale verify CI: `@fe-i18n`.
 
 ## External SSOT
 

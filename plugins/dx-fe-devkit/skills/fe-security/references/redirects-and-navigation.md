@@ -45,6 +45,7 @@ Pattern illustration only — **binding allowlist** is SSOT.
 
 - Redirect URI must match **registered** values (exact string).
 - Never build `redirect_uri` from unvalidated user input.
+- Re-auth `returnUrl` after session expiry: `@fe-session` [session-expiry-and-reauth](../../fe-session/references/session-expiry-and-reauth.md).
 
 ## `window.open` / downloads
 

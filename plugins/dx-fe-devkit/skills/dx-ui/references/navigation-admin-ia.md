@@ -33,7 +33,9 @@ Pattern from enterprise admin consoles (settings-scale products):
 | Security | Auth policies, IP allowlists |
 | Search | Find setting by keyword when nav > ~15 items |
 
-**Role-scoped nav:** omit sections entirely when forbidden—not disabled tease.
+**Role-scoped nav:** omit sections entirely when forbidden-not disabled tease.
+
+- Tenant/org switcher behavior: `@fe-session` [tenant-and-org-switching](../../fe-session/references/tenant-and-org-switching.md).
 
 ## Queue modules (operational)
 

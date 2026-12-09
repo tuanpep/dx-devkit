@@ -13,13 +13,13 @@ INP reflects a visit's longest qualifying interaction latency, sometimes excludi
 
 ## Rendering
 
-- **Virtualize** when row count exceeds binding threshold (often 100+ DOM rows) — [enterprise-screens](enterprise-screens.md), [data-tables-density](../../dx-ui/references/data-tables-density.md).
+- **Virtualize** when row count exceeds binding threshold (often 100+ DOM rows) - [large-tables-and-forms](large-tables-and-forms.md), [data-tables-density](../../dx-ui/references/data-tables-density.md). Filter typing and row actions on big tables: [large-tables-and-forms](large-tables-and-forms.md#4-typing-filters-url).
 - Split **controlled filter state** from full dataset — filter in worker or server when possible.
 - Opening modals/drawers: lazy-load heavy children; show shell immediately.
 
 ## React Query
 
-- Optimistic updates only when mutation is fast; avoid refetching entire list synchronously on success.
+- Optimistic updates only when mutation is fast; avoid refetching entire list synchronously on success. Rules and rollback: `@fe-data-sync` [optimistic-updates](../../fe-data-sync/references/optimistic-updates.md).
 - Use a skeleton or binding-approved placeholder policy for filter changes; do not show stale rows as matching new filters. Avoid blocking the whole page on `isFetching` ([server-state](../../fe-architecture/references/server-state.md)).
 
 ## Profiling loop

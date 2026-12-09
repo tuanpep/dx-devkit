@@ -18,7 +18,7 @@ Document every new script in binding **third-party / CSP** section.
 
 ## Module Federation
 
-Remotes are same trust tier as shell code supply chain — pin versions, verify remote URL in binding ([nx-and-mf](../../fe-architecture/references/nx-and-mf.md)).
+Remotes are same trust tier as shell code supply chain — pin versions, verify remote URL in binding ([nx-and-mf](../../fe-architecture/references/nx-and-mf.md)). Analytics and session-replay vendor scripts load only after consent: `@fe-observability` [consent-and-privacy](../../fe-observability/references/consent-and-privacy.md). Dependency licensing, audit, install-script and override policy: `@fe-upgrades` [dependency-policy](../../fe-upgrades/references/dependency-policy.md#supply-chain).
 
 ## `postMessage` ([OWASP HTML5](https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html))
 

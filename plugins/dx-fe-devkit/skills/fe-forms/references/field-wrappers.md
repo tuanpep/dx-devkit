@@ -52,4 +52,6 @@ See [project-binding-compliance-mantine](../../dx-ui/references/examples/project
 
 ## Tables inside forms
 
-Editable grid cells — still one form owner; avoid nested independent forms.
+Editable grid cells - still one form owner; avoid nested independent forms.
+
+Large forms (`useWatch` scope, field arrays, validation mode): `@fe-performance` [large-tables-and-forms](../../fe-performance/references/large-tables-and-forms.md#5-large-forms).

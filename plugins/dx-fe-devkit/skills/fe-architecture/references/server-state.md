@@ -15,7 +15,7 @@ Rules for `features/<slice>/data/`. UI in `ui/`.
 
 ## Invalidation
 
-Hierarchy `all` → `lists` → `list(filters)` → `detail(id)`. Invalidate narrowest truthful scope after mutations.
+Hierarchy `all` → `lists` → `list(filters)` → `detail(id)`. Invalidate narrowest truthful scope after mutations. Optimistic writes, conflicts, polling and event-driven invalidation: `@fe-data-sync`. List request shape and query-key inputs: `@fe-api-contract` [list-conventions](../../fe-api-contract/references/list-conventions.md).
 
 ## Anti-patterns
 
@@ -34,4 +34,4 @@ When filters change, avoid showing stale rows from previous filter — module `A
 | Server entities | Query layer in `data/` |
 | Form draft | Form library in `ui/` (repo convention) |
 | Ephemeral UI | Local state in `ui/` |
-| Session | App shell / auth provider |
+| Session | App shell / auth provider (lifecycle UX and scope-keyed cache purge: `@fe-session`) |

@@ -76,4 +76,4 @@ Mantine <version from package.json>. Follow repo dx-ui project-binding.
 
 ## Cross-skill and out of scope
 
-Admin UX criteria `@dx-ui`. Form ownership `@fe-forms`. Do not invent theme tokens outside project binding. Do not grow this skill into a second design system.
+Admin UX criteria `@dx-ui`. Form ownership `@fe-forms`. Do not invent theme tokens outside project binding. Do not grow this skill into a second design system. Token source, naming, generate command, and contrast/lint governance: `@dx-tokens` (this skill covers Mantine theme/provider APIs only). Mantine major bumps: `@fe-upgrades` [major-upgrade-playbooks](../fe-upgrades/references/major-upgrade-playbooks.md).

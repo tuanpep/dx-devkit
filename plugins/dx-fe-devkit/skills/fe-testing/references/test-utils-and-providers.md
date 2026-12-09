@@ -41,6 +41,7 @@ Binding `jest-setup` may include:
 - `matchMedia`, `ResizeObserver` mocks
 - MSW `beforeAll` if centralized
 - `i18n` silent missing keys policy for tests
+- Fixed `TZ` for the test process plus a CI matrix with one negative and one positive offset; fake system time (`@fe-i18n` [datetime-and-timezones](../../fe-i18n/references/datetime-and-timezones.md) § Testing)
 
 ## MSW in browser tests
 

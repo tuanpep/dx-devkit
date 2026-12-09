@@ -9,7 +9,7 @@ description: >-
 
 # FE testing
 
-Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#testing-fe-testing) via `@fe-kit` [resolve-binding](../fe-kit/references/resolve-binding.md).
+Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#testing-fe-testing) via `@fe-kit` [resolve-binding](../fe-kit/references/resolve-binding.md). Schema: [project-binding-schema](references/project-binding-schema.md).
 
 Specs colocate with `features/<slice>/` layers (`@fe-architecture`). Test behavior, not implementation details.
 
@@ -36,6 +36,8 @@ Specs colocate with `features/<slice>/` layers (`@fe-architecture`). Test behavi
 | File placement, test names | [colocation-and-naming](references/colocation-and-naming.md) |
 | Playwright scope, auth setup | [e2e-scope](references/e2e-scope.md) |
 | Flakes, timing, CI | [flaky-and-ci](references/flaky-and-ci.md) |
+| Screenshot baselines, theme/token diffs, Storybook visual checks | [visual-regression](references/visual-regression.md) |
+| Binding fields | [project-binding-schema](references/project-binding-schema.md) |
 
 ## Workflow
 
@@ -58,11 +60,12 @@ Specs colocate with `features/<slice>/` layers (`@fe-architecture`). Test behavi
 | Security HTML cases | `@fe-security` [xss-and-html](../fe-security/references/xss-and-html.md) |
 | Flag on/off | `@fe-flags` [testing-flags](../fe-flags/references/testing-flags.md) |
 | Error / retry UI | `@fe-errors` |
+| Session/idle/multi-tab cases | `@fe-session` [testing](../fe-session/references/testing.md) |
 | Focused Nx test | `@fe-architecture` [nx-and-mf](../fe-architecture/references/nx-and-mf.md) |
 
 ## Out of scope
 
-Load/perf testing (`@fe-performance`), API-owned contract tests, visual regression unless binding defines it, mobile native.
+Load/perf testing (`@fe-performance`), API-owned contract tests, mobile native. Visual regression is opt-in: only when the binding defines a visual command and baseline store ([visual-regression](references/visual-regression.md)).
 
 ## External SSOT
 

@@ -12,6 +12,7 @@ How to surface outcomes without stealing focus from operational work.
 - **&gt;2s** operations: loading + cancel option.
 - Important **failure**: dialog over 3s message.
 - Omit success toast when outcome is already visible.
+- Session warnings are dialogs, not toasts: `@fe-session`.
 
 ## Channel taxonomy
 

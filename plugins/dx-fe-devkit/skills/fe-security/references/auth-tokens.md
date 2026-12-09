@@ -26,6 +26,7 @@ Follow **binding auth model**. IETF BCP: prefer keeping access tokens **out of p
 - Attach credentials per binding axios/fetch wrapper in one place — not per hook.
 - Refresh: single module owner; backoff; clear state on hard 401 when binding says logout.
 - Silent renew via hidden iframe only when binding library documents it — expect third-party cookie constraints.
+- User-facing refresh failure, re-auth, and queued retries: `@fe-session` [session-expiry-and-reauth](../../fe-session/references/session-expiry-and-reauth.md).
 
 ## Public client rules
 

@@ -1,0 +1,18 @@
+[
+  {"query": "we just inherited an enterprise react admin app (vite + react-router 6 + tanstack query). set up the dx fe devkit for this repo so agents follow our conventions - what do I commit?", "should_trigger": true},
+  {"query": "which skill should I use for a task that touches the orders list filters, a new create form and some telemetry? I'm not sure how to split it", "should_trigger": true},
+  {"query": "bootstrap the kit in this repo: create the repo binding file and tell me what verify gates to run before I open a PR", "should_trigger": true},
+  {"query": "where do I record repo-specific facts (form lib, date lib, flag provider) so the fe skills stop guessing? need the binding template", "should_trigger": true},
+  {"query": "route this ticket for me: 'Add bulk-approve to src/features/invoices, with optimistic UI, flag-gated, needs tests'. which fe skills apply and in what order?", "should_trigger": true},
+  {"query": "what's the verify matrix for a PR that changes auth redirect handling and a table component? list the gates", "should_trigger": true},
+  {"query": "new engineer onboarding: how do I use the fe-* and dx-* skills together on our monorepo? give me the entry point", "should_trigger": true},
+  {"query": "resolve project binding for this repo — is there a project-binding.md or AGENTS.md section the skills should read before editing src/features/*?", "should_trigger": true},
+  {"query": "move src/features/orders/ui/OrderList.tsx into the right slice and fix the cross-feature import from customers/internal", "should_trigger": false},
+  {"query": "my vitest suite for useOrderFilters is flaky on CI, msw handler sometimes not matched. how do I stabilize it?", "should_trigger": false},
+  {"query": "the LCP on /dashboard regressed from 2.1s to 3.8s after we added the revenue chart, how do I find what's causing it", "should_trigger": false},
+  {"query": "write conventional commit messages for these 4 staged changes and suggest a branch name following our gitflow", "should_trigger": false},
+  {"query": "bump react-router from 6.22 to 7 — walk me through future flags and codemods", "should_trigger": false},
+  {"query": "add zod validation and server 422 field errors to the CustomerEditForm using react-hook-form", "should_trigger": false},
+  {"query": "set up Sentry in our next.js marketing site with app router and tailwind, plus a hero section animation", "should_trigger": false},
+  {"query": "write an express + prisma endpoint for paginated invoices and add a postgres migration for the status column", "should_trigger": false}
+]

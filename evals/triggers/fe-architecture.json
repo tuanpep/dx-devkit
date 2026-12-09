@@ -1,0 +1,18 @@
+[
+  {"query": "I need to add a new 'shipments' module to the admin app. where do api calls, react query hooks, domain types and ui go inside src/features/shipments? we keep dumping everything in components/", "should_trigger": true},
+  {"query": "eslint boundaries is complaining that features/billing imports from features/orders/ui/internal/OrderRow. what's the right way to share that without breaking the layers?", "should_trigger": true},
+  {"query": "when should a helper get promoted from a feature into src/lib or shared? we have 3 features using a formatMoney util copy-pasted", "should_trigger": true},
+  {"query": "we're strangling a legacy angular-ish jquery dashboard route by route into the new react shell. how should the folder structure and routing work during migration?", "should_trigger": true},
+  {"query": "audit this repo for layer violations and flattened folders, give me a refactoring playbook, ordered by risk", "should_trigger": true},
+  {"query": "set up lazy route-level code splitting for the reports module and decide where the useQuery hooks should live — in the route file or the feature api folder?", "should_trigger": true},
+  {"query": "we use nx with module federation, 3 remotes. how do I define public API (index.ts) for each product module so remotes don't deep import?", "should_trigger": true},
+  {"query": "add a new route /settings/billing — which folder does the page component go in and how does it get registered in the app shell?", "should_trigger": true},
+  {"query": "optimistic update on the status toggle in the orders table, and roll back if the API returns 409 conflict", "should_trigger": false},
+  {"query": "generate a typed client from our openapi.yaml and fail CI when the spec drifts from the generated types", "should_trigger": false},
+  {"query": "rename useGetOrdersList to something consistent and tell me whether query key arrays should be camelCase", "should_trigger": false},
+  {"query": "upgrade nx from 19 to 20 and fix the module federation plugin peer-dep conflict", "should_trigger": false},
+  {"query": "the bundle is 3.2MB, lighthouse budget fails on main chunk. what's eating it and how do I get under 1.5MB?", "should_trigger": false},
+  {"query": "which page template (P1-P7) fits a master-detail screen for contracts, and how dense should the table be?", "should_trigger": false},
+  {"query": "design the folder layout for a next.js app router marketing site with tailwind and shadcn", "should_trigger": false},
+  {"query": "structure my express backend into controllers, services and repositories for the orders API", "should_trigger": false}
+]

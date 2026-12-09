@@ -6,4 +6,4 @@ Resolve naming rules from the **active repository**:
 2. For unspecified rules, inspect neighboring files in the same feature layer.
 3. Use [project-binding-schema.md](project-binding-schema.md) to identify missing repo facts; ask rather than invent mandatory policy.
 
-Generic rules: [../reference.md](../reference.md). Paths: `fe-architecture` binding. Full template: [repo-binding-template](../../fe-kit/references/repo-binding-template.md).
+Generic rules: [external-guides](external-guides.md). Paths: `fe-architecture` binding. Full template: [repo-binding-template](../../fe-kit/references/repo-binding-template.md).

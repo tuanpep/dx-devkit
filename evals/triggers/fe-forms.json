@@ -1,0 +1,18 @@
+[
+  {"query": "build the create/edit supplier form in src/features/suppliers/ui/SupplierForm.tsx with react-hook-form and zod, shared between create and edit pages", "should_trigger": true},
+  {"query": "backend returns 422 with errors: [{field:'tax_id', message:'invalid'}] — how do I map that into the form fields and focus the first error?", "should_trigger": true},
+  {"query": "user closes the drawer with unsaved changes in the form and loses everything. add a dirty-cancel confirm", "should_trigger": true},
+  {"query": "design a 4-step onboarding wizard for new tenants, each step validated on next, with the ability to go back without losing data", "should_trigger": true},
+  {"query": "the submit button double-posts when users click twice. handle pending state and disable properly on mutation forms", "should_trigger": true},
+  {"query": "how do I wire a Mantine DatePickerInput and a searchable Select with async options into a zod-validated form without uncontrolled warnings?", "should_trigger": true},
+  {"query": "which form library should we standardize on — RHF, Mantine useForm or antd Form? we have mixed across 40 forms", "should_trigger": true},
+  {"query": "zod schema for the invoice form: line items array, amount must be > 0, due date after issue date. where should the schema live and how do I infer the type?", "should_trigger": true},
+  {"query": "what should validation messages say and when should they appear (on blur vs on submit)? I need the UX rules, not the code", "should_trigger": false},
+  {"query": "write RTL tests for SupplierForm including the server error path and mocking the POST with msw", "should_trigger": false},
+  {"query": "validate API responses at the boundary with zod so a bad payload fails loudly instead of crashing the table", "should_trigger": false},
+  {"query": "sanitize the rich-text description field before rendering and restrict allowed file types on the attachment input", "should_trigger": false},
+  {"query": "my session expires while filling the long claim form. preserve the draft across re-login", "should_trigger": false},
+  {"query": "how do I make the filter bar's values live in the url so users can share the filtered list?", "should_trigger": false},
+  {"query": "format the date and currency fields per locale in the form, and handle time zones for the due date", "should_trigger": false},
+  {"query": "build a wordpress contact form plugin with captcha and email notification", "should_trigger": false}
+]

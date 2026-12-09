@@ -23,6 +23,8 @@ export function buildOrder(overrides?: Partial<OrderDto>): OrderDto {
 | Overrides explicit | `buildOrder({ status: 'CLOSED' })` for filter tests |
 | IDs unique when parallel | `ORD-${n}` in factories used across tests |
 
+Type builders with generated DTOs: `@fe-api-contract` [mocks-from-contract](../../fe-api-contract/references/mocks-from-contract.md).
+
 ## Location
 
 | Scope | Path |

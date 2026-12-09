@@ -9,7 +9,7 @@ description: >-
 
 # FE feature flags
 
-Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#feature-flags-fe-flags) via `@fe-kit` [resolve-binding](../fe-kit/references/resolve-binding.md).
+Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#feature-flags-fe-flags) via `@fe-kit` [resolve-binding](../fe-kit/references/resolve-binding.md). Schema: [project-binding-schema](references/project-binding-schema.md).
 
 ## Principles
 
@@ -27,6 +27,7 @@ Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#feature-fl
 | New flag or cleanup | [lifecycle](references/lifecycle.md) |
 | Specs / E2E flag on/off | [testing-flags](references/testing-flags.md) |
 | Secret flags in env bundle | `@fe-security` [secrets-and-config](../fe-security/references/secrets-and-config.md) |
+| Binding fields | [project-binding-schema](references/project-binding-schema.md) |
 
 ## Workflow
 
@@ -46,7 +47,7 @@ Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#feature-fl
 | Authz ≠ UI flag | `@fe-security` [authorization-ui](../fe-security/references/authorization-ui.md) |
 | Public env leakage | `@fe-security` [secrets-and-config](../fe-security/references/secrets-and-config.md) |
 | Test harness | `@fe-testing` |
-| Flag exposure debug tag | `@fe-observability` optional tag `flag` |
+| Flag exposure tag on events and errors | `@fe-observability` optional tag `flag`; [product-events](../fe-observability/references/product-events.md) for cohort comparison |
 
 ## Out of scope
 

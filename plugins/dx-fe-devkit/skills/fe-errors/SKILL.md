@@ -10,7 +10,7 @@ description: >-
 
 # FE errors (client resilience)
 
-Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#errors-fe-errors) via `@fe-kit` [resolve-binding](../fe-kit/references/resolve-binding.md).
+Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#errors-fe-errors) via `@fe-kit` [resolve-binding](../fe-kit/references/resolve-binding.md). Schema: [project-binding-schema](references/project-binding-schema.md).
 
 ## Principles
 
@@ -29,6 +29,7 @@ Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#errors-fe-
 | HTTP / network → toast, banner, P7 | [api-to-ux](references/api-to-ux.md) |
 | Support needs request id | [correlation-ids](references/correlation-ids.md) |
 | Toast vs page | [@dx-ui feedback-states](../dx-ui/references/feedback-states.md), [notifications-and-messaging](../dx-ui/references/notifications-and-messaging.md) |
+| Binding fields | [project-binding-schema](references/project-binding-schema.md) |
 
 ## Workflow
 
@@ -47,7 +48,7 @@ Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#errors-fe-
 | Query/mutation placement, HTTP envelope | `@fe-architecture` [api-errors](../fe-architecture/references/api-errors.md), [server-state](../fe-architecture/references/server-state.md) |
 | Field-level 422 | `@fe-forms` |
 | Empty / error / P7 copy | `@dx-ui` [feedback-states](../dx-ui/references/feedback-states.md), P7 in [page-templates](../dx-ui/references/page-templates.md) |
-| 401 / auth redirect | `@fe-security` |
+| 401 / session expired UX | `@fe-session` (token storage: `@fe-security`) |
 | Report to Sentry/RUM | `@fe-observability` |
 | Lazy `*Page` | `@fe-architecture` [code-splitting](../fe-architecture/references/code-splitting.md) |
 

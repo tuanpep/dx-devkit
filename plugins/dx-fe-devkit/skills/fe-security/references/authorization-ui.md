@@ -16,7 +16,8 @@ Full UX rules: [@dx-ui permissions-ux](../../dx-ui/references/permissions-ux.md)
 ## Data from API
 
 - Permission claims from `/me` or equivalent — not from editable localStorage.
-- Optimistic UI still handles 403 rollback.
+- Optimistic UI still handles 403 rollback. Rollback mechanics: `@fe-data-sync` [optimistic-updates](../../fe-data-sync/references/optimistic-updates.md).
+- Permissions re-evaluated on tenant switch: `@fe-session` [tenant-and-org-switching](../../fe-session/references/tenant-and-org-switching.md).
 - “Admin” boolean in JWT visible to user is fine for UX; server re-checks on each write.
 
 ## fe-architecture placement

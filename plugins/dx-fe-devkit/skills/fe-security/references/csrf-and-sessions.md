@@ -22,6 +22,8 @@ FE must use the **shared API client** so every POST/PUT/PATCH/DELETE includes th
 - [ ] Login and logout are state-changing — include CSRF when binding says so
 - [ ] File upload via cookie auth includes same protections (multipart + header)
 
+Logout, idle timeout, and cross-tab session UX: `@fe-session` [logout](../../fe-session/references/logout.md).
+
 ## Safe methods
 
 Do not perform deletes or state changes via GET query links (emails, crawlers).

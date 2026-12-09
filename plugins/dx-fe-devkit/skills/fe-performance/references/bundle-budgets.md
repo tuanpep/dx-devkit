@@ -23,7 +23,7 @@ Numbers are **repo-specific** — start from median + buffer ([measurement-workf
 | Dates & i18n | One library policy; locale chunks async if large |
 | Lodash / utilities | Import single functions, not whole package |
 | Icons | Subset or generated sprite — avoid importing entire icon set in shell |
-| Dev-only | Strip via build define; never ship Storybook tools |
+| Dev-only | Strip via build define; never ship Storybook tools. Storybook is a separate build — `@dx-tokens` [storybook-contract](../../dx-tokens/references/storybook-contract.md) |
 
 ## PR review signals
 

@@ -41,4 +41,4 @@ One function per direction; avoid `convertOrder(data)` ambiguous blobs.
 type OrderView = { orderNumber: string }; // API uses `referenceNo`
 ```
 
-Use generated types or shared package SSOT.
+Use generated types or shared package SSOT. Where generated DTOs may live and how to wrap them: `@fe-api-contract` [codegen](../../fe-api-contract/references/codegen.md).

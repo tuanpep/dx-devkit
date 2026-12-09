@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.8.0 — 2026-12-09
+
+- **dx-ui-review**: Redesign mode — flow discovery from code, behavior contract, as-is → to-be proposal, migration plan, worked example; color audit step and scorecard dimension 16.
+- **dx-ui**: `color-and-contrast` reference (color budget, contrast pairs, Ant default traps, states, dark mode, charts); scorecard dimension 16 *Color use*; secondary-text guidance fixed to meet 4.5:1.
+- Five new skills: **dx-tokens**, **fe-api-contract**, **fe-data-sync**, **fe-session**, and **fe-upgrades**.
+- Removed the bundled **fe-git-workflow** skill. Git policy remains in each repository’s own instructions. This release includes 21 skills.
+- Expanded guidance for WCAG 2.2 and ARIA patterns, date/time zones, large tables and forms, import/export/print, architecture decision records, visual regression, and consent-gated product events.
+- **fe-kit**: matching routes, verification gates, and binding fields; added binding schemas for existing skills.
+- Added draft routing prompts for maintainers. The prompt files were validated; model routing has not been measured.
+
+## 0.7.0 — 2026-12-09
+
+- New **fe-components** skill (Mantine v7–v9): component APIs and wrappers, tokens and theme, styling (CSS modules, Styles API), color scheme and contrast, binding schema (17 skills).
+- **dx-ui**: accessibility floor raised to WCAG 2.2 AA (new 2.2 criteria, APG keyboard patterns, live regions, forced colors); new keyboard-and-power-use reference (shortcuts, command palette, drag reorder alternatives, inline edit, undo vs confirm) with a scorecard hook.
+- **dx-ui-review**: visual evidence tiers (screenshots, stories, visual regression when bound) and an evidence field in gap reports; power-interaction handoff family.
+- **fe-testing**: visual regression reference (Playwright `toHaveScreenshot`, binding-gated) and expanded accessibility testing (live regions, roving focus, focus return, axe with `wcag22aa`).
+- **fe-kit** catalog, routing, verify matrix, binding template (components/theme and visual-testing fields), resolve-binding ownership for Mantine concerns, and marketplace/plugin manifests updated.
+
 ## 0.6.0 — 2026-12-04
 
 - New **fe-errors**, **fe-observability**, and **fe-flags** skills (16 skills).

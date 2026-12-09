@@ -33,13 +33,15 @@ If a job is out of scope for the screen, omit its chrome (e.g. no filter bar on 
 | Vertical scroll inside region or virtualized body | Keyboard focus on scroll region when needed |
 | Column priority | Identifiers + status + primary actions first; optional columns hide on narrow widths |
 
+Performance at scale (virtualization, row keys, a11y of recycled rows): `@fe-performance` [large-tables-and-forms](../../fe-performance/references/large-tables-and-forms.md).
+
 ## Column types
 
 | Type | Pattern |
 | ---- | ------- |
 | Identifier | Link style to detail route |
 | Status | Text + semantic color + icon (not color alone) |
-| Date/time | Consistent format module-wide |
+| Date/time | Consistent format module-wide. Header states the zone when not obvious; calendar dates carry no zone |
 | User/person | Avatar optional; name primary |
 | Actions | Icon group in row; overflow menu if >3 |
 | Selection | Checkbox column; header select-all with care on paged data |

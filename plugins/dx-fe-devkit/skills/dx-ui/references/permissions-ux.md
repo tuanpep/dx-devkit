@@ -25,6 +25,7 @@ Product policy chooses hide vs disable—**consistent per module**.
 
 - Omit nav entries user cannot access—[navigation-admin-ia](navigation-admin-ia.md).
 - Direct URL to forbidden route: **exception** page (P7), not empty shell.
+- Refetch permissions after a scope switch: `@fe-session` [tenant-and-org-switching](../../fe-session/references/tenant-and-org-switching.md).
 
 ## Field-level
 

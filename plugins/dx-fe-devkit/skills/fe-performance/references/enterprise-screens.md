@@ -4,15 +4,13 @@ UX rules: `@dx-ui`. Structure: `@fe-architecture`.
 
 ## Data tables
 
+Rows, virtualization, selection, filter typing: [large-tables-and-forms](large-tables-and-forms.md). Only the extra rule here:
+
 | Concern | Performance approach |
 | ------- | -------------------- |
-| Many rows | Virtualized body or paged fetch — not full DOM for 5k rows |
-| Filter / sort | Debounced server query; local filter only when row set bounded in binding |
 | Column resize | Throttle drag updates |
-| Row expand | Lazy render expanded panel; one expanded row policy if heavy |
-| Selection | Avoid re-rendering all rows — stable row keys, targeted state |
 
-Align layout with [data-tables-density](../../dx-ui/references/data-tables-density.md): scroll region, not unbounded page height.
+Layout: [data-tables-density](../../dx-ui/references/data-tables-density.md).
 
 ## Dashboards
 
@@ -23,7 +21,7 @@ Align layout with [data-tables-density](../../dx-ui/references/data-tables-densi
 ## Forms (create/edit)
 
 - Heavy pickers (map, rich text): in-page lazy + modal skeleton ([fe-forms](../../fe-forms/SKILL.md)).
-- Validation stays sync-light — async rules debounced.
+- Large forms (subscriptions, field arrays, validation mode): [large-tables-and-forms](large-tables-and-forms.md#5-large-forms).
 
 ## Module Federation
 

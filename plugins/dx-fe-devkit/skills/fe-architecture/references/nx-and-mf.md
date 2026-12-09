@@ -15,6 +15,6 @@ nx affected -t lint,test
 
 - Minimal remote expose (often single `./Module` entry).
 - Route-level lazy loading **inside** the remote — not one MF expose per feature unless deploy requires.
-- Align shared dependency versions in root `package.json`.
+- Align shared dependency versions in root `package.json`. Upgrading Nx or shared MF deps (singleton skew, host vs remote order): `@fe-upgrades` [monorepo-and-mf](../../fe-upgrades/references/monorepo-and-mf.md).
 
 Details: [code-splitting](code-splitting.md), binding schema [project-binding-schema](project-binding-schema.md).

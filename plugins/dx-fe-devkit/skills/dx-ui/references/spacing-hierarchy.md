@@ -113,7 +113,7 @@ Reference numbers for design boards (adapt in binding, keep 8px family):
 
 ## Implementation contract
 
-1. Use existing spacing tokens or layout primitives for the chosen tiers; do not hard-code the Ant reference values.
+1. Use existing spacing tokens or layout primitives for the chosen tiers; do not hard-code the Ant reference values. Token names and generation: `@dx-tokens` [token-layers](../../dx-tokens/references/token-layers.md#spacing-and-shape-tiers).
 2. If the mapping is missing, consult the [binding resolver](../../fe-kit/references/resolve-binding.md) and existing product components. Report unresolved choices rather than inventing a token or changing the theme.
 3. See the [sample Mantine mapping](examples/project-binding-compliance-mantine.md#spacing-ant--mantine) only when looking for an example of a filled binding.
 

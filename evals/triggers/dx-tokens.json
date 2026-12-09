@@ -1,0 +1,18 @@
+[
+  {"query": "we have colors defined in 3 places (theme.ts, a scss file, and tailwind-free css vars). set up a single source of truth for design tokens with a generate command", "should_trigger": true},
+  {"query": "add a dark theme and a second brand (acme-blue) to our admin app without touching component code. how should the token layers be organised?", "should_trigger": true},
+  {"query": "primary button text fails contrast in dark mode, 3.2:1. fix it at the token level rather than patching components", "should_trigger": true},
+  {"query": "set up a lint rule that blocks raw hex and px values in src/ and tells people to use tokens instead", "should_trigger": true},
+  {"query": "what's the process for changing --color-bg-surface? who approves, how do we version it, and how do I regenerate src/theme/generated.css?", "should_trigger": true},
+  {"query": "name conventions for semantic vs component tokens: should it be color.text.danger or color.danger.text? we're defining primitives now", "should_trigger": true},
+  {"query": "designers updated the palette in figma and the generated theme file is stale. how do I detect token drift in CI?", "should_trigger": true},
+  {"query": "set up a storybook state contract so every component story shows default, hover, focus, disabled and error using only tokens", "should_trigger": true},
+  {"query": "how many accent colors should a status screen use and what contrast is OK for severity badges on the incidents page?", "should_trigger": false},
+  {"query": "what's the right spacing tier for card padding in dense admin tables according to the design spec?", "should_trigger": false},
+  {"query": "how do I override the Mantine theme colors and use MantineProvider with the createTheme API in v7?", "should_trigger": false},
+  {"query": "audit our reports page for color drift and write a gap report", "should_trigger": false},
+  {"query": "add a custom Tailwind config with shadcn theme variables for our new landing site", "should_trigger": false},
+  {"query": "rename the identifiers in our theme hook: useThemeColors vs useColors? and the file naming for theme files", "should_trigger": false},
+  {"query": "the CSS for RTL layout flips wrong; convert margin-left to logical properties", "should_trigger": false},
+  {"query": "implement the dashboard bar chart with recharts and a color palette suited for colorblind users", "should_trigger": false}
+]

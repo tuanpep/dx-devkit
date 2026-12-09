@@ -21,6 +21,7 @@ Require explicit product approval before new dashboard surfaces in regulated dom
 ## Accessibility
 
 - Do not convey status by color alone; provide values in text or table alternate.
+- Chart palette, series contrast, colorblind check: [color-and-contrast](color-and-contrast.md).
 - Provide data table export or accessible equivalent for critical metrics where charts are decorative summary.
 
 ## Density

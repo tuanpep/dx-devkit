@@ -1,0 +1,18 @@
+[
+  {"query": "we render rich text notes from the API with dangerouslySetInnerHTML in src/features/cases/ui/CaseNotes.tsx. how do I make that safe from XSS?", "should_trigger": true},
+  {"query": "should the SPA keep the access token in localStorage or go through a BFF with httpOnly cookies? we're setting up OAuth/OIDC login with PKCE", "should_trigger": true},
+  {"query": "login redirects to ?returnTo=https://evil.com after sign-in. how do I validate the redirect target?", "should_trigger": true},
+  {"query": "add a file upload for claim attachments — restrict type and size, handle filenames and preview images safely", "should_trigger": true},
+  {"query": "we use cookie sessions to our api; do we need CSRF protection from the SPA side, and how should the axios client send tokens?", "should_trigger": true},
+  {"query": "set a content security policy for the app and figure out why inline scripts and the third-party analytics snippet are blocked", "should_trigger": true},
+  {"query": "we embed a module federation remote and a partner iframe, with postMessage between them. what origin checks do we need?", "should_trigger": true},
+  {"query": "found VITE_API_SECRET and a stripe secret key in the production bundle. how do we handle secrets in the frontend build", "should_trigger": true},
+  {"query": "the access token expired mid-edit and the user got bounced to login losing their form data. design the re-auth UX", "should_trigger": false},
+  {"query": "user switches organization and the query cache still shows the previous tenant's data — fix", "should_trigger": false},
+  {"query": "show a 'session will expire in 2 minutes' idle warning dialog and sync logout across tabs", "should_trigger": false},
+  {"query": "server-side validation errors from the 422 response should show under each form field", "should_trigger": false},
+  {"query": "scrub emails and tokens from the Sentry events and form breadcrumbs before sending", "should_trigger": false},
+  {"query": "disable features for users without the 'invoices:approve' permission and hide the button — how should the permissions UX look?", "should_trigger": false},
+  {"query": "pentest the nodejs backend for SQL injection and harden the nginx tls config", "should_trigger": false},
+  {"query": "set up IAM roles and s3 bucket policies for the upload service", "should_trigger": false}
+]

@@ -1,0 +1,18 @@
+[
+  {"query": "audit src/features/claims/ui/ClaimsListPage.tsx — it's a legacy list screen. produce a gap report of where it deviates from our UX standards with evidence from the code", "should_trigger": true},
+  {"query": "review the UX of this PR (changes to OrderDetailPage layout and button placement) and flag drift from the design language", "should_trigger": true},
+  {"query": "can you refactor and redesign the approval workflow screen? trace the current flow from the code first, then propose a target flow and migration plan", "should_trigger": true},
+  {"query": "we have 30 screens that grew organically. give me a minimal incremental refactor plan for the worst one: feedback states are inconsistent and permission handling is ad hoc", "should_trigger": true},
+  {"query": "score our settings/users page on the scorecard dims and tell me which are failing: color, messaging, layout regions", "should_trigger": true},
+  {"query": "document the behavior contract of the current checkout-like wizard before we redesign it, so we don't lose edge cases", "should_trigger": true},
+  {"query": "this detail page feels off, buttons everywhere, 5 colors, no empty state. what's wrong with it compared to what we consider good, and what's the smallest fix list?", "should_trigger": true},
+  {"query": "is the notifications and error messaging on the profile screen consistent with our standards? check the code and report gaps with file:line evidence", "should_trigger": true},
+  {"query": "build a new vendor onboarding page from scratch; pick the page template and spacing tiers", "should_trigger": false},
+  {"query": "what should the empty state microcopy say for a no-results filter on the contracts table?", "should_trigger": false},
+  {"query": "audit our design tokens for hardcoded hex values and generate the lint rule", "should_trigger": false},
+  {"query": "review this PR for architecture: does features/orders import from features/customers internals?", "should_trigger": false},
+  {"query": "write a security review of the file upload widget in the claims screen", "should_trigger": false},
+  {"query": "audit the claims page for performance — LCP and INP regressions after the table rewrite", "should_trigger": false},
+  {"query": "do a pixel-perfect design critique of our marketing homepage and suggest a rebrand", "should_trigger": false},
+  {"query": "review my backend PR for the orders service, check n+1 queries and transaction handling", "should_trigger": false}
+]

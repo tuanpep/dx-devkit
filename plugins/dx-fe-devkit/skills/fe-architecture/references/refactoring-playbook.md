@@ -13,7 +13,7 @@ Turn [review-auditor.md](review-auditor.md) findings into **safe, reviewable PRs
 
 ## Phase A — `api/`
 
-**Goal:** Network and DTO mapping here; no UI framework.
+**Goal:** Network and DTO mapping here; no UI framework. Adopt generated types and the DTO mapper boundary with `@fe-api-contract` [codegen](../../fe-api-contract/references/codegen.md).
 
 1. Find inline HTTP / service calls in `ui/` or misplaced in `data/`.
 2. Add `features/<slice>/api/<entity>Api.*` (match sibling naming).

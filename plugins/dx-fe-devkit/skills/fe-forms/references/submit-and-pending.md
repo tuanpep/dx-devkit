@@ -40,7 +40,9 @@ Use binding Button prop names (`loading` vs `isLoading`).
 
 ## Optimistic updates
 
-Rare on long forms — prefer pessimistic with pending disable. Lists may use optimistic row actions separately ([server-state](../../fe-architecture/references/server-state.md)).
+Rare on long forms — prefer pessimistic with pending disable. Lists may use optimistic row actions separately ([server-state](../../fe-architecture/references/server-state.md)). Optimistic row rules: `@fe-data-sync` [optimistic-updates](../../fe-data-sync/references/optimistic-updates.md).
+
+- Replaying a submit after re-auth: idempotency rules in `@fe-session` [session-expiry-and-reauth](../../fe-session/references/session-expiry-and-reauth.md#retry-rules).
 
 ## Unsaved navigation
 

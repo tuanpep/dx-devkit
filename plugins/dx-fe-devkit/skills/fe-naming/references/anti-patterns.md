@@ -25,4 +25,4 @@ In one feature do not mix:
 
 ## Hungarian / encoding
 
-No `strName`, `arrItems`, `boolActive` — see Google TS guide ([reference.md](../reference.md)).
+No `strName`, `arrItems`, `boolActive` — see Google TS guide ([external-guides](external-guides.md)).

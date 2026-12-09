@@ -49,6 +49,7 @@ Finding IDs follow `G-<screen ID>-<number in its Gaps list>`. Unscheduled gaps s
 | 13 Scope | 2 | In ticket |
 | 14 Detail sub-template | — | |
 | 15 Workbench layout | — | |
+| 16 Color use | 2 | Status uses text + color; tokens only |
 
 - **Gaps:**
   1. **[P1]** Filters/page reset on back from detail — criterion: `dx-ui/references/search-and-filters.md` § queue persistence + `layout-design.md` — **Fix:** persist list state (URL or product store); restore on return.
@@ -77,6 +78,7 @@ Finding IDs follow `G-<screen ID>-<number in its Gaps list>`. Unscheduled gaps s
 | 13 Scope | 2 | In ticket |
 | 14 Detail sub-template | 0 | Approve/reject under History tab |
 | 15 Workbench layout | — | |
+| 16 Color use | unverified | Pairs not measured in a browser yet — check status text and header actions. Disabled Approve text is exempt |
 
 - **Gaps:**
   1. **[P1]** Workflow actions not on document surface — criterion: `dx-ui/references/page-templates.md` § P2b — **Fix:** Approve / Reject / Transfer in header or footer; keep History as secondary section.

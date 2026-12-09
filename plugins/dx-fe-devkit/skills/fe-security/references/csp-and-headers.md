@@ -17,6 +17,8 @@ When adding integration, list:
 | `frame-src` | Payment, docs, embedded admin tools |
 | `script-src` | Avoid new third-party inline scripts |
 
+Socket/SSE auth and lifecycle: `@fe-data-sync` [polling-and-realtime](../../fe-data-sync/references/polling-and-realtime.md).
+
 Prefer **nonce + `strict-dynamic`** for hosted SPA when platform uses it — do not bolt nonce onto every script via middleware (attacker scripts would get nonces too).
 
 ## App code habits

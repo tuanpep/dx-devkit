@@ -32,7 +32,7 @@ Large slices: prefer `domain/<entity>/` using the **same nouns** as `data/<entit
 
 ## `api/`
 
-HTTP client calls, DTO → domain maps. No React; no cache policy. **No business rules in mappers** — rules live in `domain/`.
+HTTP client calls, DTO → domain maps. No React; no cache policy. **No business rules in mappers** — rules live in `domain/`. Generated clients, spec pinning and boundary validation: `@fe-api-contract` [codegen](../../fe-api-contract/references/codegen.md).
 
 ## `data/`
 

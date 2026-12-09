@@ -30,7 +30,7 @@ Avoid infinite loops — compare previous parent value.
 ## Dates & times
 
 - Module-wide display format via `fe-i18n` / binding.
-- Timezone: document whether form uses local vs UTC — map in `toPayload`.
+- Picker yields Y-M-D. Calendar dates are never instants. Zone model and payload mapping in `toPayload`: `@fe-i18n` [datetime-and-timezones](../../fe-i18n/references/datetime-and-timezones.md).
 
 ## File fields
 

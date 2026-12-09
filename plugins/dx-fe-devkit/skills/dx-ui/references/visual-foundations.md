@@ -2,7 +2,7 @@
 
 Ant sources: [colors](https://ant.design/docs/spec/colors), [font](https://ant.design/docs/spec/font), [icon](https://ant.design/docs/spec/icon), [shadow](https://ant.design/docs/spec/shadow), [dark](https://ant.design/docs/spec/dark), [motion](https://ant.design/docs/spec/motion). Tokens: [design.md](https://ant.design/design.md). Index: [ant-spec-index](ant-spec-index.md).
 
-Principle-level policy here—concrete tokens live in the product theme (compliance: Ant `generate()` → Mantine).
+Token system that implements these roles: `@dx-tokens` [token-layers](../../dx-tokens/references/token-layers.md). Principle-level policy here—concrete tokens live in the product theme (compliance: Ant `generate()` → Mantine).
 
 ## Color — semantic roles
 
@@ -24,6 +24,7 @@ Rules:
 - Never status **by color alone** — [accessibility-wcag](accessibility-wcag.md).
 - One **primary** action surface per view ([buttons](https://ant.design/docs/spec/buttons)).
 - Links vs labels: primary color reserved for navigation affordances.
+- Budget, text-role steps, contrast traps, states: [color-and-contrast](color-and-contrast.md).
 
 ## Typography
 
@@ -38,7 +39,7 @@ Rules:
 | **Page title** | One per route |
 | **Section title** | Form/table group |
 | **Body** | Default UI |
-| **Caption / meta** | Timestamps, hints |
+| **Caption / meta** | Timestamps, hints — secondary text step (0.65), not 0.45 ([color-and-contrast](color-and-contrast.md)) |
 
 Sentence case for UI chrome unless product differs. Test **200% zoom** and contrast.
 
@@ -79,7 +80,7 @@ Named easings only — [motion-feedback](motion-feedback.md).
 
 ## Dark / themes
 
-If product ships dark: remap the **three surface layers** and semantic colors via algorithm — do not hardcode light-only hex in features.
+If product ships dark: remap the **three surface layers** and semantic colors via algorithm — do not hardcode light-only hex in features. Re-verify every contrast pair: [color-and-contrast](color-and-contrast.md).
 
 ## Relation to layout
 

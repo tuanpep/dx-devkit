@@ -34,6 +34,7 @@ Use one exact **Family** name below per handoff row and reuse its finding ID and
 | Accessibility | [accessibility-wcag](../../dx-ui/references/accessibility-wcag.md) | Bound component owner; verify with `@fe-testing` [accessibility-testing](../../fe-testing/references/accessibility-testing.md) | Labels; focus return from overlays |
 | Error recovery / boundaries | [feedback-states](../../dx-ui/references/feedback-states.md), P7 | `@fe-errors` | Boundary fallback, chunk reload, transport mapper |
 | Workbench (P4) | [page-templates](../../dx-ui/references/page-templates.md) § P4 | `@fe-architecture` | Hub modules; drill to P1/P2—not embedded full list |
+| Color / contrast | [color-and-contrast](../../dx-ui/references/color-and-contrast.md), [accessibility-wcag](../../dx-ui/references/accessibility-wcag.md) | Bound theme owner; verify with `@fe-testing` [accessibility-testing](../../fe-testing/references/accessibility-testing.md) | Theme tokens / contrast overrides |
 | Spacing | [spacing-hierarchy](../../dx-ui/references/spacing-hierarchy.md) | Binding tokens only | Parent stack gaps; no ad-hoc margin chains |
 | Naming / placement | — (not UX criteria) | `@fe-naming`, `@fe-architecture` | Slice `ui/` paths |
 

@@ -35,7 +35,8 @@
 | H | Messaging — notifications-and-messaging |
 | I | Copy — microcopy-voice sample (errors, buttons) |
 | J | A11y spot — accessibility-wcag minimum |
-| K | Score — [design-review-scorecard](../../dx-ui/references/design-review-scorecard.md) (include rows **14** / **15** when P2 / P4) |
+| K | Color — [color-and-contrast](../../dx-ui/references/color-and-contrast.md): read theme token pairs; check text/background and fill/text pairs plus hover, focus, selected, disabled states; grep feature code for raw `#hex` / `rgb(` / `hsl(` bypassing theme tokens |
+| L | Score — [design-review-scorecard](../../dx-ui/references/design-review-scorecard.md) (include rows **14** / **15** when P2 / P4; row **16** always) |
 
 ### 3. Flow-level pass (multi-screen)
 
@@ -46,6 +47,8 @@
 | Save → destination | P6 vs toast appropriate? |
 | Bulk job | Progress + summary |
 | Home (P4) | Shortcuts drill to P1/P2 routes; tiles fail independently |
+
+**Redesign mode:** also build the step table and as-is diagram per [flow-discovery](flow-discovery.md), and record flow metrics per job: steps, context switches, dead ends, state lost on back, stacked overlays, actions buried in tabs.
 
 ### 4. Consolidate
 
@@ -63,7 +66,7 @@ Fill Family rows from [implement-handoff](implement-handoff.md); then [verificat
 
 | Scope size | Depth |
 | ---------- | ----- |
-| 1 screen | Full A–K |
+| 1 screen | Full A–L |
 | 3–5 screens | Full on changed; spot on siblings |
 | Whole module | Inventory first; deep sample 2 flows |
 
@@ -78,4 +81,6 @@ Fill Family rows from [implement-handoff](implement-handoff.md); then [verificat
 | Settings | page-templates P5, forms-validation-ux |
 | App navigation shell | navigation-admin-ia |
 | Dashboard / charts | dashboards-and-viz scope check |
+| Any screen (color) | color-and-contrast |
+| Whole feature flow, redesign asked | [flow-discovery](flow-discovery.md), [behavior-contract](behavior-contract.md) |
 | Full Ant slug lookup | `dx-ui` [ant-spec-index](../../dx-ui/references/ant-spec-index.md) when criterion is Ant-specific |

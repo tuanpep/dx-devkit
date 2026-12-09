@@ -25,7 +25,7 @@ Patterns for comments, activity, approval rails, and multi-party exchange—comm
 
 ## Real-time
 
-- If polling or push: show connection degradation; fall back to manual refresh.
+- If polling or push: show connection degradation; fall back to manual refresh. Transport and cache behavior: `@fe-data-sync` [polling-and-realtime](../../fe-data-sync/references/polling-and-realtime.md).
 - Avoid flashing entire thread on each poll—append or diff politely.
 
 ## Accessibility

@@ -10,7 +10,7 @@ description: >-
 
 # FE forms
 
-Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#forms-fe-forms) via `@fe-kit` [resolve-binding](../fe-kit/references/resolve-binding.md). UX SSOT: [@dx-ui forms-validation-ux](../dx-ui/references/forms-validation-ux.md) (layout, timing, copy). Implement here. Do not copy UX tables into code comments.
+Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#forms-fe-forms) via `@fe-kit` [resolve-binding](../fe-kit/references/resolve-binding.md). UX SSOT: [@dx-ui forms-validation-ux](../dx-ui/references/forms-validation-ux.md) (layout, timing, copy). Implement here. Do not copy UX tables into code comments. Schema: [project-binding-schema](references/project-binding-schema.md).
 
 ## Principles
 
@@ -34,6 +34,7 @@ Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#forms-fe-f
 | ControlledField / Form.Item | [field-wrappers](references/field-wrappers.md) |
 | i18n keys, a11y | [i18n-and-accessibility](references/i18n-and-accessibility.md) |
 | Footguns | [anti-patterns](references/anti-patterns.md) |
+| Binding fields | [project-binding-schema](references/project-binding-schema.md) |
 
 ## Workflow
 

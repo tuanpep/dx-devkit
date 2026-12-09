@@ -11,6 +11,8 @@
 | Verify | Lint, build, manual test port |
 | Domain UX | Business rules → screen behavior |
 | Ship scope | Features blocked without approval |
+| Design tokens | Source, generate command, semantic names, lint — `@dx-tokens` [project-binding-schema](../../dx-tokens/references/project-binding-schema.md) |
+| Theme contrast overrides | Darker primary/link (with hover/pressed steps), text-role map, placeholder step, status text steps, dark-mode verification ([color-and-contrast](color-and-contrast.md)) |
 
 Do not duplicate vendor design principles here—link `@dx-ui` from the project binding skill instead.
 

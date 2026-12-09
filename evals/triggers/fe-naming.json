@@ -1,0 +1,18 @@
+[
+  {"query": "what should I call the hook that fetches a single order by id with react query — useOrder, useGetOrder, useOrderQuery? we need one convention for the whole repo", "should_trigger": true},
+  {"query": "rename these files in src/features/invoices: InvoiceList.tsx, invoice_list.test.tsx, invoicesAPI.ts. what's the correct casing and suffix pattern for components, tests and api files?", "should_trigger": true},
+  {"query": "review this PR for unclear names: `data2`, `handleClick2`, `flag`, `tmp`. suggest better identifiers and explain the rule", "should_trigger": true},
+  {"query": "convention for react query keys — ['orders', 'list', filters] vs ['getOrders', filters]? and where does the key factory file live?", "should_trigger": true},
+  {"query": "api returns snake_case fields (created_at, order_total). should the frontend types keep snake_case or map to camelCase, and what do we name the mapper?", "should_trigger": true},
+  {"query": "we're creating a new vertical slice for shipments. what are the folder and file names for api, data, domain and ui layers?", "should_trigger": true},
+  {"query": "eslint naming-convention has no rule for boolean props. should they be isOpen / hasError / open? check our binding first, then airbnb as fallback", "should_trigger": true},
+  {"query": "what's the shape of i18n key paths? orders.list.title vs ordersListTitle — I just need the naming pattern for keys, not the plural stuff", "should_trigger": true},
+  {"query": "add ICU plural messages and interpolation for '{count, plural, one {# order} other {# orders}}' and set up missing-key CI", "should_trigger": false},
+  {"query": "move features/orders/ui/OrderRow.tsx to shared because billing needs it — is that allowed by our layering?", "should_trigger": false},
+  {"query": "write the commit message and branch name for the rename of useOrders hook (conventional commits)", "should_trigger": false},
+  {"query": "name my test cases and describe blocks well — actually what I need is how to mock the API with MSW in the OrderList spec", "should_trigger": false},
+  {"query": "rename tokens: should it be color-text-primary or text-primary-color for the semantic layer in our theme?", "should_trigger": false},
+  {"query": "how should I handle the openapi operationId names when generating the client — adjust codegen to produce shorter function names", "should_trigger": false},
+  {"query": "what naming style does the Go standard library use for interfaces, and how should I name my gRPC services?", "should_trigger": false},
+  {"query": "pick a product name and tagline for our new analytics module's marketing page", "should_trigger": false}
+]

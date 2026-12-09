@@ -8,3 +8,5 @@
 | **Ops / product events** | Allowlisted key tasks (e.g. submit success) | PII-rich form field changes, every click |
 
 Prefer one shared helper (`reportError`, `trackEvent`) over ad-hoc SDK calls in features.
+
+Task/funnel events: [product-events](product-events.md). Consent gate and replay: [consent-and-privacy](consent-and-privacy.md). Console: no PII/tokens, `warn`+ in production (see consent-and-privacy).

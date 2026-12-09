@@ -3,7 +3,8 @@ name: dx-ui
 description: >-
   Admin UI design language. Ant Design spec is SSOT (values, proximity,
   layout grid, navigation, templates, global rules). Page templates, tables,
-  forms, overlays, feedback, spacing tiers, a11y, microcopy, motion, layout
+  forms, overlays, feedback, spacing tiers, color budget and contrast, a11y,
+  microcopy, motion, layout
   regions. Use for admin list/detail/form screens, P1–P7, or layout/density/
   overlay choice from a feature brief. Library-neutral pattern names; map
   tokens in per-repo project binding (references/project-binding.md). Audit
@@ -31,6 +32,7 @@ description: >-
 | Tables and density | [data-tables-density](references/data-tables-density.md) |
 | Search, filters, queue persistence | [search-and-filters](references/search-and-filters.md) |
 | Multi-select and bulk | [selection-and-bulk-actions](references/selection-and-bulk-actions.md) |
+| Export, import, print | [export-import-print](references/export-import-print.md) |
 | Forms and validation UX | [forms-validation-ux](references/forms-validation-ux.md) |
 | Wizards and long create | [multi-step-flows](references/multi-step-flows.md) |
 | Permissions hide/disable/read-only | [permissions-ux](references/permissions-ux.md) |
@@ -40,8 +42,11 @@ description: >-
 | Labels, errors, buttons | [microcopy-voice](references/microcopy-voice.md) |
 | Locales and string expansion | [locale-and-content](references/locale-and-content.md) |
 | WCAG enterprise floor | [accessibility-wcag](references/accessibility-wcag.md) |
+| WCAG 2.2 criteria, widget ARIA/keyboard, live regions | [wcag-22-and-aria-patterns](references/wcag-22-and-aria-patterns.md) |
+| Manual screen-reader check | [screen-reader-script](references/screen-reader-script.md) |
 | Spacing and hierarchy | [spacing-hierarchy](references/spacing-hierarchy.md) |
 | Color, type, icons | [visual-foundations](references/visual-foundations.md) |
+| Color budget, contrast, states | [color-and-contrast](references/color-and-contrast.md) |
 | App and admin navigation | [navigation-admin-ia](references/navigation-admin-ia.md) |
 | Motion | [motion-feedback](references/motion-feedback.md) |
 | Dashboards and charts | [dashboards-and-viz](references/dashboards-and-viz.md) |
@@ -81,11 +86,20 @@ Do not open the full Ant playbook on every screen.
 6. **Forms** — essentials first. [forms-validation-ux](references/forms-validation-ux.md), [multi-step-flows](references/multi-step-flows.md).
 7. **Permissions** — [permissions-ux](references/permissions-ux.md).
 8. **States and messaging** — [feedback-states](references/feedback-states.md), [notifications-and-messaging](references/notifications-and-messaging.md).
-9. **Visual and language** — space/border before elevation. [visual-foundations](references/visual-foundations.md), [microcopy-voice](references/microcopy-voice.md), [locale-and-content](references/locale-and-content.md).
+9. **Visual and language** — space/border before elevation. [visual-foundations](references/visual-foundations.md), [color-and-contrast](references/color-and-contrast.md), [microcopy-voice](references/microcopy-voice.md), [locale-and-content](references/locale-and-content.md).
 10. **Accessibility** — [accessibility-wcag](references/accessibility-wcag.md).
-11. **Review** — [design-review-scorecard](references/design-review-scorecard.md). P2/P4: score rows 14–15.
+11. **Review** — [design-review-scorecard](references/design-review-scorecard.md). P2/P4: score rows 14–15. All screens: row 16 (color use).
 
 Still ambiguous after those steps → [ant-design-comprehensive-guide](references/ant-design-comprehensive-guide.md) or [ant-spec-index](references/ant-spec-index.md).
+
+### Ant references — which first
+
+| Need | Open | Skip |
+| ---- | ---- | ---- |
+| Find the local ref for an Ant spec page | [ant-spec-index](references/ant-spec-index.md) (SSOT map) | design-systems-index, ant-global-rules-index (subsets of it) |
+| Ship criteria from Ant's four values | [principles-matrix](references/principles-matrix.md) | — |
+| Ant reasoning behind layout, proximity, navigation | [ant-design-deep](references/ant-design-deep.md) | — |
+| A decision still ambiguous after the workflow | [ant-design-comprehensive-guide](references/ant-design-comprehensive-guide.md) (long; read one section) | Reading it end to end |
 
 ## Eight convergent principles
 
@@ -114,7 +128,7 @@ Ant values: [ant-design-deep](references/ant-design-deep.md), [principles-matrix
 
 ## Cross-skill and out of scope
 
-`@dx-ui-review` audits existing screens. `@fe-forms`, `@fe-url-state`, `@fe-errors` implement form state, shareable list state, and error recovery. This skill owns UX criteria, not component APIs, product policy, or marketing pages.
+`@dx-ui-review` audits existing screens. `@dx-tokens` owns the token system that implements these roles (source, naming, generate, lint, Storybook states). `@fe-forms`, `@fe-url-state`, `@fe-errors` implement form state, shareable list state, and error recovery. This skill owns UX criteria, not component APIs, product policy, or marketing pages.
 
 ## Quick anti-patterns
 
@@ -130,3 +144,5 @@ Ant values: [ant-design-deep](references/ant-design-deep.md), [principles-matrix
 | Placeholder as label or standing help | [microcopy-voice](references/microcopy-voice.md), [forms-validation-ux](references/forms-validation-ux.md) |
 | Uniform padding on all edges | [spacing-hierarchy](references/spacing-hierarchy.md) |
 | Color-only status; placeholder-only labels | [microcopy-voice](references/microcopy-voice.md), [accessibility-wcag](references/accessibility-wcag.md) |
+| Primary-colored text/fills under 4.5:1; decorative color | [color-and-contrast](references/color-and-contrast.md) |
+| Ambiguous "Export" scope; import with no preview | [export-import-print](references/export-import-print.md) |

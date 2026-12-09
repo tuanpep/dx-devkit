@@ -70,6 +70,8 @@ Detail: [agent-workflow](references/agent-workflow.md).
 | Cross-feature export | [public-api](references/public-api.md) |
 | Strangler, thin slice, exceptions | [decision-frameworks](references/decision-frameworks.md) |
 | Lazy routes / chunks | [code-splitting](references/code-splitting.md) |
+| New dependency, kit deviation, or costly-to-reverse choice (ADR) | [decision-records](references/decision-records.md) |
+| Export, import, download, print | [file-transfer](references/file-transfer.md) — UX `@dx-ui` |
 | Bulletproof / FSD / OSS mapping | [standards-comparison](references/standards-comparison.md), [oss-fe-matrix](references/oss-fe-matrix.md) |
 
 ## Module public surface

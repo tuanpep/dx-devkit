@@ -34,6 +34,7 @@ Filled exemplar: [sample-gap-report](examples/sample-gap-report.md).
 | 13 Scope | | |
 | 14 Detail sub-template | — | Required when pattern is P2 |
 | 15 Workbench layout | — | Required when pattern is P4 |
+| 16 Color use | | Applies to every screen |
 
 ### Blockers (P0)
 - [ ] [Gap] → ref: `…` → proposed fix (1 sentence)
@@ -65,7 +66,7 @@ Filled exemplar: [sample-gap-report](examples/sample-gap-report.md).
 
 #### [S01] [name]
 - **Pattern:** [P1–P7; add P2a–P2d or a justified hybrid only for P2]
-- **Scorecard:** [table incl. 14–15 when applicable]
+- **Scorecard:** [table incl. 14–15 when applicable; 16 always]
 - **Gaps:**
   1. **[G-S01-1 · Tier]** [Observation] — criterion: `dx-ui/...` — **Fix:** [minimal change]
 

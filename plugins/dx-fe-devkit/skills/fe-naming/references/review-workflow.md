@@ -11,7 +11,7 @@
 
 - **Mechanical** renames within one module/feature — ok.
 - Cross-module public API rename — only when user requested; update imports + barrels.
-- Do not rename DB columns in applied migrations ([reference.md](../reference.md)).
+- Do not rename API fields locally; they follow the contract ([api-and-domain-types](api-and-domain-types.md)).
 
 ## Checklist
 

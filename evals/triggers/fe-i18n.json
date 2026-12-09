@@ -1,0 +1,18 @@
+[
+  {"query": "we need to add Arabic and Hebrew to the admin app. what breaks with RTL and how do I convert the css to logical properties?", "should_trigger": true},
+  {"query": "add i18n for the new shipments feature: how do I structure namespaces and keys, and add all the strings from ShipmentDetail.tsx", "should_trigger": true},
+  {"query": "'{count} items selected' shows '1 items selected'. fix with proper ICU plural rules, and Russian needs few/many too", "should_trigger": true},
+  {"query": "set up CI to fail when a locale file is missing keys compared to en.json or has unused keys", "should_trigger": true},
+  {"query": "backend sends error code ORDER_ALREADY_SHIPPED. how do I show a translated label for it instead of the raw server message?", "should_trigger": true},
+  {"query": "dates show in the wrong day for users in tokyo because the API returns UTC midnight. what's the right way to format dates/times and time zones?", "should_trigger": true},
+  {"query": "format currency and numbers by locale in the invoice table (de-DE uses 1.234,56). what should I use — Intl or a lib?", "should_trigger": true},
+  {"query": "interpolating bold text and links inside translated sentences without concatenating strings, how do we do it with react-i18next Trans?", "should_trigger": true},
+  {"query": "what should error messages and button labels say? I need microcopy tone and the content style guidelines for admin screens", "should_trigger": false},
+  {"query": "rename the i18n key paths to follow a consistent pattern — should the key be orders.list.title or ordersListTitle?", "should_trigger": false},
+  {"query": "design token for text color in RTL dark mode brand variant", "should_trigger": false},
+  {"query": "zod error messages in forms should be localized — how do I wire the schema errors with form validation", "should_trigger": false},
+  {"query": "the datepicker in Mantine doesn't show Vietnamese month names, which prop do I need?", "should_trigger": false},
+  {"query": "add a language switcher to the settings page and persist the choice in the url query string", "should_trigger": false},
+  {"query": "translate our marketing website copy into french with seo-friendly slugs", "should_trigger": false},
+  {"query": "localize push notifications in our react native app with expo-localization", "should_trigger": false}
+]

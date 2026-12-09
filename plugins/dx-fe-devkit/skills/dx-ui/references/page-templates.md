@@ -163,7 +163,8 @@ After submit or batch job:
 - Outcome title states result in plain language.
 - Primary CTA: next step (view record, return to list).
 - Secondary: retry or dismiss.
-- Use P6 route for heavy jobs; lightweight success may use toast only—[notifications-and-messaging](notifications-and-messaging.md).
+- Use P6 route for heavy jobs; lightweight success may use toast only-[notifications-and-messaging](notifications-and-messaging.md).
+- Import and async export results (counts, error report, where to download): [export-import-print](export-import-print.md).
 
 ## P7 — Exception
 

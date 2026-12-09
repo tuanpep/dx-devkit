@@ -9,7 +9,7 @@ description: >-
 
 # FE i18n
 
-Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#i18n-fe-i18n) via `@fe-kit` [resolve-binding](../fe-kit/references/resolve-binding.md). Copy UX: [@dx-ui locale-and-content](../dx-ui/references/locale-and-content.md), [microcopy-voice](../dx-ui/references/microcopy-voice.md).
+Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#i18n-fe-i18n) via `@fe-kit` [resolve-binding](../fe-kit/references/resolve-binding.md). Copy UX: [@dx-ui locale-and-content](../dx-ui/references/locale-and-content.md), [microcopy-voice](../dx-ui/references/microcopy-voice.md). Schema: [project-binding-schema](references/project-binding-schema.md).
 
 ## Principles
 
@@ -17,7 +17,8 @@ Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#i18n-fe-i1
 2. **Stable keys** — semantic paths, not English sentences ([key-structure](references/key-structure.md)).
 3. **No concat for plurals** — ICU or library plural rules ([plurals-and-icu](references/plurals-and-icu.md)).
 4. **Locale formatters** for dates/numbers. No hand-rolled per-screen format ([interpolation-and-formatting](references/interpolation-and-formatting.md)).
-5. **Verify in CI** — binding command. All shipped locales, or a documented WIP policy ([key-verify](references/key-verify.md)).
+5. **Three zones for time** — wire is UTC instant or date-only, display zone and business zone come from binding. Calendar dates never become instants ([datetime-and-timezones](references/datetime-and-timezones.md)).
+6. **Verify in CI** — binding command. All shipped locales, or a documented WIP policy ([key-verify](references/key-verify.md)).
 
 ## Read by task
 
@@ -27,12 +28,14 @@ Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#i18n-fe-i1
 | CI / missing keys / parity | [key-verify](references/key-verify.md) |
 | Plural, select, gender | [plurals-and-icu](references/plurals-and-icu.md) |
 | Variables, dates, currency | [interpolation-and-formatting](references/interpolation-and-formatting.md) |
+| Dates, time zones, deadlines, date ranges, DST | [datetime-and-timezones](references/datetime-and-timezones.md), example [datetime-deadline-field](references/examples/datetime-deadline-field.md) |
 | Arabic/Hebrew, mirroring | [rtl-and-layout](references/rtl-and-layout.md) |
 | Namespace files, lazy load | [namespaces-and-loading](references/namespaces-and-loading.md) |
 | Bootstrap, language switch | [provider-and-runtime](references/provider-and-runtime.md) |
 | API codes vs display labels | [server-and-api-labels](references/server-and-api-labels.md) |
 | Tests, RTL spot-check | [testing-i18n](references/testing-i18n.md) |
 | Smells | [anti-patterns](references/anti-patterns.md) |
+| Binding fields | [project-binding-schema](references/project-binding-schema.md) |
 
 ## Workflow
 
@@ -51,6 +54,7 @@ Binding: [repo-binding](../fe-kit/references/repo-binding-template.md#i18n-fe-i1
 | Key **path shape** | `@fe-naming` [i18n-keys](../fe-naming/references/i18n-keys.md). This skill owns workflow/ICU/verify |
 | Form labels / errors | `@fe-forms` [i18n-and-accessibility](../fe-forms/references/i18n-and-accessibility.md) |
 | Layout expansion | `@dx-ui` [locale-and-content](../dx-ui/references/locale-and-content.md) |
+| Picker to payload, date fields | `@fe-forms` [pickers-and-async-fields](../fe-forms/references/pickers-and-async-fields.md). Zone model: [datetime-and-timezones](references/datetime-and-timezones.md) |
 | Strings in tests | `@fe-testing` — real messages or binding test locale |
 
 ## Out of scope

@@ -19,7 +19,7 @@ Ant documents **global rules** under [ant.design/docs/spec](https://ant.design/d
 | -------- | ------- | --------- |
 | Proximity | [proximity](https://ant.design/docs/spec/proximity) | [spacing-hierarchy](spacing-hierarchy.md) |
 | Alignment | [alignment](https://ant.design/docs/spec/alignment) | [spacing-hierarchy](spacing-hierarchy.md), [layout-design](layout-design.md) |
-| Contrast | [contrast](https://ant.design/docs/spec/contrast) | [visual-foundations](visual-foundations.md), [accessibility-wcag](accessibility-wcag.md) |
+| Contrast | [contrast](https://ant.design/docs/spec/contrast) | [visual-foundations](visual-foundations.md), [accessibility-wcag](accessibility-wcag.md), [color-and-contrast](color-and-contrast.md) |
 | Repetition | [repetition](https://ant.design/docs/spec/repetition) | [design-language-glossary](design-language-glossary.md) — familiarity |
 
 ## Global rule topics

@@ -1,0 +1,18 @@
+[
+  {"query": "write tests for src/features/orders/ui/OrderList.spec.tsx — it uses useQuery for the list and a mutation for cancel. what depth should I go to and how do I wrap the QueryClientProvider?", "should_trigger": true},
+  {"query": "our jest suite on CI is flaky, 'act' warnings and tests passing locally but timing out in GitHub Actions. how do I stabilize them", "should_trigger": true},
+  {"query": "set up msw handlers for the customers api so the unit tests and storybook can share them; how do I override per test for 500 errors?", "should_trigger": true},
+  {"query": "where should the line be between unit, integration and playwright tests for the checkout-style approval flow? we're drowning in e2e", "should_trigger": true},
+  {"query": "add jest-axe checks to the form components and decide which a11y violations should fail the build", "should_trigger": true},
+  {"query": "playwright: how do I handle login once and reuse the auth state across specs for the admin app?", "should_trigger": true},
+  {"query": "test a component gated by a feature flag — I need both on and off paths covered. how should the spec set the flag?", "should_trigger": true},
+  {"query": "getByRole can't find the button inside the Mantine Menu in my RTL test, how do I query portal content and userEvent properly", "should_trigger": true},
+  {"query": "implement the optimistic rollback behavior when the server replies 409 on the status toggle", "should_trigger": false},
+  {"query": "how do I write an e2e test plan for k6 load testing of the orders backend api?", "should_trigger": false},
+  {"query": "what names should my test files and describe blocks use: orders.spec.tsx or OrderList.test.tsx?", "should_trigger": false},
+  {"query": "zod-validate the form and show server field errors on the supplier form", "should_trigger": false},
+  {"query": "generate mocks from our openapi spec and keep them in sync with contract changes", "should_trigger": false},
+  {"query": "the orders page INP is bad; profile with react devtools and fix long tasks", "should_trigger": false},
+  {"query": "upgrade jest 29 to 30 and fix the jsdom peer-dep conflicts", "should_trigger": false},
+  {"query": "write unit tests for a python fastapi service using pytest fixtures", "should_trigger": false}
+]

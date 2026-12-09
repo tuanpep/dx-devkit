@@ -9,10 +9,10 @@ One function per API error contract — e.g. `mapValidationErrors(payload): Fiel
 | API shape | Map to |
 | --------- | ------ |
 | `{ fieldErrors: { name: message } }` | RHF field `name` (camelCase per binding) |
-| RFC 7807 `errors[]` with `field` | Normalize keys |
+| RFC 9457 (formerly RFC 7807) problem details with a custom `errors[]` extension carrying `field` | Normalize keys |
 | Non-field `detail` / `message` | `root` error |
 
-Implement in `api/` or `domain/` (pure map); call from form `onSubmit` in `ui/`.
+Implement in `api/` or `domain/` (pure map); call from form `onSubmit` in `ui/`. RFC 9457 `errors[]` / JSON Pointer → field-name mapping: `@fe-api-contract` [errors-and-problem-details](../../fe-api-contract/references/errors-and-problem-details.md).
 
 ## React Hook Form
 

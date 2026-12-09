@@ -30,7 +30,8 @@ Ant [data-format](https://ant.design/docs/spec/data-format). Playbook: [ant-desi
 | No value | `--` |
 | Redaction | Policy-based partial `*` — never invent ad hoc |
 
-- Use locale formatters — do not hand-format per screen.
+- Use locale formatters - do not hand-format per screen.
+- Show the zone when display zone ≠ business zone; absolute time in a tooltip. Rules: `@fe-i18n` [datetime-and-timezones](../../fe-i18n/references/datetime-and-timezones.md) § Formatting.
 
 ## Domain terminology
 
