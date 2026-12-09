@@ -9,7 +9,7 @@ Paste the prompt below into the **consumer repo** agent (Cursor, Claude Code, or
 ## Install prompt
 
 ```text
-Install DX FE DevKit v0.6.0 into this repository. Run the commands yourself. Stop and report if a check fails.
+Install DX FE DevKit v0.7.0 into this repository. Run the commands yourself. Stop and report if a check fails.
 
 Goal
 - Project-local copies of all 17 kit skills, pinned by skills-lock.json.
@@ -24,10 +24,10 @@ Checks
 Install
 From the repo root, non-interactive:
 
-npx --yes skills@1.9.1 add tuanpep/dx-fe-devkit@v0.6.0 --skill "*" --agent opencode cursor claude-code --copy --yes
+npx --yes skills@1.9.1 add tuanpep/dx-fe-devkit@v0.7.0 --skill "*" --agent opencode cursor claude-code --copy --yes
 
-Source pin is tag v0.6.0 (commit e8ee6ddc3a9b0af5ffa1dd9d832b2e9a89ca947e).
-If that GitHub name 404s, repeat with tuanpep/dx-devkit@v0.6.0.
+Source pin is tag v0.7.0 (commit 04bcc02b397958773b10ce3cc9403a50165aaa84).
+If that GitHub name 404s, repeat with tuanpep/dx-devkit@v0.7.0.
 If the CLI lists zero skills, repeat the same command with --full-depth added.
 Leave any skills this repo already had. This command adds or updates the kit names.
 
@@ -68,7 +68,7 @@ Teammates restore the same pin from a committed `skills-lock.json`:
 npx --yes skills@1.9.1 install --frozen-lockfile --agent opencode cursor claude-code
 ```
 
-To move the pin, paste the prompt again with the new tag in place of `v0.6.0`.
+To move the pin, paste the prompt again with the new tag in place of `v0.7.0`.
 
 ## Cursor marketplace plugin
 
