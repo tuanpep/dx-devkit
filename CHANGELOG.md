@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.0 — 2026-12-09
+
+- New **fe-components** skill (Mantine v7–v9): component APIs and wrappers, tokens and theme, styling (CSS modules, Styles API), color scheme and contrast, binding schema (17 skills).
+- **dx-ui**: accessibility floor raised to WCAG 2.2 AA (new 2.2 criteria, APG keyboard patterns, live regions, forced colors); new keyboard-and-power-use reference (shortcuts, command palette, drag reorder alternatives, inline edit, undo vs confirm) with a scorecard hook.
+- **dx-ui-review**: visual evidence tiers (screenshots, stories, visual regression when bound) and an evidence field in gap reports; power-interaction handoff family.
+- **fe-testing**: visual regression reference (Playwright `toHaveScreenshot`, binding-gated) and expanded accessibility testing (live regions, roving focus, focus return, axe with `wcag22aa`).
+- **fe-kit** catalog, routing, verify matrix, binding template (components/theme and visual-testing fields), resolve-binding ownership for Mantine concerns, and marketplace/plugin manifests updated.
+
 ## 0.6.0 — 2026-12-04
 
 - New **fe-errors**, **fe-observability**, and **fe-flags** skills (16 skills).

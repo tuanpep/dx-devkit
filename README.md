@@ -12,7 +12,7 @@ Paste the prompt below into the **consumer repo** agent (Cursor, Claude Code, or
 Install DX FE DevKit v0.6.0 into this repository. Run the commands yourself. Stop and report if a check fails.
 
 Goal
-- Project-local copies of all 16 kit skills, pinned by skills-lock.json.
+- Project-local copies of all 17 kit skills, pinned by skills-lock.json.
 - Agents: OpenCode, Cursor, Claude Code.
 - This repo keeps product code. The kit stays a dependency.
 
@@ -56,7 +56,7 @@ Repo hints, only when the file already exists or the repo has no AGENTS.md
 
 Done when
 npx --yes skills@1.9.1 list shows all of:
-fe-kit, fe-architecture, dx-ui, dx-ui-review, fe-naming, fe-forms, fe-testing, fe-i18n, fe-security, fe-performance, fe-errors, fe-observability, fe-flags, fe-mantine, fe-git-workflow, fe-url-state
+fe-kit, fe-architecture, dx-ui, dx-ui-review, fe-naming, fe-forms, fe-testing, fe-i18n, fe-security, fe-performance, fe-errors, fe-observability, fe-flags, fe-mantine, fe-components, fe-git-workflow, fe-url-state
 
 Reply with the lock ref, the directories written, and any name missing from that list.
 Use the kit by naming @fe-kit (OpenCode) or /fe-kit (Cursor, Claude Code).

@@ -33,6 +33,7 @@ description: >-
 | Multi-select and bulk | [selection-and-bulk-actions](references/selection-and-bulk-actions.md) |
 | Forms and validation UX | [forms-validation-ux](references/forms-validation-ux.md) |
 | Wizards and long create | [multi-step-flows](references/multi-step-flows.md) |
+| Shortcuts, command palette, drag reorder, inline edit, undo | [keyboard-and-power-use](references/keyboard-and-power-use.md) |
 | Permissions hide/disable/read-only | [permissions-ux](references/permissions-ux.md) |
 | Route vs overlay | [overlays-decision-tree](references/overlays-decision-tree.md) |
 | Loading / empty / error | [feedback-states](references/feedback-states.md) — recovery `@fe-errors` |
@@ -114,7 +115,7 @@ Ant values: [ant-design-deep](references/ant-design-deep.md), [principles-matrix
 
 ## Cross-skill and out of scope
 
-`@dx-ui-review` audits existing screens. `@fe-forms`, `@fe-url-state`, `@fe-errors` implement form state, shareable list state, and error recovery. This skill owns UX criteria, not component APIs, product policy, or marketing pages.
+`@dx-ui-review` audits existing screens. `@fe-forms`, `@fe-url-state`, `@fe-errors` implement form state, shareable list state, and error recovery. `@fe-components` implements visual tokens, theming and component APIs (Mantine). This skill owns UX criteria, not component APIs, product policy, or marketing pages.
 
 ## Quick anti-patterns
 
@@ -129,4 +130,5 @@ Ant values: [ant-design-deep](references/ant-design-deep.md), [principles-matrix
 | Helper text / info icons on routine fields | [microcopy-voice](references/microcopy-voice.md) |
 | Placeholder as label or standing help | [microcopy-voice](references/microcopy-voice.md), [forms-validation-ux](references/forms-validation-ux.md) |
 | Uniform padding on all edges | [spacing-hierarchy](references/spacing-hierarchy.md) |
+| Drag-only reorder; shortcut-only actions | [keyboard-and-power-use](references/keyboard-and-power-use.md) |
 | Color-only status; placeholder-only labels | [microcopy-voice](references/microcopy-voice.md), [accessibility-wcag](references/accessibility-wcag.md) |

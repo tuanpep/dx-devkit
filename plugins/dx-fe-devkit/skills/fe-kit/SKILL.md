@@ -5,7 +5,7 @@ description: >-
   repo bindings, bootstrap the kit, or pick verify gates. Routes to
   fe-architecture, dx-ui, dx-ui-review, fe-testing, fe-forms, fe-i18n,
   fe-security, fe-performance, fe-errors, fe-observability, fe-flags,
-  fe-naming, fe-mantine, fe-git-workflow, fe-url-state.
+  fe-naming, fe-mantine, fe-components, fe-git-workflow, fe-url-state.
 ---
 
 # FE kit
@@ -36,6 +36,7 @@ Catalog, coverage, out of scope: [kit-catalog](references/kit-catalog.md). Exter
 | Error reporting, RUM emit, release tags | `@fe-observability` | |
 | Feature flags | `@fe-flags` | |
 | Mantine API lookup | `@fe-mantine` | version + docs workflow |
+| Component APIs, theme, tokens, styling, dark mode (Mantine) | `@fe-components` | |
 | Git branches, commits, PRs | `@fe-git-workflow` | |
 | URL search params, list filters | `@fe-url-state` | |
 | Verify gates | [verify-matrix](references/verify-matrix.md) | Binding commands |

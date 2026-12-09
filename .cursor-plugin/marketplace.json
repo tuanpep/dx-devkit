@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Enterprise React agent kit: architecture, admin UX (dx-ui + dx-ui-review), errors, observability, flags, tests, i18n, security, performance, forms, Mantine.",
-    "version": "0.6.0",
+    "version": "0.7.0",
     "pluginRoot": "plugins"
   },
   "plugins": [
     {
       "name": "dx-fe-devkit",
       "source": "dx-fe-devkit",
-      "description": "Enterprise React agent kit (16 skills): fe-kit hub, fe-architecture, dx-ui, dx-ui-review, fe-testing, fe-forms, fe-i18n, fe-security, fe-performance, fe-errors, fe-observability, fe-flags, fe-naming, fe-mantine, fe-git-workflow, fe-url-state."
+      "description": "Enterprise React agent kit (17 skills): fe-kit hub, fe-architecture, dx-ui, dx-ui-review, fe-testing, fe-forms, fe-i18n, fe-security, fe-performance, fe-errors, fe-observability, fe-flags, fe-naming, fe-mantine, fe-components, fe-git-workflow, fe-url-state."
     }
   ]
 }

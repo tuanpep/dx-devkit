@@ -33,8 +33,29 @@ Record the route, state, environment and checks actually performed. Mark unavail
 
 Run gates from the consumer project binding (lint, build, module scripts). Resolve binding per [implement-handoff](implement-handoff.md) § Resolve binding first—not defined in this skill.
 
+## Visual evidence
+
+The binding selects the tiers ([repo-binding § Testing](../../fe-kit/references/repo-binding-template.md#testing-fe-testing)). The manual minimum above applies with any tier.
+
+| Tier | Evidence | Use when |
+| ---- | -------- | -------- |
+| A · Screenshots | Before/after captures of changed screens per state below (agent browser or manual) | Binding `Screenshot evidence for reviews: yes`, or no other tier is bound |
+| B · Workbench stories | Storybook (or equivalent) story per wrapper state | Shared wrapper or state coverage; binding names the workbench |
+| C · Visual regression | Automated diff against baselines ([visual-regression](../../fe-testing/references/visual-regression.md)) | Only when binding defines command **and** baseline policy |
+
+**States per screen (tier A):** default, loading, global vs filtered empty, error, permission-denied, narrow width, dark scheme (if shipped), forced colors (when shipped/bound), RTL (if shipped), 200% zoom and 320 CSS px reflow (browser zoom / viewport, not `deviceScaleFactor`) (content pages; tables/grids exempt). Per-wrapper/component story states (tier B): [visual-regression § Storybook](../../fe-testing/references/visual-regression.md#storybook-as-the-state-matrix). Skip a state that does not apply and record it as **—**. Binding may narrow the list.
+
+| Rule | Detail |
+| ---- | ------ |
+| Attach to the finding | Link the capture or story from the gap report row or PR |
+| Evidence, not a verdict | Screenshots do not pass a screen; scores still come from the scorecard |
+| Deterministic capture | Fixed data (MSW / fixtures), frozen time, animations disabled, fonts loaded |
+| No secrets | Never capture or commit auth tokens, real user data or PII; use seeded accounts |
+| Baselines | Baseline updates need human review of the diff; never auto-accept |
+| Missing tooling | Record an **evidence gap** with the unbound tier; do not invent commands |
+
 ## Evidence for handoff
 
-- Before/after notes or screenshots
+- Before/after notes or screenshots (tiers above)
 - Updated scorecard table
 - List of `dx-ui` refs applied

@@ -65,9 +65,25 @@ Optional: attach UX scorecard on UI PRs (`@dx-ui-review`).
 | Field | Notes |
 | ----- | ----- |
 | `@mantine/*` major | From `package.json`; keep packages aligned |
-| Theme / provider path | e.g. module Mantine provider |
+| Theme / provider | See [Components and theme](#components-and-theme-fe-components) (single owner) |
 | Forms stack | RHF + controlled fields vs Mantine form — product decision |
 | Upstream skills allowed | yes/no (`mantinedev/skills`) |
+
+### Components and theme (`fe-components`)
+
+| Field | Notes |
+| ----- | ----- |
+| Theme file | Single `createTheme` owner |
+| Provider | Path + scope (app root or scoped / `cssVariablesSelector`); `getRootElement` when scoped |
+| Wrappers dir | Shared wrappers per `fe-architecture` `ui/<role>/` |
+| Token map | dx-ui roles + T0/T1/T2 → Mantine keys / CSS vars |
+| Custom var prefix | e.g. `--app-*` |
+| Color schemes shipped | light / dark / both; `defaultColorScheme`; toggle location |
+| Global classes | `withGlobalClasses` on/off |
+| CSS layer | `styles.layer.css` vs unlayered |
+| Verify commands | typecheck / stylelint; visual → [Testing](#testing-fe-testing) workbench + visual regression fields |
+
+Detail: [fe-components schema](../../fe-components/references/project-binding-schema.md).
 
 ## Testing (`fe-testing`)
 
@@ -86,6 +102,9 @@ Optional: attach UX scorecard on UI PRs (`@dx-ui-review`).
 | Colocated spec required | Per verify-matrix / module AGENTS |
 | Coverage threshold | If enforced |
 | Deterministic faker seed | Optional |
+| Component workbench | Storybook / equivalent / none; run + build command |
+| Visual regression | Tool (Playwright `toHaveScreenshot`, Chromatic, none); command; baseline update policy (who approves); pinned environment (container image + version) |
+| Screenshot evidence for reviews | yes/no; states list (default: [verification § Visual evidence](../../dx-ui-review/references/verification.md#visual-evidence)) |
 
 ## i18n (`fe-i18n`)
 

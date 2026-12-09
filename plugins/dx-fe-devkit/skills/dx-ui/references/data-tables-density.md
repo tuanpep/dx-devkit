@@ -54,6 +54,8 @@ If a job is out of scope for the screen, omit its chrome (e.g. no filter bar on 
 | Sort | Header; sync to query key |
 | Filter | Toolbar—not per-column hidden unless power-user table |
 
+Inline cell edit, row reorder, keyboard row navigation: [keyboard-and-power-use](keyboard-and-power-use.md).
+
 ## Pagination vs infinite scroll
 
 | Mode | Use when |

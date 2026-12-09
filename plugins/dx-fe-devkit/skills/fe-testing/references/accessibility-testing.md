@@ -34,9 +34,52 @@ Fix **critical** violations before merge when binding gates on axe.
 - Tab to primary action; Enter activates.
 - Table: binding documents focus target for scroll region ([data-tables-density](../../dx-ui/references/data-tables-density.md)).
 
-## E2E a11y
+## Live regions (status messages)
 
-Optional `@axe-core/playwright` in smoke suite when binding enables — keep separate from full scan every test for speed.
+Assert the announced text, not the toast styling. Region must be mounted before the action ([accessibility-wcag](../../dx-ui/references/accessibility-wcag.md) § Status messages).
+
+```typescript
+await user.click(screen.getByRole('button', { name: 'Save' }));
+expect(await screen.findByRole('status')).toHaveTextContent('Order saved');
+// blocking failure → role="alert"
+expect(await screen.findByRole('alert')).toHaveTextContent(/could not save/i);
+```
+
+## Roving-tabindex widgets (tabs, toolbar, tree)
+
+```typescript
+await user.tab();
+expect(screen.getByRole('tab', { name: 'Details' })).toHaveFocus();
+await user.keyboard('{ArrowRight}');
+expect(screen.getByRole('tab', { name: 'History' })).toHaveFocus();
+await user.keyboard('{End}');
+await user.tab(); // leaves the tablist — one Tab stop only
+expect(screen.getByRole('tabpanel')).toContainElement(document.activeElement as HTMLElement);
+```
+
+Combobox (`aria-activedescendant`): assert focus stays on the input and `aria-activedescendant` points at the expected option.
+
+## Focus return after dialog
+
+```typescript
+const trigger = screen.getByRole('button', { name: 'Edit order' });
+await user.click(trigger);
+expect(await screen.findByRole('dialog')).toBeInTheDocument();
+await user.keyboard('{Escape}');
+expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+expect(trigger).toHaveFocus();
+```
+
+## E2E a11y (when binding enables `@axe-core/playwright`)
+
+```typescript
+const results = await new AxeBuilder({ page })
+  .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
+  .analyze();
+expect(results.violations).toEqual([]);
+```
+
+Smoke suite only — one scan per key route/state, not every test. axe covers a subset of 2.2 (e.g. target size); focus-not-obscured and drag alternatives stay manual.
 
 ## Out of scope
 

@@ -23,7 +23,7 @@ Maps Ant global rules and cross-cutting refs to review tests — see SKILL.md ta
 | Proximity | T0/T1/T2 tiers; space/border before elevation — [spacing-hierarchy](spacing-hierarchy.md) |
 | Progressive depth | Essentials in default view; advanced filters/fields behind disclosure |
 | Feedback | Unified async wrapper for list/detail loads |
-| A11y | WCAG 2.1 AA floor — [accessibility-wcag](accessibility-wcag.md) |
+| A11y | WCAG 2.2 AA floor — [accessibility-wcag](accessibility-wcag.md) |
 | Restraint | One density per page; **no unnecessary hints/help**; remove chrome that does not serve the job |
 
 ## Product-level tensions (document in binding)

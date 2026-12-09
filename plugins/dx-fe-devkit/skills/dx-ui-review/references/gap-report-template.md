@@ -36,7 +36,7 @@ Filled exemplar: [sample-gap-report](examples/sample-gap-report.md).
 | 15 Workbench layout | — | Required when pattern is P4 |
 
 ### Blockers (P0)
-- [ ] [Gap] → ref: `…` → proposed fix (1 sentence)
+- [ ] [Gap] → ref: `…` → proposed fix (1 sentence) → evidence: [screenshot / story link, or evidence gap]
 
 ### Should fix (P1)
 - …
@@ -67,7 +67,7 @@ Filled exemplar: [sample-gap-report](examples/sample-gap-report.md).
 - **Pattern:** [P1–P7; add P2a–P2d or a justified hybrid only for P2]
 - **Scorecard:** [table incl. 14–15 when applicable]
 - **Gaps:**
-  1. **[G-S01-1 · Tier]** [Observation] — criterion: `dx-ui/...` — **Fix:** [minimal change]
+  1. **[G-S01-1 · Tier]** [Observation] — criterion: `dx-ui/...` — **Fix:** [minimal change] — **Evidence:** [screenshot / story link, or evidence gap]
 
 ### Cross-cutting gaps
 | Theme | Screens | Ref | Single fix? |

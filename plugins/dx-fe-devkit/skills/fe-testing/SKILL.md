@@ -36,6 +36,7 @@ Specs colocate with `features/<slice>/` layers (`@fe-architecture`). Test behavi
 | File placement, test names | [colocation-and-naming](references/colocation-and-naming.md) |
 | Playwright scope, auth setup | [e2e-scope](references/e2e-scope.md) |
 | Flakes, timing, CI | [flaky-and-ci](references/flaky-and-ci.md) |
+| Screenshot diffs, Storybook states (binding) | [visual-regression](references/visual-regression.md) |
 
 ## Workflow
 
@@ -62,7 +63,7 @@ Specs colocate with `features/<slice>/` layers (`@fe-architecture`). Test behavi
 
 ## Out of scope
 
-Load/perf testing (`@fe-performance`), API-owned contract tests, visual regression unless binding defines it, mobile native.
+Load/perf testing (`@fe-performance`), API-owned contract tests, visual regression unless binding defines it ([visual-regression](references/visual-regression.md)), mobile native.
 
 ## External SSOT
 

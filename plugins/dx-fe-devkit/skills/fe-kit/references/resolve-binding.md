@@ -4,7 +4,7 @@
 | ---- | -------- |
 | 1 | Repo `AGENTS.md` |
 | 2 | `.cursor/skills/project-binding.md` (monolith) **if present** — read only relevant sections from [repo-binding-template](repo-binding-template.md) |
-| 3 | Otherwise, `.cursor/skills/<owning-skill>/references/project-binding.md` for each relevant section; Mantine uses the `dx-ui` split binding |
+| 3 | Otherwise, `.cursor/skills/<owning-skill>/references/project-binding.md` for each relevant section. Mantine concerns split by owner: theme / provider / tokens / wrappers → `fe-components`; Mantine version, forms stack, upstream skills → `fe-mantine`; table / form / dialog UX mapping → `dx-ui` |
 | 4 | Module `AGENTS.md` — wins for that product |
 
 Monolith vs split: use one style per repo, not both duplicated.

@@ -30,6 +30,8 @@ For **P2** screens, also score row **14** (required). For **P4** screens, also s
 | P4 | Home/landing, not sustained list+detail? ≤9 modules? |
 | P5 | Field-count band and single save mode per [page-templates](page-templates.md) § P5? |
 
+**Power interaction (fold into rows 7, 9, 12):** if the screen has shortcuts, drag reorder, inline edit or undo, run the checklist in [keyboard-and-power-use](keyboard-and-power-use.md). Drag with no keyboard alternative or a shortcut-only action → row 9 scores 0 (keyboard broken); drag with keys but no single-pointer (button/menu) alternative → caps row 9 at 1 (2.5.7). Undo on an irreversible act → caps row 7 at 1. Confirm dialog plus undo toast for the same low-risk act → caps row 12 at 1.
+
 ## Evidence
 
 - Visual check of changed screens in development environment.

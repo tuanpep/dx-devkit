@@ -5,6 +5,8 @@ All commands from binding — never invented.
 | Change | Skill hint | Gates |
 | ------ | ----------- | ----- |
 | UI component | `fe-testing` | Lint + colocated spec if required |
+| Theme, tokens, shared wrapper styling | `fe-components` | Typecheck + stylelint if bound; light/dark + forced-colors check |
+| Visual / theme / layout change | `dx-ui-review`, `fe-testing` | Evidence tier per binding ([visual evidence](../../dx-ui-review/references/verification.md#visual-evidence)); VRT only if bound |
 | Query / mutation | `fe-architecture` | Spec and/or MSW per binding |
 | Form flow | `fe-forms` | Submit/pending behavior |
 | URL-backed list, filter or tab | `fe-url-state` | Parse/serialize cases and navigation behavior via binding |

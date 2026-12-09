@@ -4,7 +4,8 @@ description: >-
   Look up Mantine APIs from official LLM docs and the Mantine MCP server. Use
   for @mantine/* props, Styles API, dates, and testing. Pin versions from the
   active repo package.json. Repo dx-ui project-binding wins over generic
-  Mantine examples for forms, tables, and theme overrides.
+  Mantine examples for forms and tables; theme, styling and wrappers follow
+  the fe-components binding.
 ---
 
 # Mantine docs (portable)
@@ -70,10 +71,11 @@ Do not override repo binding (e.g. React Hook Form + controlled fields) without 
 ## Prompt pattern
 
 ```text
-Mantine <version from package.json>. Follow repo dx-ui project-binding.
+Mantine <version from package.json>. Follow repo dx-ui project-binding
+(forms, tables) and fe-components binding (theme, styling, wrappers).
 <task>. Use Mantine MCP as needed.
 ```
 
 ## Cross-skill and out of scope
 
-Admin UX criteria `@dx-ui`. Form ownership `@fe-forms`. Do not invent theme tokens outside project binding. Do not grow this skill into a second design system.
+Admin UX criteria `@dx-ui`. Form ownership `@fe-forms`. Theme, tokens, Styles API, wrappers and color scheme: `@fe-components`; do not invent theme tokens outside its binding. Do not grow this skill into a second design system.
